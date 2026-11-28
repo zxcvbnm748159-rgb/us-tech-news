@@ -1,7 +1,7 @@
 {
   "date": "2026-11-28",
   "window_days": 7,
-  "source_count": 1033,
+  "source_count": 1050,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 149,
+      "count": 154,
       "kind": "ticker"
     },
     {
@@ -18,7 +18,7 @@
       "search_terms": [
         "GOOGL"
       ],
-      "count": 94,
+      "count": 96,
       "kind": "ticker"
     },
     {
@@ -27,7 +27,7 @@
       "search_terms": [
         "TSLA"
       ],
-      "count": 75,
+      "count": 76,
       "kind": "ticker"
     },
     {
@@ -36,7 +36,7 @@
       "search_terms": [
         "MSFT"
       ],
-      "count": 73,
+      "count": 75,
       "kind": "ticker"
     },
     {
@@ -45,7 +45,7 @@
       "search_terms": [
         "AAPL"
       ],
-      "count": 72,
+      "count": 74,
       "kind": "ticker"
     },
     {
@@ -54,7 +54,7 @@
       "search_terms": [
         "AMD"
       ],
-      "count": 61,
+      "count": 62,
       "kind": "ticker"
     },
     {
@@ -63,7 +63,7 @@
       "search_terms": [
         "AMZN"
       ],
-      "count": 60,
+      "count": 62,
       "kind": "ticker"
     },
     {
@@ -72,7 +72,7 @@
       "search_terms": [
         "META"
       ],
-      "count": 49,
+      "count": 50,
       "kind": "ticker"
     },
     {
@@ -112,7 +112,7 @@
       "kind": "ticker"
     }
   ],
-  "updated_at": "2026-11-28T11:15:27.348582+00:00",
+  "updated_at": "2026-11-28T13:35:44.622051+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -14575,6 +14575,244 @@
       "sentiment": "neutral",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-11-28T11:15:27.315802+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Nvidia Stock Rally Puts AI Semiconductor Shares Back On Retail Investor Watchlists",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-rally-puts-ai-131048143.html?.tsrc=rss",
+      "published": "Sat, 28 Nov 2026 13:10:48 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-28T13:35:42.569450+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Dow Jones Futures: Tesla Leads 7 Buys After Bullish Market Move; Nvidia's Jensen Huang On Capitol Hill",
+      "link": "https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures%3A-tesla.html?.tsrc=rss",
+      "published": "Sat, 28 Nov 2026 13:02:31 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-28T13:35:42.569491+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Nvidia Faces Yet Another Risk. Here's What It Means for Investors.",
+      "link": "https://www.fool.com/investing/2026/11/28/nvidia-faces-yet-another-risk-here-s-what-it-means-for-investors/?.tsrc=rss",
+      "published": "Sat, 28 Nov 2026 12:25:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-28T13:35:42.569533+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Dan Ives Calls Nvidia’s China and Asia Exposure a “Containable 15% to 20%” of Revenue. Huang Faces Congress Next Week",
+      "link": "https://www.tikr.com/blog/dan-ives-calls-nvidias-china-and-asia-exposure-a-containable-15-to-20-of-revenue-huang-faces-congress-next-week?ref=yahoofinance&tlnk=yf-261128-43p6xw35&.tsrc=rss",
+      "published": "Sat, 28 Nov 2026 11:46:08 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-28T13:35:42.569567+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Jensen Huang Returns To Nvidia, Musk Says 'The Mistake Has Been Corrected,' And Trump Weighs In: Mag 7 Voices This Week",
+      "link": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-returns-to-nvidia-musk-says-the-mistake-has-been-corrected-and-trump-weighs-in-mag-7-voices-this-week/cNRRyycR9nP?.tsrc=rss",
+      "published": "Sat, 28 Nov 2026 11:30:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-28T13:35:42.569611+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Apple, Amgen Lead 5 Dow Jones Stocks Near Buy Points",
+      "link": "https://finance.yahoo.com/m/b0aceaba-ba67-31c1-ae38-35e1ddf65e44/apple%2C-amgen-lead-5-dow-jones.html?.tsrc=rss",
+      "published": "Sat, 28 Nov 2026 13:00:43 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-28T13:35:42.661435+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Apple’s COO Has Now Filed to Sell $39 Million of Stock in 3 Days",
+      "link": "https://247wallst.com/investing/2026/11/28/apples-coo-has-now-filed-to-sell-39-million-of-stock-in-3-days/?.tsrc=rss",
+      "published": "Sat, 28 Nov 2026 12:18:37 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-28T13:35:42.661469+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Intel (INTC) Expands Foundry Deal With A Major Cloud Customer",
+      "link": "https://finance.yahoo.com/technology/articles/intel-intc-expands-foundry-deal-130853190.html?.tsrc=rss",
+      "published": "Sat, 28 Nov 2026 13:08:53 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-28T13:35:42.739693+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "The Best 3 Dividend-Raising Stocks to Own Until 2030",
+      "link": "https://www.fool.com/investing/2026/11/28/the-best-3-dividend-raising-stocks-to-own-until-2030/?.tsrc=rss",
+      "published": "Sat, 28 Nov 2026 11:12:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-28T13:35:42.739724+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Marvell Stock Heads Into Tuesday’s Earnings on Pace for Its Worst November Since 2000",
+      "link": "https://247wallst.com/investing/2026/11/28/marvell-stock-heads-into-tuesdays-earnings-on-pace-for-its-worst-november-since-2000/?.tsrc=rss",
+      "published": "Sat, 28 Nov 2026 13:17:29 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-28T13:35:42.819925+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "3 Tech Stocks to Buy and Hold for 10 Years",
+      "link": "https://www.fool.com/investing/2026/11/28/3-tech-stocks-to-buy-and-hold-for-10-years/?.tsrc=rss",
+      "published": "Sat, 28 Nov 2026 12:55:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-28T13:35:42.819950+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Amazon may owe you money. Some Arizonans need to act soon",
+      "link": "https://www.azcentral.com/story/money/consumers/2026/11/28/amazon-settlement-claim-arizona/92973010007/?.tsrc=rss",
+      "published": "Sat, 28 Nov 2026 12:03:14 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-28T13:35:42.899983+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Jeff Bezos predicted Amazon would go bankrupt one day. Only one Fortune 500 No. 1 ever has",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/jeff-bezos-predicted-amazon-bankrupt-092200454.html?.tsrc=rss",
+      "published": "Sat, 28 Nov 2026 09:22:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-28T13:35:42.900045+00:00"
+    },
+    {
+      "ticker": "META",
+      "title": "CoreWeave Can Borrow at About 7% Against Meta’s Contract. Its Unsecured Bonds Yield Nearly 18%",
+      "link": "https://www.tikr.com/blog/coreweave-can-borrow-at-about-7-against-metas-contract-its-unsecured-bonds-yield-nearly-18?ref=yahoofinance&tlnk=yf-261128-87q8f2mq&.tsrc=rss",
+      "published": "Sat, 28 Nov 2026 11:19:11 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-28T13:35:43.014246+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "History Says What Tesla Stock Does After Its Annual Meeting. This Year's Is Dec. 3.",
+      "link": "https://www.fool.com/investing/2026/11/28/history-says-what-tesla-stock-does-after-its-annual-meeting-this-year-s-is-dec-3/?.tsrc=rss",
+      "published": "Sat, 28 Nov 2026 11:43:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-28T13:35:43.096572+00:00"
+    },
+    {
+      "ticker": "AMD",
+      "title": "AMD Is Still Up 98% in a Year. Erste Group Says That’s Enough",
+      "link": "https://www.tikr.com/blog/amd-is-still-up-98-in-a-year-erste-group-says-thats-enough?ref=yahoofinance&tlnk=yf-261128-4vhgppmx&.tsrc=rss",
+      "published": "Sat, 28 Nov 2026 12:50:17 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-28T13:35:43.187913+00:00"
+    },
+    {
+      "ticker": "AVGO",
+      "title": "SemiAnalysis’s Dylan Patel Thinks Anthropic Could “Beat the $300 Billion” Run Rate by 2027’s End. Here’s What That’s Worth",
+      "link": "https://www.tikr.com/blog/semianalysiss-dylan-patel-thinks-anthropic-could-beat-the-300-billion-run-rate-by-2027s-end-heres-what-thats-worth?ref=yahoofinance&tlnk=yf-261128-qx4mhqqc&.tsrc=rss",
+      "published": "Sat, 28 Nov 2026 11:21:09 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-28T13:35:43.278092+00:00"
     }
   ]
 }
