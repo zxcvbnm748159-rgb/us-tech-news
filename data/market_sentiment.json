@@ -1,14 +1,14 @@
 {
   "date": "2026-11-28",
-  "score": 62,
-  "label": "Bullish",
+  "score": 59,
+  "label": "Mixed",
   "counts": {
-    "positive": 18,
-    "negative": 11,
-    "neutral": 38
+    "positive": 19,
+    "negative": 13,
+    "neutral": 41
   },
-  "total": 67,
-  "updated_at": "2026-11-28T21:19:08.405408+00:00",
+  "total": 73,
+  "updated_at": "2026-11-29T01:48:14.872003+00:00",
   "articles": [
     {
       "link": "https://www.fool.com/investing/2026/11/28/is-sandisk-stock-a-buy-after-kioxia-and-nvidia-tested-flash-drives-as-extra-ai-memory/?.tsrc=rss",
@@ -276,6 +276,30 @@
     },
     {
       "link": "https://www.tikr.com/blog/sandisk-is-still-up-188-in-2026-71-below-its-june-high-is-a-flash-bust-priced-in?ref=yahoofinance&tlnk=yf-261128-fr7v7gmj&.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/11/28/huge-market-rebound-shows-why-it-pays-to-stay-invested/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.thestreet.com/investing/nvidia-faces-a-troubling-new-threat-in-four-countries?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/11/28/nvidia-is-headed-for-its-worst-month-since-april-2022-history-says-what-the-stock-usually-did-next/?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/11/28/the-stock-market-just-flashed-a-warning-for-only-the-6th-time-in-156-years-and-history-is-clear-about-what-comes-next-for-stocks/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://247wallst.com/investing/cryptocurrency/2026/11/28/gemini-neon-predicts-xrps-price-for-the-end-of-2027/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.barchart.com/story/news/9044437/tesla-full-self-driving-v15-rollout-what-the-december-update-could-mean-for-tsla-stock?.tsrc=rss",
       "sentiment": "neutral"
     }
   ]
