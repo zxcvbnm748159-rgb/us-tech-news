@@ -5,10 +5,10 @@
   "counts": {
     "positive": 19,
     "negative": 13,
-    "neutral": 41
+    "neutral": 42
   },
-  "total": 73,
-  "updated_at": "2026-11-29T01:48:14.872003+00:00",
+  "total": 74,
+  "updated_at": "2026-11-29T02:23:12.957686+00:00",
   "articles": [
     {
       "link": "https://www.fool.com/investing/2026/11/28/is-sandisk-stock-a-buy-after-kioxia-and-nvidia-tested-flash-drives-as-extra-ai-memory/?.tsrc=rss",
@@ -300,6 +300,10 @@
     },
     {
       "link": "https://www.barchart.com/story/news/9044437/tesla-full-self-driving-v15-rollout-what-the-december-update-could-mean-for-tsla-stock?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.barchart.com/story/news/9045493/jensen-huang-is-back-as-nvidia-ceo-his-500-billion-ai-financing-plan-still-hasnt-deployed-a-single-dollar-what-it-means-for-nvda-stock?.tsrc=rss",
       "sentiment": "neutral"
     }
   ]

@@ -1,7 +1,7 @@
 {
   "date": "2026-11-28",
   "window_days": 7,
-  "source_count": 1092,
+  "source_count": 1093,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 163,
+      "count": 164,
       "kind": "ticker"
     },
     {
@@ -112,7 +112,7 @@
       "kind": "ticker"
     }
   ],
-  "updated_at": "2026-11-29T01:48:14.888377+00:00",
+  "updated_at": "2026-11-29T02:23:12.989717+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -15401,6 +15401,20 @@
       "sentiment": "neutral",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-11-29T01:48:12.903553+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Jensen Huang Is Back as Nvidia CEO. His $500 Billion AI Financing Plan Still Hasn’t Deployed a Single Dollar. What It Means for NVDA Stock.",
+      "link": "https://www.barchart.com/story/news/9045493/jensen-huang-is-back-as-nvidia-ceo-his-500-billion-ai-financing-plan-still-hasnt-deployed-a-single-dollar-what-it-means-for-nvda-stock?.tsrc=rss",
+      "published": "Sat, 28 Nov 2026 19:55:40 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-29T02:23:09.813113+00:00"
     }
   ]
 }
