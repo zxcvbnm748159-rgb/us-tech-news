@@ -1,14 +1,14 @@
 {
   "date": "2026-11-29",
-  "score": 75,
-  "label": "Bullish",
+  "score": 57,
+  "label": "Mixed",
   "counts": {
-    "positive": 3,
-    "negative": 1,
-    "neutral": 14
+    "positive": 4,
+    "negative": 3,
+    "neutral": 17
   },
-  "total": 18,
-  "updated_at": "2026-11-29T10:44:42.201171+00:00",
+  "total": 24,
+  "updated_at": "2026-11-29T11:22:43.320024+00:00",
   "articles": [
     {
       "link": "https://www.fool.com/investing/2026/11/29/stock-market-2nd-time-145-years-what-happens-next/?.tsrc=rss",
@@ -80,6 +80,30 @@
     },
     {
       "link": "https://www.tikr.com/blog/george-soros-and-8-other-big-funds-sold-adobe-last-quarter-while-9-bought-whos-right?ref=yahoofinance&tlnk=yf-261129-5438c4vm&.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/article/is-nvidia-a-generational-buying-opportunity--or-the-ai-trades-biggest-trap-110000612.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/11/29/the-best-3-dividend-etfs-to-buy-for-income-in-2027/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/11/29/prediction-dec-1-will-be-a-big-day-for-the-stock-market-for-2-reasons-related-to-nvidia/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/11/29/bear-market-fears-are-back-heres-how-im-preparing-for-the-next-downturn/?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/11/29/the-federal-reserve-just-exposed-a-major-problem-with-the-ai-boom-is-this-the-knock-out-punch-wall-street-feared/?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://www.tikr.com/blog/more-than-half-of-alphabets-2026-profit-came-from-markups-anthropics-insider-unlock-is-alphabets-problem?ref=yahoofinance&tlnk=yf-261129-q5g58mwp&.tsrc=rss",
       "sentiment": "neutral"
     }
   ]

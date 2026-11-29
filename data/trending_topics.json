@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
   "window_days": 7,
-  "source_count": 1012,
+  "source_count": 1018,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 142,
+      "count": 147,
       "kind": "ticker"
     },
     {
@@ -18,7 +18,7 @@
       "search_terms": [
         "GOOGL"
       ],
-      "count": 94,
+      "count": 95,
       "kind": "ticker"
     },
     {
@@ -112,7 +112,7 @@
       "kind": "ticker"
     }
   ],
-  "updated_at": "2026-11-29T10:44:42.218740+00:00",
+  "updated_at": "2026-11-29T11:22:43.340202+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -14281,6 +14281,90 @@
       "sentiment": "neutral",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-11-29T10:44:41.405935+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Is Nvidia a generational buying opportunity — or the AI trade's biggest trap?",
+      "link": "https://finance.yahoo.com/technology/article/is-nvidia-a-generational-buying-opportunity--or-the-ai-trades-biggest-trap-110000612.html?.tsrc=rss",
+      "published": "Sun, 29 Nov 2026 11:00:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-29T11:22:41.460294+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "The Best 3 Dividend ETFs to Buy for Income in 2027",
+      "link": "https://www.fool.com/investing/2026/11/29/the-best-3-dividend-etfs-to-buy-for-income-in-2027/?.tsrc=rss",
+      "published": "Sun, 29 Nov 2026 11:09:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-29T11:22:41.460335+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Prediction: Dec. 1 Will Be a Big Day for the Stock Market (for 2 Reasons Related to Nvidia)",
+      "link": "https://www.fool.com/investing/2026/11/29/prediction-dec-1-will-be-a-big-day-for-the-stock-market-for-2-reasons-related-to-nvidia/?.tsrc=rss",
+      "published": "Sun, 29 Nov 2026 11:05:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-29T11:22:41.460366+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Bear Market Fears Are Back. Here's How I'm Preparing for the Next Downturn.",
+      "link": "https://www.fool.com/investing/2026/11/29/bear-market-fears-are-back-heres-how-im-preparing-for-the-next-downturn/?.tsrc=rss",
+      "published": "Sun, 29 Nov 2026 10:51:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-29T11:22:41.460398+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "The Federal Reserve Just Exposed a Major Problem with the AI Boom. Is This the Knock-Out Punch Wall Street Feared?",
+      "link": "https://www.fool.com/investing/2026/11/29/the-federal-reserve-just-exposed-a-major-problem-with-the-ai-boom-is-this-the-knock-out-punch-wall-street-feared/?.tsrc=rss",
+      "published": "Sun, 29 Nov 2026 10:43:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-29T11:22:41.460480+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "“More Than Half” of Alphabet’s 2026 Profit Came From Markups. Anthropic’s Insider Unlock Is Alphabet’s Problem",
+      "link": "https://www.tikr.com/blog/more-than-half-of-alphabets-2026-profit-came-from-markups-anthropics-insider-unlock-is-alphabets-problem?ref=yahoofinance&tlnk=yf-261129-q5g58mwp&.tsrc=rss",
+      "published": "Sun, 29 Nov 2026 10:20:23 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-29T11:22:41.701587+00:00"
     }
   ]
 }
