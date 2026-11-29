@@ -3,12 +3,12 @@
   "score": 71,
   "label": "Bullish",
   "counts": {
-    "positive": 17,
-    "negative": 7,
-    "neutral": 32
+    "positive": 20,
+    "negative": 8,
+    "neutral": 35
   },
-  "total": 56,
-  "updated_at": "2026-11-29T18:53:30.470972+00:00",
+  "total": 63,
+  "updated_at": "2026-11-29T19:49:57.138858+00:00",
   "articles": [
     {
       "link": "https://www.fool.com/investing/2026/11/29/stock-market-2nd-time-145-years-what-happens-next/?.tsrc=rss",
@@ -232,6 +232,34 @@
     },
     {
       "link": "https://www.tikr.com/blog/goldman-sees-memory-taking-nearly-40-of-hyperscaler-capex-in-2028-thats-good-news-for-micron?ref=yahoofinance&tlnk=yf-261129-qj5hmjf3&.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/11/29/nvidia-is-back-near-usd150-here-s-what-usd1-000-could-be-worth-in-5-years-and-the-price-i-d-pay-to-buy-more/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/11/29/stock-market-did-something-second-time-century-history-what-happens-next/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures%3A-does.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/huang-nvidia-comeback-tour-takes-180000116.html?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://www.thestreet.com/retail/apple-microsoft-and-google-share-their-best-cyber-monday-deals?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://247wallst.com/investing/2026/11/29/billionaire-stephen-mandels-lone-pine-opened-a-1-39-billion-amazon-stake-that-ranks-as-its-largest/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.tikr.com/blog/samsung-turned-down-musks-offer-to-finance-new-memory-fabs-thats-good-news-for-micron?ref=yahoofinance&tlnk=yf-261129-mfxx4jh2&.tsrc=rss",
       "sentiment": "positive"
     }
   ]
