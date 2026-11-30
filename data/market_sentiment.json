@@ -1,14 +1,14 @@
 {
   "date": "2026-11-30",
-  "score": 71,
+  "score": 65,
   "label": "Bullish",
   "counts": {
-    "positive": 5,
-    "negative": 2,
-    "neutral": 6
+    "positive": 15,
+    "negative": 8,
+    "neutral": 26
   },
-  "total": 13,
-  "updated_at": "2026-11-30T09:27:12.084892+00:00",
+  "total": 49,
+  "updated_at": "2026-11-30T12:48:49.142013+00:00",
   "articles": [
     {
       "link": "https://www.fool.com/investing/2026/11/30/nebius-and-coreweave-soared-after-jensen-huang-was-reinstated-as-nvidia-ceo-here-s-why/?.tsrc=rss",
@@ -60,6 +60,150 @@
     },
     {
       "link": "https://stocktwits.com/news-articles/markets/equity/mu-sndk-skhy-analyst-ai-gobble-up-third-dram-wafer-capacity-next-year/cNR4emBR9FJ?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://247wallst.com/investing/2026/11/30/trump-says-losing-jensen-huang-would-be-like-taking-babe-ruth-off-the-yankees/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/11/30/why-nvidia-s-stock-is-still-struggling-even-after-jensen-huang-s-return/?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/11/30/circle-your-calendars-dec-14-shaping-up-to-be-massive-day-for-anthropic/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://247wallst.com/investing/2026/11/30/amazon-is-coming-for-nvidias-customers-with-its-own-trainium-ai-chips/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/11/30/2-beaten-down-stocks-with-massive-upside-potential-to-buy-and-hold/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/coverage/better-buy/2026/11/30/sk-hynix-is-growing-more-than-10-times-faster-than-apple-but-which-stock-is-the-better-buy-for-2027/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://247wallst.com/investing/2026/11/30/nebius-projects-13b-in-2027-revenue-at-a-26b-market-cap-heres-what-unlocks-a-rebound/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://247wallst.com/investing/2026/11/30/amazon-is-coming-for-the-office-franchise-buy-sell-or-hold-microsoft-now/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/amazon-stock-climbs-aws-takes-113137082.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://investorshub.advfn.com/market-news/article/40844/amazon-expands-aws-quick-with-ai-powered-productivity-tools-to-compete-with-microsoft-and-google?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/articles/amazon-challenges-microsoft-document-spreadsheet-080100181.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-sees-time-u-122331388.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://247wallst.com/investing/2026/11/30/warren-buffetts-10-billion-mistake-is-a-lesson-todays-ai-investors-should-remember/?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://finance.yahoo.com/video/everyone-looking-elon-wrong-120000040.html?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/options/articles/ai-debt-boom-upended-credit-113907770.html?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/egain-brings-trusted-knowledge-amazon-120000764.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/video/acorns-ceo-decide-where-tax-110000465.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/energy/articles/meta-critical-minerals-announces-nearly-123000313.html?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://www.tikr.com/blog/jpmorgan-sees-metas-2027-capex-hitting-255-billion-up-78-thats-a-big-problem-for-its-free-cash-flow?ref=yahoofinance&tlnk=yf-261130-8qmj89w4&.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/meta-avoids-eu-fine-plan-110331605.html?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-near-3-4-115859803.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/m/6c7a7ac0-e966-3020-a442-28fa1e2ca2f0/tesla-stock-rises-on-spacex.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://investorshub.advfn.com/market-news/article/40846/spacex-and-tesla-could-reach-all-stock-merger-agreement-by-year-end-wsj-reports?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/spacex-tesla-edge-toward-biggest-111812447.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/bull-day-celestica-cls-092000649.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-ai-chip-opportunity-wall-112852396.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-wilson-says-buy-094625148.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/media-advertising/articles/brand-engagement-networks-cataneo-mydas-114000224.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/five-things-watch-markets-week-104009127.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-s-congress-hearings-reports-from-marvell-and-salesforce-to-keep-ai-investors-busy-this-week/cNR45u1R9FG?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://stocktwits.com/news-articles/markets/equity/sk-hynix-plans-ohio-chip-fab-potentially-putting-intel-delayed-campus-to-use/cNR4gmFR9FF?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://247wallst.com/investing/2026/11/30/sandisks-85-1-flash-margins-trump-intels-1-9b-foundry-loss-for-now/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/11/30/billionaire-stanley-druckenmiller-sold-nvidia-and-palantir-stock-earlier-in-the-ai-boom-he-just-bought-1-of-them-back/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/quantum-cyber-issues-letter-shareholders-120000997.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/m/1533a880-72e6-3ba5-ac44-96d6f90dbed6/ai-stocks-celebrate-as.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/m/4a072573-9a19-34e3-a391-eb52241e56b7/sandisk%2C-coherent%2C-anthropic%2C.html?.tsrc=rss",
       "sentiment": "neutral"
     }
   ]
