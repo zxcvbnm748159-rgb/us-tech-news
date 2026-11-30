@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
   "window_days": 7,
-  "source_count": 1082,
+  "source_count": 1091,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 161,
+      "count": 165,
       "kind": "ticker"
     },
     {
@@ -27,7 +27,16 @@
       "search_terms": [
         "TSLA"
       ],
-      "count": 80,
+      "count": 81,
+      "kind": "ticker"
+    },
+    {
+      "label": "AAPL",
+      "query": "AAPL",
+      "search_terms": [
+        "AAPL"
+      ],
+      "count": 75,
       "kind": "ticker"
     },
     {
@@ -37,15 +46,6 @@
         "AMZN"
       ],
       "count": 75,
-      "kind": "ticker"
-    },
-    {
-      "label": "AAPL",
-      "query": "AAPL",
-      "search_terms": [
-        "AAPL"
-      ],
-      "count": 74,
       "kind": "ticker"
     },
     {
@@ -63,7 +63,7 @@
       "search_terms": [
         "AMD"
       ],
-      "count": 61,
+      "count": 62,
       "kind": "ticker"
     },
     {
@@ -94,6 +94,15 @@
       "kind": "ticker"
     },
     {
+      "label": "PLTR",
+      "query": "PLTR",
+      "search_terms": [
+        "PLTR"
+      ],
+      "count": 42,
+      "kind": "ticker"
+    },
+    {
       "label": "TSM",
       "query": "TSM",
       "search_terms": [
@@ -101,18 +110,9 @@
       ],
       "count": 42,
       "kind": "ticker"
-    },
-    {
-      "label": "PLTR",
-      "query": "PLTR",
-      "search_terms": [
-        "PLTR"
-      ],
-      "count": 41,
-      "kind": "ticker"
     }
   ],
-  "updated_at": "2026-11-30T00:58:14.485675+00:00",
+  "updated_at": "2026-11-30T02:23:16.856403+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -15261,6 +15261,132 @@
       "sentiment": "neutral",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-11-30T00:58:14.460223+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Dow, S&P 500, Nasdaq Futures Build On Thanksgiving Rally As Nvidia Hearing, Jobs Report Loom: TSLA, SPCX, MRK, JNJ, ABBV, MA Stocks In Focus",
+      "link": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-build-on-thanksgiving-rally-as-nvidia-hearing-jobs-report-loom-tsla-spcx-mrk-jnj-abbv-ma-stocks-in-focus/cNREUrOR9n8?.tsrc=rss",
+      "published": "Mon, 30 Nov 2026 01:51:13 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-30T02:23:12.935391+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "SPCX, AAPL, NVDA, VZ, PLTR: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
+      "link": "https://stocktwits.com/news-articles/markets/equity/spcx-aapl-nvda-vz-pltr-why-retail-traders-couldn-t-take-their-eyes-off-these-stocks-last-week/cNREUoaR9nF?.tsrc=rss",
+      "published": "Mon, 30 Nov 2026 01:48:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-30T02:23:12.935461+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "3 Artificial Intelligence Stocks I’d Buy Before Nvidia, Even After Jensen Huang’s Return",
+      "link": "https://www.fool.com/investing/2026/11/29/3-artificial-intelligence-stocks-id-buy-before-nvidia-even-after-jensen-huangs-return/?.tsrc=rss",
+      "published": "Mon, 30 Nov 2026 01:20:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-30T02:23:12.935523+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "‘I Have Not Felt This Gut Punched Since 2008,’ Says ‘Big Short’ Investor Steve Eisman. He Wants Nvidia’s Board to Resign for Rehiring Jensen Huang and Says 60% of the S&P 500 Now Rides on One Trade",
+      "link": "https://247wallst.com/investing/2026/11/29/i-have-not-felt-this-gut-punched-since-2008-says-big-short-investor-steve-eisman-he-wants-nvidias-board-to-resign-for-rehiring-jensen-huang-and-says-60-of-the-sp-500-now-rides-on-one-trad/?.tsrc=rss",
+      "published": "Mon, 30 Nov 2026 01:17:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-30T02:23:12.935646+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "OpenAI just fired back at Apple with a serious claim",
+      "link": "https://www.thestreet.com/investing/stocks/openai-just-fired-back-at-apple-with-a-serious-claim?.tsrc=rss",
+      "published": "Mon, 30 Nov 2026 01:03:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-30T02:23:13.100261+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Tesla-SpaceX Merger Could Reportedly Cost $320B More — Why Starcloud CEO Thinks Elon Musk Should Wait Before Agreeing On Terms",
+      "link": "https://stocktwits.com/news-articles/markets/equity/tesla-spacex-merger-reportedly-cost-320b-more-starcloud-ceo-elon-musk-wait-terms/cNREUbbR9nV?.tsrc=rss",
+      "published": "Mon, 30 Nov 2026 01:22:43 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-30T02:23:13.985236+00:00"
+    },
+    {
+      "ticker": "AMD",
+      "title": "Why Retail Investors Are Watching AI Infrastructure Stocks For The Inference Shift",
+      "link": "https://finance.yahoo.com/technology/ai/articles/why-retail-investors-watching-ai-010749325.html?.tsrc=rss",
+      "published": "Mon, 30 Nov 2026 01:07:49 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-30T02:23:14.151415+00:00"
+    },
+    {
+      "ticker": "PLTR",
+      "title": "Palantir's Sales Multiple Has Nearly Halved This Year. Revenue, Not the Stock, Did the Work.",
+      "link": "https://www.fool.com/investing/2026/11/29/palantirs-sales-multiple-has-nearly-halved-this-year-revenue-not-the-stock-did-the-work/?.tsrc=rss",
+      "published": "Mon, 30 Nov 2026 01:55:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-30T02:23:15.402348+00:00"
+    },
+    {
+      "ticker": "ADBE",
+      "title": "The 3 Things That Would Make Me Rethink Adobe Stock",
+      "link": "https://www.fool.com/investing/2026/11/29/the-3-things-that-would-make-me-rethink-adobe-stock/?.tsrc=rss",
+      "published": "Mon, 30 Nov 2026 01:01:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-30T02:23:15.932190+00:00"
     }
   ]
 }
