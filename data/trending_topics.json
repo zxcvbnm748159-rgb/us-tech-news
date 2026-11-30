@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
   "window_days": 7,
-  "source_count": 1062,
+  "source_count": 1082,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 156,
+      "count": 161,
       "kind": "ticker"
     },
     {
@@ -18,7 +18,7 @@
       "search_terms": [
         "GOOGL"
       ],
-      "count": 98,
+      "count": 102,
       "kind": "ticker"
     },
     {
@@ -27,7 +27,16 @@
       "search_terms": [
         "TSLA"
       ],
-      "count": 77,
+      "count": 80,
+      "kind": "ticker"
+    },
+    {
+      "label": "AMZN",
+      "query": "AMZN",
+      "search_terms": [
+        "AMZN"
+      ],
+      "count": 75,
       "kind": "ticker"
     },
     {
@@ -45,16 +54,7 @@
       "search_terms": [
         "MSFT"
       ],
-      "count": 72,
-      "kind": "ticker"
-    },
-    {
-      "label": "AMZN",
-      "query": "AMZN",
-      "search_terms": [
-        "AMZN"
-      ],
-      "count": 71,
+      "count": 73,
       "kind": "ticker"
     },
     {
@@ -72,7 +72,16 @@
       "search_terms": [
         "META"
       ],
-      "count": 50,
+      "count": 51,
+      "kind": "ticker"
+    },
+    {
+      "label": "SNDK",
+      "query": "SNDK",
+      "search_terms": [
+        "SNDK"
+      ],
+      "count": 44,
       "kind": "ticker"
     },
     {
@@ -82,15 +91,6 @@
         "ORCL"
       ],
       "count": 43,
-      "kind": "ticker"
-    },
-    {
-      "label": "SNDK",
-      "query": "SNDK",
-      "search_terms": [
-        "SNDK"
-      ],
-      "count": 42,
       "kind": "ticker"
     },
     {
@@ -112,7 +112,7 @@
       "kind": "ticker"
     }
   ],
-  "updated_at": "2026-11-29T19:49:57.160400+00:00",
+  "updated_at": "2026-11-30T00:58:14.485675+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -14981,6 +14981,286 @@
       "sentiment": "positive",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-11-29T19:49:55.579627+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Dow Jones Futures Rise After Big Market Rally. SpaceX-Tesla Merger Seen Close.",
+      "link": "https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures-rise-after.html?.tsrc=rss",
+      "published": "Mon, 30 Nov 2026 00:37:21 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-30T00:58:10.596123+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "U.S. Export Controls Create a $70 Billion Opening for Nvidia’s Chinese Competitors",
+      "link": "https://247wallst.com/investing/2026/11/29/u-s-export-controls-create-a-70-billion-opening-for-nvidias-chinese-competitors/?.tsrc=rss",
+      "published": "Mon, 30 Nov 2026 00:34:18 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-30T00:58:10.596209+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Meet the Industrial Stock That Soared 18% the Day Jensen Huang Returned",
+      "link": "https://www.fool.com/investing/2026/11/29/meet-the-industrial-stock-that-soared-18-the-day-jensen-huang-returned/?.tsrc=rss",
+      "published": "Sun, 29 Nov 2026 23:50:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-30T00:58:10.596240+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Nvidia Is Down 30% Over the Past Month. Is This a Buying Opportunity or Is More Downside Ahead?",
+      "link": "https://www.fool.com/investing/2026/11/29/nvidia-is-down-30-in-from-time-frame-is-this-a-buying-opportunity-or-is-more-downside-ahead/?.tsrc=rss",
+      "published": "Sun, 29 Nov 2026 23:25:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-30T00:58:10.596314+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Stock Futures Edge Higher Ahead of Jobs Report, Huang’s Capitol Hill Trip",
+      "link": "https://finance.yahoo.com/m/591d3bdd-7825-3224-8a39-d0d3410b1391/stock-futures-edge-higher.html?.tsrc=rss",
+      "published": "Sun, 29 Nov 2026 23:04:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-30T00:58:10.596342+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Microsoft (MSFT) is Officially the #3 Stock Among Hedge Funds",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-officially-3-stock-233903756.html?.tsrc=rss",
+      "published": "Sun, 29 Nov 2026 23:39:03 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-30T00:58:10.906310+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Gene Munster Says AI Stock Owners “Will Be More Than Rewarded a Year From Now”",
+      "link": "https://247wallst.com/investing/2026/11/29/gene-munster-says-ai-stock-owners-will-be-more-than-rewarded-a-year-from-now/?.tsrc=rss",
+      "published": "Sun, 29 Nov 2026 22:17:16 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-30T00:58:11.127657+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "What Amazon Is Really Buying in Its Decart Deal",
+      "link": "https://www.fool.com/investing/2026/11/29/what-amazon-is-really-buying-in-its-decart-deal/?.tsrc=rss",
+      "published": "Sun, 29 Nov 2026 21:50:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-30T00:58:11.127696+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "3 Reasons to Buy and Hold Alphabet Stock Right Now",
+      "link": "https://www.fool.com/investing/2026/11/29/3-reasons-to-buy-and-hold-alphabet-stock-right-now/?.tsrc=rss",
+      "published": "Sun, 29 Nov 2026 21:20:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-30T00:58:11.127722+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "California’s billionaire tax failed, but the real wealth-tax experiment is happening in Florida — ‘the laws of economics remain undefeated’",
+      "link": "https://finance.yahoo.com/economy/policy/articles/california-billionaire-tax-failed-real-201121600.html?.tsrc=rss",
+      "published": "Sun, 29 Nov 2026 20:11:21 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-30T00:58:11.127796+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Amazon vs. Walmart: Where Would You Invest $1,000 Today?",
+      "link": "https://www.fool.com/coverage/better-buy/2026/11/29/amazon-vs-walmart-where-would-you-invest-usd1-000-today/?.tsrc=rss",
+      "published": "Mon, 30 Nov 2026 00:42:23 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-30T00:58:11.325007+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Walmart, Amazon, and Target set holiday returns policies",
+      "link": "https://www.thestreet.com/retail/holiday-return-policies-change-at-walmart-amazon-and-target?.tsrc=rss",
+      "published": "Mon, 30 Nov 2026 00:17:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-30T00:58:11.325071+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Amazon (AMZN) is Officially the #1 Stock Among Hedge Funds",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/amazon-amzn-officially-1-stock-232158334.html?.tsrc=rss",
+      "published": "Sun, 29 Nov 2026 23:21:58 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-30T00:58:11.325102+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Amazon owns James Bond, so why does 007 keep leaving Prime Video?",
+      "link": "https://www.thestreet.com/entertainment/amazon-owns-james-bond-so-why-does-007-keep-leaving-prime-video?.tsrc=rss",
+      "published": "Sun, 29 Nov 2026 22:33:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-30T00:58:11.325130+00:00"
+    },
+    {
+      "ticker": "META",
+      "title": "Meta Platforms (META) is Officially the #2 Stock Among Hedge Funds",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-officially-2-233200335.html?.tsrc=rss",
+      "published": "Sun, 29 Nov 2026 23:32:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-30T00:58:11.457191+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Tesla makes surprising move beyond electric cars",
+      "link": "https://www.thestreet.com/investing/tesla-humanoid-robot-surprising-move-beyond-electric-cars?.tsrc=rss",
+      "published": "Sun, 29 Nov 2026 22:17:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-30T00:58:11.624860+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Elon Musk Just Delivered a 5-Word Verdict on Jensen Huang's Return. Tesla and SpaceX Investors Should Pay Attention.",
+      "link": "https://www.fool.com/investing/2026/11/29/elon-musk-just-delivered-a-5-word-verdict-on-jensen-huangs-return-tesla-and-spacex-investors-should-pay-attention/?.tsrc=rss",
+      "published": "Sun, 29 Nov 2026 21:35:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-30T00:58:11.624949+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Is Tesla Stock Underperforming the Nasdaq?",
+      "link": "https://www.barchart.com/story/news/9049608/is-tesla-stock-underperforming-the-nasdaq?.tsrc=rss",
+      "published": "Sun, 29 Nov 2026 18:35:25 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-30T00:58:11.624972+00:00"
+    },
+    {
+      "ticker": "SNDK",
+      "title": "SanDisk rebounds 16%. Is the worst over?",
+      "link": "https://www.thestreet.com/investing/stocks/sndk-sandisk-stock-jumps-16-as-memory-stocks-rebound-from-the-ai-selloff-and-off-a-key-support-level?.tsrc=rss",
+      "published": "Sun, 29 Nov 2026 22:47:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-30T00:58:14.460182+00:00"
+    },
+    {
+      "ticker": "SNDK",
+      "title": "Sandisk Just Did Its 8-for-1 Stock Split. Now Is the Time to Buy.",
+      "link": "https://www.fool.com/investing/2026/11/29/sandisk-just-did-its-8-for-1-stock-split-now-is-the-time-to-buy/?.tsrc=rss",
+      "published": "Sun, 29 Nov 2026 20:39:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-11-30T00:58:14.460223+00:00"
     }
   ]
 }
