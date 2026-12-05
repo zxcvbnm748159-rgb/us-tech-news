@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
   "window_days": 7,
-  "source_count": 928,
+  "source_count": 945,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 111,
+      "count": 115,
       "kind": "ticker"
     },
     {
@@ -18,7 +18,7 @@
       "search_terms": [
         "TSLA"
       ],
-      "count": 77,
+      "count": 78,
       "kind": "ticker"
     },
     {
@@ -27,7 +27,7 @@
       "search_terms": [
         "GOOGL"
       ],
-      "count": 73,
+      "count": 76,
       "kind": "ticker"
     },
     {
@@ -36,7 +36,7 @@
       "search_terms": [
         "AMZN"
       ],
-      "count": 66,
+      "count": 67,
       "kind": "ticker"
     },
     {
@@ -45,16 +45,7 @@
       "search_terms": [
         "MSFT"
       ],
-      "count": 58,
-      "kind": "ticker"
-    },
-    {
-      "label": "AAPL",
-      "query": "AAPL",
-      "search_terms": [
-        "AAPL"
-      ],
-      "count": 51,
+      "count": 59,
       "kind": "ticker"
     },
     {
@@ -66,8 +57,17 @@
         "accelerator",
         "semiconductor"
       ],
-      "count": 51,
+      "count": 52,
       "kind": "topic"
+    },
+    {
+      "label": "AAPL",
+      "query": "AAPL",
+      "search_terms": [
+        "AAPL"
+      ],
+      "count": 51,
+      "kind": "ticker"
     },
     {
       "label": "SNDK",
@@ -75,7 +75,7 @@
       "search_terms": [
         "SNDK"
       ],
-      "count": 43,
+      "count": 44,
       "kind": "ticker"
     },
     {
@@ -84,7 +84,7 @@
       "search_terms": [
         "ORCL"
       ],
-      "count": 42,
+      "count": 43,
       "kind": "ticker"
     },
     {
@@ -115,7 +115,7 @@
       "kind": "ticker"
     }
   ],
-  "updated_at": "2026-12-05T13:34:39.379244+00:00",
+  "updated_at": "2026-12-05T15:01:58.752487+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -13108,6 +13108,244 @@
       "sentiment": "neutral",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-12-05T13:34:39.359246+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors.",
+      "link": "https://www.fool.com/investing/2026/12/05/amazon-just-launched-a-frontier-ai-model-that-runs-entirely-on-its-own-chips-here-s-what-that-means-for-nvidia-investors/?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 14:21:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T15:01:55.851736+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Forget Nvidia: Cerebras Has More to Lose From OpenAI’s Revenue Stall",
+      "link": "https://www.tikr.com/blog/forget-nvidia-cerebras-has-more-to-lose-from-openais-revenue-stall?ref=yahoofinance&tlnk=yf-261205-884m96v7&.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 14:05:28 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T15:01:55.851835+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "The Nvidia Bump Is Mostly Gone for Cerebras Stock",
+      "link": "https://247wallst.com/investing/2026/12/05/the-nvidia-bump-is-mostly-gone-for-cerebras-stock/?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 13:37:05 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T15:01:55.851861+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "How to Know If You Have Enough to Retire in 2028 — A Simple Framework",
+      "link": "https://www.fool.com/retirement/2026/12/05/how-to-know-if-you-have-enough-to-retire-in-2028-a-simple-framework/?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 13:35:16 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T15:01:55.851891+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Vineland Residents Sued Over “62 Gas Generators.” Nebius Has a $17.4 Billion Microsoft Deal Riding on the Site",
+      "link": "https://www.tikr.com/blog/vineland-residents-sued-over-62-gas-generators-nebius-has-a-17-4-billion-microsoft-deal-riding-on-the-site?ref=yahoofinance&tlnk=yf-261205-7wj456q2&.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 03:24:51 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T15:01:56.079958+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Elon Musk Is Becoming the Landlord of the AI Industry. And the Rent Is Nearly $1 Billion a Month.",
+      "link": "https://finance.yahoo.com/technology/ai/articles/elon-musk-becoming-landlord-ai-140000756.html?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 14:00:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T15:01:56.219898+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Tesla’s Robotaxi Is “Coming Next” to Las Vegas, Where Uber Already Runs Driverless Rivals",
+      "link": "https://www.tikr.com/blog/teslas-robotaxi-is-coming-next-to-las-vegas-where-uber-already-runs-driverless-rivals?ref=yahoofinance&tlnk=yf-261205-pf259g8q&.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 13:36:14 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T15:01:56.219948+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Africa’s richest man pitched a ‘people’s IPO.’ He made $29 billion; debut-day buyers are underwater",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/africa-richest-man-pitched-people-105300950.html?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 10:53:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T15:01:56.219999+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "310,000 refugees in jobs since 2022: How Chobani founder’s Tent network made the case to employers",
+      "link": "https://finance.yahoo.com/small-business/articles/310-000-refugees-jobs-since-111500152.html?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 11:15:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T15:01:56.344214+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "If You Had Invested $10,000 in Tesla Instead of an S&P 500 ETF, How Much Would You Have Today?",
+      "link": "https://247wallst.com/investing/2026/12/05/if-you-had-invested-10000-in-tesla-instead-of-an-sp-500-etf-how-much-would-you-have-today/?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 14:33:46 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T15:01:56.624714+00:00"
+    },
+    {
+      "ticker": "ORCL",
+      "title": "Why the ultrawealthy borrow money they don’t need: inside ‘buy, borrow, die,’ the tax strategy that outlasted California’s billionaire tax fight",
+      "link": "https://finance.yahoo.com/economy/policy/articles/why-ultrawealthy-borrow-money-don-113800944.html?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 11:38:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T15:01:57.022358+00:00"
+    },
+    {
+      "ticker": "SMCI",
+      "title": "Supermicro Stock Faces Dense Storage Launch And Compliance Questions",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/supermicro-stock-faces-dense-storage-131035232.html?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 13:10:35 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T15:01:57.799650+00:00"
+    },
+    {
+      "ticker": "IBM",
+      "title": "The Best Stock for the Quantum Encryption Scare Might Be 115 Years Old",
+      "link": "https://www.fool.com/investing/2026/12/05/the-best-stock-for-the-quantum-encryption-scare-might-be-115-years-old/?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 14:32:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T15:01:57.930400+00:00"
+    },
+    {
+      "ticker": "IBM",
+      "title": "Nvidia Should 'Take Lumps and Get On With It': Former IBM CEO",
+      "link": "https://finance.yahoo.com/video/nvidia-lumps-former-ibm-ceo-130846314.html?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 13:08:46 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T15:01:57.930439+00:00"
+    },
+    {
+      "ticker": "TSM",
+      "title": "Taiwan Semiconductor Has No Real Rival, and That's Why It's a No-Brainer Buy",
+      "link": "https://www.fool.com/investing/2026/12/05/taiwan-semiconductor-tsmc-stock-no-real-rival-why-no-brainer-buy/?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 13:35:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T15:01:58.180982+00:00"
+    },
+    {
+      "ticker": "ONDS",
+      "title": "Ondas Lost 18% in a Month Despite Record Revenue. Now Its CEO Won’t Pursue “Growth for Its Own Sake”",
+      "link": "https://www.tikr.com/blog/ondas-lost-18-in-a-month-despite-record-revenue-now-its-ceo-wont-pursue-growth-for-its-own-sake?ref=yahoofinance&tlnk=yf-261205-2jc9c4cc&.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 08:28:55 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T15:01:58.593507+00:00"
+    },
+    {
+      "ticker": "SNDK",
+      "title": "Here's What a $10,000 Investment in Sandisk (SNDK) Stock -- Which Recently Split 8 for 1 -- Could Be Worth in 2027, 2030, and 2035",
+      "link": "https://www.fool.com/investing/2026/12/05/here-s-what-a-usd10-000-investment-in-sandisk-sndk-stock-which-recently-split-8-for-1-could-be-worth-in-2027-2030-and-2035/?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 14:35:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T15:01:58.729677+00:00"
     }
   ]
 }
