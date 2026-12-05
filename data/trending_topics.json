@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
   "window_days": 7,
-  "source_count": 949,
+  "source_count": 975,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 121,
+      "count": 125,
       "kind": "ticker"
     },
     {
@@ -18,7 +18,7 @@
       "search_terms": [
         "TSLA"
       ],
-      "count": 78,
+      "count": 81,
       "kind": "ticker"
     },
     {
@@ -27,7 +27,7 @@
       "search_terms": [
         "GOOGL"
       ],
-      "count": 73,
+      "count": 77,
       "kind": "ticker"
     },
     {
@@ -36,7 +36,7 @@
       "search_terms": [
         "AMZN"
       ],
-      "count": 68,
+      "count": 71,
       "kind": "ticker"
     },
     {
@@ -54,7 +54,7 @@
       "search_terms": [
         "AAPL"
       ],
-      "count": 54,
+      "count": 55,
       "kind": "ticker"
     },
     {
@@ -66,7 +66,7 @@
         "accelerator",
         "semiconductor"
       ],
-      "count": 49,
+      "count": 52,
       "kind": "topic"
     },
     {
@@ -75,7 +75,7 @@
       "search_terms": [
         "AMD"
       ],
-      "count": 44,
+      "count": 45,
       "kind": "ticker"
     },
     {
@@ -97,6 +97,15 @@
       "kind": "ticker"
     },
     {
+      "label": "CRM",
+      "query": "CRM",
+      "search_terms": [
+        "CRM"
+      ],
+      "count": 41,
+      "kind": "ticker"
+    },
+    {
       "label": "PLTR",
       "query": "PLTR",
       "search_terms": [
@@ -104,18 +113,9 @@
       ],
       "count": 41,
       "kind": "ticker"
-    },
-    {
-      "label": "CRM",
-      "query": "CRM",
-      "search_terms": [
-        "CRM"
-      ],
-      "count": 40,
-      "kind": "ticker"
     }
   ],
-  "updated_at": "2026-12-04T23:13:28.406107+00:00",
+  "updated_at": "2026-12-05T04:22:09.794500+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -13402,6 +13402,370 @@
       "sentiment": "negative",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-12-04T23:13:28.376043+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "3 AI Infrastructure Stocks Investors Are Watching Beyond Nvidia Stock",
+      "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-investors-031435599.html?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 03:14:35 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T04:22:05.951223+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Alibaba (BABA) Shifts From Nvidia Chips And Signs Vehicle AI Deal",
+      "link": "https://finance.yahoo.com/technology/ai/articles/alibaba-baba-shifts-nvidia-chips-021517894.html?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 02:15:17 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T04:22:05.951274+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "The $25,000 Social Security Income Limit That Could Cost You",
+      "link": "https://www.fool.com/retirement/2026/12/04/the-25000-social-security-income-limit-that-could-cost-you/?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 01:49:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T04:22:05.951329+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Nvidia delays quarterly report over Huang’s affair",
+      "link": "https://www.telegraph.co.uk/business/2026/12/05/nvidia-delays-quarterly-report-over-jensen-huang-affair/?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 01:34:49 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T04:22:05.951350+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Warren Buffett Said He Didn't Understand Tech. Here's How Apple Became Berkshire Hathaway's Biggest Winner of All Time.",
+      "link": "https://www.fool.com/investing/2026/12/04/warren-buffett-said-he-didn-t-understand-tech-here-s-how-apple-became-berkshire-hathaway-s-biggest-winner-of-all-time/?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 00:42:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T04:22:06.145594+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Google reveals major deadline amid quantum risks",
+      "link": "https://www.thestreet.com/crypto/policy/google-reveals-major-deadline-amid-quantum-risks?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 01:00:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T04:22:06.595285+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Standard Chartered revises Bitcoin price targets on AI threats",
+      "link": "https://www.thestreet.com/crypto/markets/standard-chartered-revises-bitcoin-price-targets-on-ai-threats?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 00:06:51 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T04:22:06.595338+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Warren Buffett: How He Did It",
+      "link": "https://finance.yahoo.com/m/77cb51a3-c2dc-3788-b534-0006350f94b0/warren-buffett%3A-how-he-did-it.html?.tsrc=rss",
+      "published": "Fri, 04 Dec 2026 22:54:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T04:22:06.595355+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "We Found a Use for AI: SEC Filings",
+      "link": "https://finance.yahoo.com/m/765dedca-3249-3335-81c4-66dc2101f9b6/we-found-a-use-for-ai%3A-sec.html?.tsrc=rss",
+      "published": "Fri, 04 Dec 2026 22:50:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T04:22:06.595374+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Cathie Wood-Led ARK Invest Sells PLTR, AMZN, SHOP, NET Stocks — But Loads Up On This Biotech Company Working On CRISPR Tech",
+      "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-invest-sells-pltr-amzn-shop-net-buys-beam/cN5JpPIR9sY?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 03:59:12 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T04:22:06.734693+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Why Amazon fits this portfolio manager's defensive strategy",
+      "link": "https://www.thestreet.com/investing/why-amazon-and-ferguson-fit-this-portfolio-managers-defensive-strategy?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 01:25:19 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T04:22:06.734814+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "How to Play AMZN Stock as Amazon Rolls Out Project C2",
+      "link": "https://www.barchart.com/story/news/9148379/how-to-play-amzn-stock-as-amazon-rolls-out-project-c2?.tsrc=rss",
+      "published": "Fri, 04 Dec 2026 21:55:19 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T04:22:06.734954+00:00"
+    },
+    {
+      "ticker": "META",
+      "title": "CoreWeave borrows like a blue chip as its bonds trade like junk",
+      "link": "https://www.thestreet.com/investing/coreweave-borrows-like-blue-chip-bonds-trade-like-junk?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 02:37:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T04:22:06.923606+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Musk Says Taxi Life Is Hard. That's Exactly Why Cybercab Might Work.",
+      "link": "https://www.fool.com/investing/2026/12/04/musk-says-taxi-life-is-hard-that-s-exactly-why-cybercab-might-work/?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 01:11:34 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T04:22:07.061568+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "A SpaceX Deal Could Reward Tesla Shareholders. Here's What to Check.",
+      "link": "https://www.fool.com/investing/2026/12/04/a-spacex-deal-could-reward-tesla-shareholders-here-s-what-to-check/?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 00:15:28 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T04:22:07.061617+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Elon Musk’s Tesla Scraps AI4.5 Chip Over Memory Issues, Eyes AI5 and AI6 for Cars: Report",
+      "link": "https://finance.yahoo.com/technology/ai/articles/elon-musk-tesla-scraps-ai4-233005719.html?.tsrc=rss",
+      "published": "Fri, 04 Dec 2026 23:30:05 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T04:22:07.061648+00:00"
+    },
+    {
+      "ticker": "AMD",
+      "title": "Jensen Huang Got a Brutal Bipartisan Grilling This Week. AMD CEO Lisa Su Joined President Trump at Taiwan Semiconductor's Groundbreaking.",
+      "link": "https://www.barchart.com/story/news/9147319/jensen-huang-got-a-brutal-bipartisan-grilling-this-week-amd-ceo-lisa-su-joined-president-trump-at-taiwan-semiconductor-s-groundbreaking?.tsrc=rss",
+      "published": "Fri, 04 Dec 2026 20:56:57 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T04:22:07.244313+00:00"
+    },
+    {
+      "ticker": "AVGO",
+      "title": "Is Broadcom Stock a Buy After OpenAI Reportedly Fell Short of Its Sales Target?",
+      "link": "https://www.fool.com/investing/2026/12/04/is-broadcom-stock-a-buy-after-openai-reportedly-fell-short-of-its-sales-target/?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 04:01:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T04:22:07.403752+00:00"
+    },
+    {
+      "ticker": "AVGO",
+      "title": "Why Broadcom Is Morgan Stanley’s New Top AI Chip Stock",
+      "link": "https://www.barchart.com/story/news/9147173/why-broadcom-is-morgan-stanleys-new-top-ai-chip-stock?.tsrc=rss",
+      "published": "Fri, 04 Dec 2026 20:47:07 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T04:22:07.403817+00:00"
+    },
+    {
+      "ticker": "CRM",
+      "title": "Salesforce’s Revenue Grew 13%, but Its Stock Is Down 30% This Year. One CNBC Trader Is Buying",
+      "link": "https://247wallst.com/investing/2026/12/04/salesforces-revenue-grew-13-but-its-stock-is-down-30-this-year-one-cnbc-trader-is-buying/?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 00:07:12 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T04:22:07.754544+00:00"
+    },
+    {
+      "ticker": "SMCI",
+      "title": "Nvidia is probing its ex-sales chief for his relationship with a Super Micro exec, and delays 10-Q filing due to weaknesses in internal controls",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-probing-ex-sales-chief-004515866.html?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 00:45:15 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T04:22:08.625899+00:00"
+    },
+    {
+      "ticker": "IBM",
+      "title": "Warren Buffett Said ‘I Was Wrong’ About IBM and Sold Every Share. A 72-Year-Old Who Kept Her 1,000 Shares Just Watched Them Jump 9% in a Day, and She Has Collected $85,000 in Dividends",
+      "link": "https://247wallst.com/investing/2026/12/04/warren-buffett-said-i-was-wrong-about-ibm-and-sold-every-share-a-72-year-old-who-kept-her-1000-shares-just-watched-them-jump-9-in-a-day-and-she-has-collected-85000-in-dividends/?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 02:47:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T04:22:08.814411+00:00"
+    },
+    {
+      "ticker": "IBM",
+      "title": "International Business Machines (IBM) is Amongst the Worst Names Within DJIA Index",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/international-business-machines-ibm-amongst-014503506.html?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 01:45:03 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T04:22:08.814462+00:00"
+    },
+    {
+      "ticker": "ADBE",
+      "title": "Is Adobe (ADBE) Becoming A Bigger Force In AI Retail Analytics?",
+      "link": "https://finance.yahoo.com/technology/ai/articles/adobe-adbe-becoming-bigger-force-231655129.html?.tsrc=rss",
+      "published": "Fri, 04 Dec 2026 23:16:55 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T04:22:08.976145+00:00"
+    },
+    {
+      "ticker": "TSM",
+      "title": "Micron vs. Taiwan Semiconductor: The Capex Supercycle Is Big Enough for Both. Here’s the Better Buy.",
+      "link": "https://www.fool.com/investing/2026/12/04/micron-vs-taiwan-semiconductor-the-capex-supercycle-is-big-enough-for-both-here-s-the-better-buy/?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 01:20:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T04:22:09.096441+00:00"
+    },
+    {
+      "ticker": "TSM",
+      "title": "3 Stocks Retail Investors Are Watching As TSMC Expands Its Arizona Chip Buildout",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/3-stocks-retail-investors-watching-001542364.html?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 00:15:42 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T04:22:09.096496+00:00"
     }
   ]
 }
