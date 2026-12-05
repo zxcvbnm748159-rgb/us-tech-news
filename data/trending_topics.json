@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
   "window_days": 7,
-  "source_count": 945,
+  "source_count": 977,
   "topics": [
     {
       "label": "NVDA",
@@ -9,16 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 115,
-      "kind": "ticker"
-    },
-    {
-      "label": "TSLA",
-      "query": "TSLA",
-      "search_terms": [
-        "TSLA"
-      ],
-      "count": 78,
+      "count": 119,
       "kind": "ticker"
     },
     {
@@ -27,7 +18,16 @@
       "search_terms": [
         "GOOGL"
       ],
-      "count": 76,
+      "count": 80,
+      "kind": "ticker"
+    },
+    {
+      "label": "TSLA",
+      "query": "TSLA",
+      "search_terms": [
+        "TSLA"
+      ],
+      "count": 80,
       "kind": "ticker"
     },
     {
@@ -36,7 +36,7 @@
       "search_terms": [
         "AMZN"
       ],
-      "count": 67,
+      "count": 68,
       "kind": "ticker"
     },
     {
@@ -45,7 +45,16 @@
       "search_terms": [
         "MSFT"
       ],
-      "count": 59,
+      "count": 62,
+      "kind": "ticker"
+    },
+    {
+      "label": "AAPL",
+      "query": "AAPL",
+      "search_terms": [
+        "AAPL"
+      ],
+      "count": 54,
       "kind": "ticker"
     },
     {
@@ -61,12 +70,12 @@
       "kind": "topic"
     },
     {
-      "label": "AAPL",
-      "query": "AAPL",
+      "label": "ORCL",
+      "query": "ORCL",
       "search_terms": [
-        "AAPL"
+        "ORCL"
       ],
-      "count": 51,
+      "count": 44,
       "kind": "ticker"
     },
     {
@@ -79,21 +88,12 @@
       "kind": "ticker"
     },
     {
-      "label": "ORCL",
-      "query": "ORCL",
-      "search_terms": [
-        "ORCL"
-      ],
-      "count": 43,
-      "kind": "ticker"
-    },
-    {
       "label": "AMD",
       "query": "AMD",
       "search_terms": [
         "AMD"
       ],
-      "count": 41,
+      "count": 42,
       "kind": "ticker"
     },
     {
@@ -115,7 +115,7 @@
       "kind": "ticker"
     }
   ],
-  "updated_at": "2026-12-05T15:01:58.752487+00:00",
+  "updated_at": "2026-12-05T21:29:46.343570+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -13346,6 +13346,454 @@
       "sentiment": "positive",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-12-05T15:01:58.729677+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "What $5,000 Invested in Enterprise Products Partners Pays You in Dividends Every Year",
+      "link": "https://www.fool.com/investing/2026/12/05/what-usd5000-invested-in-enterprise-products-partners-pays-you-in-dividends-every-year/?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 20:20:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T21:29:43.003797+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do",
+      "link": "https://www.fool.com/investing/2026/12/05/microsoft-stock-just-lost-usd320-billion-in-a-week-more-than-nvidia-here-s-what-investors-should-do/?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 20:19:47 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T21:29:43.003878+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Nvidia Is 42% Off Its All-Time High. What Would Make This Dip Worth Buying?",
+      "link": "https://www.fool.com/investing/2026/12/05/nvidia-is-37-off-its-all-time-high-what-would-make-this-dip-worth-buying/?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 20:18:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T21:29:43.003928+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Down 27% in the Past Month, Is Nvidia a No-Brainer Buy After Its Latest Earnings Report?",
+      "link": "https://www.fool.com/investing/2026/12/05/down-27-in-the-past-month-is-nvidia-a-no-brainer-buy-after-its-latest-earnings-report/?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 19:38:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T21:29:43.003955+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "What Apple Shareholders Got Right",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/apple-shareholders-got-200951763.html?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 20:09:51 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T21:29:43.203325+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Billionaire Duan Yongping’s H&H International Has 78% of Its $17.2 Billion Stock Portfolio in 3 Stocks, Led by Apple",
+      "link": "https://247wallst.com/investing/2026/12/05/billionaire-duan-yongpings-hh-international-has-78-of-its-17-2-billion-stock-portfolio-in-3-stocks-led-by-apple/?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 20:01:32 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T21:29:43.203373+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Quote Of The Day By Steve Jobs: 'Innovation Distinguishes Between A...'",
+      "link": "https://www.moneydigest.com/2331246/quote-of-the-day-steve-jobs-innovation-leadership/?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 11:30:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T21:29:43.203441+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Oracle, Broadcom and Microsoft Fell After OpenAI’s Reported Revenue Miss. How Safe Are Their Dividends?",
+      "link": "https://www.tikr.com/blog/oracle-broadcom-and-microsoft-fell-after-openais-reported-revenue-miss-how-safe-are-their-dividends?ref=yahoofinancedividend&tlnk=yf-261205-f422m346&.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 19:35:26 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T21:29:43.355418+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Microsoft Stock Just Had Its Worst Week Since March 2020",
+      "link": "https://247wallst.com/investing/2026/12/05/microsoft-stock-just-had-its-worst-week-since-march-2020/?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 17:03:36 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T21:29:43.355467+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Prediction: This Will Be Microsoft's Stock Price by the End of 2027",
+      "link": "https://www.fool.com/investing/2026/12/05/prediction-this-will-be-microsoft-s-stock-price-by-the-end-of-2027/?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 16:47:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T21:29:43.355491+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "David Sacks on Warren Buffett: He Wanted Businesses Simple Enough to Be “Run by Monkeys”",
+      "link": "https://247wallst.com/investing/2026/12/05/david-sacks-on-warren-buffett-he-wanted-businesses-simple-enough-to-be-run-by-monkeys/?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 18:17:07 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T21:29:43.503333+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
+      "link": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 16:01:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T21:29:43.503394+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Musk Says Cybercab Could Make “About 10 Times the Profit of the Cybertruck.” Uber and Lyft Are on the Other Side",
+      "link": "https://www.tikr.com/blog/musk-says-cybercab-could-make-about-10-times-the-profit-of-the-cybertruck-uber-and-lyft-are-on-the-other-side?ref=yahoofinance&tlnk=yf-261205-p93297p4&.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 15:56:48 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T21:29:43.503465+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "No Tesla App Store: Musk Says Its Install Base Is “Off by a Few Orders of Magnitude” From iOS",
+      "link": "https://www.tikr.com/blog/no-tesla-app-store-musk-says-its-install-base-is-off-by-a-few-orders-of-magnitude-from-ios?ref=yahoofinance&tlnk=yf-261205-3v8mxmg7&.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 14:51:05 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T21:29:43.503501+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Amazon makes returns harder for customers",
+      "link": "https://www.thestreet.com/retail/amazon-makes-returns-harder-for-customers?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 17:03:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T21:29:43.654055+00:00"
+    },
+    {
+      "ticker": "META",
+      "title": "Meta Platforms Has Been Dead Money This Year. Here's Why You Should Buy the Dip.",
+      "link": "https://www.fool.com/investing/2026/12/05/meta-platforms-has-been-dead-money-this-year-here-s-why-you-should-buy-the-dip/?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 18:50:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T21:29:43.820459+00:00"
+    },
+    {
+      "ticker": "META",
+      "title": "Meta’s Muse Puts Britain’s Banks on the Offensive Over AI Agents",
+      "link": "https://finance.yahoo.com/technology/ai/articles/meta-muse-puts-britain-banks-121500921.html?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 12:15:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T21:29:43.820513+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Musk Calls “a $2 Trillion Budget Deficit” Every Year “Pretty Significant.” Interest Now Tops Defense Spending",
+      "link": "https://www.tikr.com/blog/musk-calls-a-2-trillion-budget-deficit-every-year-pretty-significant-interest-now-tops-defense-spending?ref=yahoofinance&tlnk=yf-261205-hm35f4qh&.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 17:35:18 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T21:29:43.936077+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Tesla’s Fremont Optimus Line Is “Installed & Commissioned” at 1 Million a Year. But There’s a Price",
+      "link": "https://www.tikr.com/blog/teslas-fremont-optimus-line-is-installed-commissioned-at-1-million-a-year-but-theres-a-price?ref=yahoofinance&tlnk=yf-261205-9x384pp6&.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 15:24:04 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T21:29:43.936125+00:00"
+    },
+    {
+      "ticker": "AMD",
+      "title": "Advanced Micro Devices (AMD) Grapples With AI Demand Questions After A Major Customer Misses By 20%",
+      "link": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-grapples-180852048.html?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 18:08:52 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T21:29:44.083481+00:00"
+    },
+    {
+      "ticker": "AVGO",
+      "title": "Broadcom vs. Marvell Technology: Which Is the Better Custom ASIC Stock to Own for the Next 5 Years?",
+      "link": "https://www.fool.com/investing/2026/12/05/broadcom-vs-marvell-technology-which-is-the-better-custom-asic-stock-to-own-for-the-next-5-years/?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 17:35:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T21:29:44.214734+00:00"
+    },
+    {
+      "ticker": "AVGO",
+      "title": "Investing.com’s stocks to watch in the week ahead: December 7–11, 2026",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/investing-com-stocks-watch-week-162944338.html?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 16:29:44 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T21:29:44.214770+00:00"
+    },
+    {
+      "ticker": "ORCL",
+      "title": "Michael Burry sends a strong signal to Oracle stock investors",
+      "link": "https://www.thestreet.com/investing/stocks/michael-burry-sends-a-strong-signal-to-oracle-stock-investors?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 19:47:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T21:29:44.361460+00:00"
+    },
+    {
+      "ticker": "NFLX",
+      "title": "Netflix appears to have a movie night problem as YouTube surges",
+      "link": "https://www.thestreet.com/investing/netflix-movie-night-problem-bofa-warner-bros-hire-youtube?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 19:03:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T21:29:44.724045+00:00"
+    },
+    {
+      "ticker": "NFLX",
+      "title": "Netflix Stock’s P/E Is 17. Its 13-Year Median Is 55. Time to Buy the Dip?",
+      "link": "https://247wallst.com/investing/2026/12/05/netflix-stocks-p-e-is-17-its-13-year-median-is-55-time-to-buy-the-dip/?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 17:22:32 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T21:29:44.724084+00:00"
+    },
+    {
+      "ticker": "INTC",
+      "title": "A US government stake in Nvidia would cost more than $300 billion: Chart of the Day",
+      "link": "https://finance.yahoo.com/markets/article/a-us-government-stake-in-nvidia-would-cost-more-than-300-billion-chart-of-the-day-162754505.html?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 16:27:54 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T21:29:44.859254+00:00"
+    },
+    {
+      "ticker": "INTC",
+      "title": "Intel Is Up 45% in a Year. Doubling Its Server Chip Capacity Is “Still Not Enough.” Time to Buy?",
+      "link": "https://www.tikr.com/blog/intel-is-up-45-in-a-year-doubling-its-server-chip-capacity-is-still-not-enough-time-to-buy?ref=yahoofinance&tlnk=yf-261205-m9fv249f&.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 20:22:04 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T21:29:44.859296+00:00"
+    },
+    {
+      "ticker": "INTC",
+      "title": "Intel Lost 39% in Three Months. Its Data Center Sales Just Grew 78%",
+      "link": "https://www.tikr.com/blog/intel-lost-39-in-three-months-its-data-center-sales-just-grew-78?ref=yahoofinance&tlnk=yf-261205-p538jj4h&.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 20:21:35 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T21:29:44.859331+00:00"
+    },
+    {
+      "ticker": "INTC",
+      "title": "Musk Says US Chip Fabs Are “Optimistically 10 Percent” of Asia’s. That’s Intel’s Pitch",
+      "link": "https://www.tikr.com/blog/musk-says-us-chip-fabs-are-optimistically-10-percent-of-asias-thats-intels-pitch?ref=yahoofinance&tlnk=yf-261205-45q3r2vp&.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 17:51:04 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T21:29:44.859360+00:00"
+    },
+    {
+      "ticker": "ADBE",
+      "title": "This Tech Stock Looks Like a Bargain as Investors Overestimate AI Risks",
+      "link": "https://www.fool.com/investing/2026/12/05/this-tech-stock-looks-like-a-bargain-as-investors-overestimate-ai-risks/?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 15:31:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T21:29:45.596622+00:00"
+    },
+    {
+      "ticker": "TSM",
+      "title": "Lam Research Is Down 11% in a Month. TSMC’s CEO Tells Customers “I Don’t Have Any More Wafers to Share”",
+      "link": "https://www.tikr.com/blog/lam-research-is-down-11-in-a-month-tsmcs-ceo-tells-customers-i-dont-have-any-more-wafers-to-share?ref=yahoofinance&tlnk=yf-261205-5262w2j5&.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 19:06:32 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T21:29:45.746531+00:00"
+    },
+    {
+      "ticker": "TSM",
+      "title": "TSMC Is Down 26% From Its October High, but C.C. Wei Doesn’t Have “Any More Wafers to Share”",
+      "link": "https://www.tikr.com/blog/tsmc-is-down-26-from-its-october-high-but-c-c-wei-doesnt-have-any-more-wafers-to-share?ref=yahoofinance&tlnk=yf-261205-hqfg3gwh&.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 15:36:33 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T21:29:45.746577+00:00"
     }
   ]
 }
