@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
   "window_days": 7,
-  "source_count": 977,
+  "source_count": 990,
   "topics": [
     {
       "label": "NVDA",
@@ -9,16 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 119,
-      "kind": "ticker"
-    },
-    {
-      "label": "GOOGL",
-      "query": "GOOGL",
-      "search_terms": [
-        "GOOGL"
-      ],
-      "count": 80,
+      "count": 123,
       "kind": "ticker"
     },
     {
@@ -27,7 +18,16 @@
       "search_terms": [
         "TSLA"
       ],
-      "count": 80,
+      "count": 83,
+      "kind": "ticker"
+    },
+    {
+      "label": "GOOGL",
+      "query": "GOOGL",
+      "search_terms": [
+        "GOOGL"
+      ],
+      "count": 82,
       "kind": "ticker"
     },
     {
@@ -45,7 +45,7 @@
       "search_terms": [
         "MSFT"
       ],
-      "count": 62,
+      "count": 63,
       "kind": "ticker"
     },
     {
@@ -54,7 +54,7 @@
       "search_terms": [
         "AAPL"
       ],
-      "count": 54,
+      "count": 55,
       "kind": "ticker"
     },
     {
@@ -66,7 +66,7 @@
         "accelerator",
         "semiconductor"
       ],
-      "count": 52,
+      "count": 54,
       "kind": "topic"
     },
     {
@@ -93,7 +93,7 @@
       "search_terms": [
         "AMD"
       ],
-      "count": 42,
+      "count": 43,
       "kind": "ticker"
     },
     {
@@ -102,7 +102,7 @@
       "search_terms": [
         "CRM"
       ],
-      "count": 41,
+      "count": 42,
       "kind": "ticker"
     },
     {
@@ -115,7 +115,7 @@
       "kind": "ticker"
     }
   ],
-  "updated_at": "2026-12-05T21:29:46.343570+00:00",
+  "updated_at": "2026-12-05T23:43:07.106515+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -13794,6 +13794,188 @@
       "sentiment": "neutral",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-12-05T21:29:45.746577+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here’s the One I’d Invest in Today",
+      "link": "https://www.fool.com/investing/2026/12/05/amd-and-nvidia-are-2-of-the-leading-ai-chip-companies-here-s-the-one-i-d-invest-in-today/?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 23:15:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T23:43:04.983033+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "3 AI Chip Stocks to Watch Beyond Nvidia Stock้อน",
+      "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-watch-231137793.html?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 23:11:37 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T23:43:04.983075+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Maybe We'd Like to See These Guys Broken Up': Elizabeth Warren Takes Aim at Nvidia",
+      "link": "https://finance.yahoo.com/technology/articles/maybe-wed-see-guys-broken-223005021.html?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 22:30:05 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T23:43:04.983153+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Nvidia faces major governance and financial transparency risk",
+      "link": "https://www.thestreet.com/investing/nvidia-sec-filing-governance-crisis?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 21:51:33 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T23:43:04.983192+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Palo Alto Jumped 14% as Cybersecurity Stocks Rallied. Fundamentals Don’t Fully Justify the Rally.",
+      "link": "https://www.barchart.com/story/news/9157017/palo-alto-jumped-14-as-cybersecurity-stocks-rallied-fundamentals-dont-fully-justify-the-rally?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 17:00:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T23:43:05.063105+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Microsoft (MSFT) Deepens AI Tie With Multiyear Azure Commitment",
+      "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-deepens-ai-tie-210829951.html?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 21:08:29 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T23:43:05.140188+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Mark Zuckerberg, Meta give Wall Street something to consider",
+      "link": "https://www.thestreet.com/technology/mark-zuckerberg-meta-give-wall-street-something-to-consider?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 23:17:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T23:43:05.236328+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Jim Cramer: $4,000 in FANG Grew to $82,655 vs. $19,400 in the S&P 500",
+      "link": "https://247wallst.com/investing/2026/12/05/jim-cramer-4000-in-fang-grew-to-82655-vs-19400-in-the-sp-500/?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 22:07:21 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T23:43:05.236371+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Elon Musk Told Tesla Shareholders ‘Money Is So Necessary Today’ but Said 10 Years From Now, Currency in the Conventional Sense ‘Most Likely Will Not’ Be Relevant",
+      "link": "https://247wallst.com/investing/2026/12/05/elon-musk-told-tesla-shareholders-money-is-so-necessary-today-but-said-10-years-from-now-currency-in-the-conventional-sense-most-likely-will-not-be-relevant/?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 22:16:37 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T23:43:05.704164+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Tesla (TSLA) Stock Still Looks Expensive Despite Its 68% Run",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-stock-still-looks-220744748.html?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 22:07:44 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T23:43:05.704201+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Musk Says AI Won’t Shrink Tesla’s Software Team: Others Say It Will, “but That’s Not True of Us”",
+      "link": "https://www.tikr.com/blog/musk-says-ai-wont-shrink-teslas-software-team-others-say-it-will-but-thats-not-true-of-us?ref=yahoofinance&tlnk=yf-261205-w6955g6m&.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 22:05:23 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T23:43:05.704271+00:00"
+    },
+    {
+      "ticker": "AMD",
+      "title": "Core Scientific CEO speaks on tightening credit markets, AMD deal financing, CoreWeave credit risk",
+      "link": "https://blockspace.media/short/core-scientific-ceo-speaks-on-tightening-credit-markets-amd-deal-financing-coreweave-credit-risk/?.tsrc=rss",
+      "published": "Fri, 04 Dec 2026 22:32:12 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T23:43:05.788691+00:00"
+    },
+    {
+      "ticker": "CRM",
+      "title": "What Does Salesforce (CRM) ChatGPTforce Mean For Its AI Growth Story?",
+      "link": "https://finance.yahoo.com/technology/ai/articles/does-salesforce-crm-chatgptforce-mean-230958661.html?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 23:09:58 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-05T23:43:06.048035+00:00"
     }
   ]
 }
