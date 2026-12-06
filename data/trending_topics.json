@@ -1,7 +1,7 @@
 {
   "date": "2026-12-06",
   "window_days": 7,
-  "source_count": 971,
+  "source_count": 997,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 112,
+      "count": 117,
       "kind": "ticker"
     },
     {
@@ -18,7 +18,7 @@
       "search_terms": [
         "TSLA"
       ],
-      "count": 87,
+      "count": 89,
       "kind": "ticker"
     },
     {
@@ -27,7 +27,7 @@
       "search_terms": [
         "GOOGL"
       ],
-      "count": 81,
+      "count": 86,
       "kind": "ticker"
     },
     {
@@ -36,7 +36,7 @@
       "search_terms": [
         "AMZN"
       ],
-      "count": 60,
+      "count": 62,
       "kind": "ticker"
     },
     {
@@ -45,7 +45,7 @@
       "search_terms": [
         "MSFT"
       ],
-      "count": 60,
+      "count": 61,
       "kind": "ticker"
     },
     {
@@ -54,7 +54,7 @@
       "search_terms": [
         "AAPL"
       ],
-      "count": 59,
+      "count": 60,
       "kind": "ticker"
     },
     {
@@ -75,7 +75,7 @@
       "search_terms": [
         "ORCL"
       ],
-      "count": 44,
+      "count": 45,
       "kind": "ticker"
     },
     {
@@ -84,7 +84,7 @@
       "search_terms": [
         "SNDK"
       ],
-      "count": 44,
+      "count": 45,
       "kind": "ticker"
     },
     {
@@ -92,6 +92,15 @@
       "query": "AVGO",
       "search_terms": [
         "AVGO"
+      ],
+      "count": 44,
+      "kind": "ticker"
+    },
+    {
+      "label": "META",
+      "query": "META",
+      "search_terms": [
+        "META"
       ],
       "count": 42,
       "kind": "ticker"
@@ -104,18 +113,9 @@
       ],
       "count": 41,
       "kind": "ticker"
-    },
-    {
-      "label": "META",
-      "query": "META",
-      "search_terms": [
-        "META"
-      ],
-      "count": 41,
-      "kind": "ticker"
     }
   ],
-  "updated_at": "2026-12-06T18:58:04.830405+00:00",
+  "updated_at": "2026-12-06T23:49:19.490484+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -13710,6 +13710,370 @@
       "sentiment": "neutral",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-12-06T18:58:04.799737+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Dow Jones Futures Rise With Nvidia In Focus. 23-Hour Trading Begins Tonight.",
+      "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-rise-with.html?.tsrc=rss",
+      "published": "Sun, 06 Dec 2026 23:35:45 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T23:49:14.635941+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Cramer Says Jensen Huang Needs a Trump Pardon to Keep Running Nvidia",
+      "link": "https://beincrypto.com/cramer-jensen-huang-trump-pardon/?.tsrc=rss",
+      "published": "Sun, 06 Dec 2026 23:00:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T23:49:14.636034+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Why AI Wiz Turned Hedge Fund Manager Leopold Aschenbrenner is Bearish on Nvidia and Bullish on These AI Stocks",
+      "link": "https://www.fool.com/investing/2026/12/06/why-ai-wiz-turned-hedge-fund-manager-leopold-aschenbrenner-is-bearish-on-nvidia-and-bullish-on-these-ai-stocks/?.tsrc=rss",
+      "published": "Sun, 06 Dec 2026 22:20:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T23:49:14.636083+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Nvidia Turned $1,000 Into $62,810 in 10 Years, Even After Falling 42% Since October",
+      "link": "https://www.tikr.com/blog/nvidia-turned-1000-into-62484-in-10-years-even-after-falling-42-since-october?ref=yahoofinance&tlnk=yf-261206-9wx5hrm6&.tsrc=rss",
+      "published": "Sun, 06 Dec 2026 22:06:25 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T23:49:14.636152+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Macro Hedge Funds Just Couldn’t Resist the AI Stock Boom",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/macro-hedge-funds-just-couldn-220029703.html?.tsrc=rss",
+      "published": "Sun, 06 Dec 2026 22:00:29 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T23:49:14.636187+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Apple vs. ASML: Which Stock Is a Better Buy for 2027?",
+      "link": "https://www.fool.com/coverage/better-buy/2026/12/06/apple-vs-asml-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+      "published": "Sun, 06 Dec 2026 19:18:19 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T23:49:14.855719+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Microsoft And 2 Top Undervalued Stocks To Watch",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-2-top-undervalued-stocks-231517141.html?.tsrc=rss",
+      "published": "Sun, 06 Dec 2026 23:15:17 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T23:49:15.076761+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "1 Reason Alphabet Could Be the Best Quantum Computing Stock to Buy Before 2027",
+      "link": "https://www.fool.com/investing/2026/12/06/1-reason-alphabet-could-be-the-best-quantum-computing-stock-to-buy-before-2027/?.tsrc=rss",
+      "published": "Sun, 06 Dec 2026 21:50:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T23:49:15.308325+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Broadcom's $115B AI promise faces its biggest test yet",
+      "link": "https://www.thestreet.com/investing/stocks/broadcom-115b-ai-promise-faces-biggest-test-yet?.tsrc=rss",
+      "published": "Sun, 06 Dec 2026 21:33:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T23:49:15.308386+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "What Is Alphabet (GOOGL) Turning Google Search Into By 2027?",
+      "link": "https://finance.yahoo.com/technology/ai/articles/alphabet-googl-turning-google-search-211028314.html?.tsrc=rss",
+      "published": "Sun, 06 Dec 2026 21:10:28 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T23:49:15.308421+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "George Soros and 4 Other Big Funds Bought Fervo Energy Last Quarter, While 6 Sold. Who’s Right?",
+      "link": "https://www.tikr.com/blog/george-soros-and-4-other-big-funds-bought-fervo-energy-last-quarter-while-6-sold-whos-right?ref=yahoofinance&tlnk=yf-261206-h8h4c65w&.tsrc=rss",
+      "published": "Sun, 06 Dec 2026 20:05:20 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T23:49:15.308491+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Elon Musk Says Google Wants More SpaceX Compute. Here's What He Didn't Say.",
+      "link": "https://www.fool.com/investing/2026/12/06/elon-musk-says-google-wants-more-spacex-compute-here-s-what-he-didn-t-say/?.tsrc=rss",
+      "published": "Sun, 06 Dec 2026 19:06:34 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T23:49:15.308524+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Walmart Says Instant Checkout Converted at “Roughly a Third” the Rate of Its Site. Amazon Was Right to Block Bots",
+      "link": "https://www.tikr.com/blog/walmart-says-instant-checkout-converted-at-roughly-a-third-the-rate-of-its-site-amazon-was-right-to-block-bots?ref=yahoofinance&tlnk=yf-261206-7crq5597&.tsrc=rss",
+      "published": "Sun, 06 Dec 2026 23:05:21 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T23:49:15.507764+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Harvard finds just 2.9% of Americans pay for AI, and the biggest providers keep fewer than half their subscribers a year",
+      "link": "https://finance.yahoo.com/technology/ai/articles/harvard-finds-just-2-9-161227420.html?.tsrc=rss",
+      "published": "Sun, 06 Dec 2026 16:12:27 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T23:49:15.507846+00:00"
+    },
+    {
+      "ticker": "META",
+      "title": "Meta (META) Charged By EU Over Digital Services Act Scam Ads",
+      "link": "https://finance.yahoo.com/technology/ai/articles/meta-meta-charged-eu-over-200604787.html?.tsrc=rss",
+      "published": "Sun, 06 Dec 2026 20:06:04 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T23:49:15.746042+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Could Tesla’s robotaxis become a multibillion-dollar cash machine?",
+      "link": "https://finance.yahoo.com/technology/ai/articles/could-tesla-robotaxis-become-multibillion-203638038.html?.tsrc=rss",
+      "published": "Sun, 06 Dec 2026 20:36:38 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T23:49:15.956510+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Jensen Huang Says ‘Physical AI Has Arrived.’ These Are the Top 10 Robotics and Physical AI Stocks Already Making Money From It.",
+      "link": "https://www.barchart.com/story/news/9162016/jensen-huang-says-physical-ai-has-arrived-these-are-the-top-10-robotics-and-physical-ai-stocks-already-making-money-from-it?.tsrc=rss",
+      "published": "Sun, 06 Dec 2026 16:48:16 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T23:49:15.956606+00:00"
+    },
+    {
+      "ticker": "AVGO",
+      "title": "Why Are Broadcom (AVGO) Shares Falling On AI Demand And Regulatory Worries?",
+      "link": "https://finance.yahoo.com/technology/ai/articles/why-broadcom-avgo-shares-falling-231315731.html?.tsrc=rss",
+      "published": "Sun, 06 Dec 2026 23:13:15 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T23:49:16.469819+00:00"
+    },
+    {
+      "ticker": "AVGO",
+      "title": "Fed Interest Rates, Home Sales, Broadcom, Costco, Toll Brothers, Lululemon, and More to Watch This Week",
+      "link": "https://finance.yahoo.com/m/0e571dc3-4ef0-373a-bc48-cb115d67ccae/fed-interest-rates%2C-home.html?.tsrc=rss",
+      "published": "Sun, 06 Dec 2026 19:00:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T23:49:16.469882+00:00"
+    },
+    {
+      "ticker": "ORCL",
+      "title": "A $3.2 Billion Fund Bought These 3 Dividend Stocks Last Quarter",
+      "link": "https://www.tikr.com/blog/a-3-2-billion-fund-bought-these-3-dividend-stocks-last-quarter-2?ref=yahoofinancedividend&tlnk=yf-261206-j26366mm&.tsrc=rss",
+      "published": "Sun, 06 Dec 2026 20:50:26 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T23:49:16.688139+00:00"
+    },
+    {
+      "ticker": "INTC",
+      "title": "Intel Stock Faces Softer AI Demand Questions What's Changed",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/intel-stock-faces-softer-ai-211013194.html?.tsrc=rss",
+      "published": "Sun, 06 Dec 2026 21:10:13 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T23:49:17.361027+00:00"
+    },
+    {
+      "ticker": "INTC",
+      "title": "Intel and Micron Stock Have Each Lost at Least 40% Since June. Only 1 Looks Better Set Up for 2027 to Me.",
+      "link": "https://www.fool.com/investing/2026/12/06/intel-and-micron-stock-have-each-lost-at-least-40-since-june-only-1-looks-better-set-up-for-2027-to-me/?.tsrc=rss",
+      "published": "Sun, 06 Dec 2026 19:13:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T23:49:17.361135+00:00"
+    },
+    {
+      "ticker": "SMCI",
+      "title": "Super Micro Just Posted a $19.9 Billion Quarter. Why Is the Stock Down 48% in Six Months?",
+      "link": "https://www.tikr.com/blog/super-micro-just-posted-a-19-9-billion-quarter-why-is-the-stock-down-48-in-six-months?ref=yahoofinance&tlnk=yf-261206-j45vrg72&.tsrc=rss",
+      "published": "Sun, 06 Dec 2026 19:17:36 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T23:49:17.971590+00:00"
+    },
+    {
+      "ticker": "IBM",
+      "title": "1 Reason IBM Could Be the Best Quantum Computing Stock to Buy Before 2027",
+      "link": "https://www.fool.com/investing/2026/12/06/1-reason-ibm-could-be-the-best-quantum-computing-stock-to-buy-before-2027/?.tsrc=rss",
+      "published": "Sun, 06 Dec 2026 20:33:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T23:49:18.180027+00:00"
+    },
+    {
+      "ticker": "ADBE",
+      "title": "Adobe vs. Arista Networks: Which Stock Is a Better Buy for 2027?",
+      "link": "https://www.fool.com/coverage/better-buy/2026/12/06/adobe-vs-arista-networks-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+      "published": "Sun, 06 Dec 2026 22:23:46 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T23:49:18.365062+00:00"
+    },
+    {
+      "ticker": "SNDK",
+      "title": "Is Sandisk Stock a Buy Right Now?",
+      "link": "https://www.fool.com/investing/2026/12/06/is-sandisk-stock-a-buy-right-now/?.tsrc=rss",
+      "published": "Sun, 06 Dec 2026 20:35:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T23:49:19.459088+00:00"
     }
   ]
 }
