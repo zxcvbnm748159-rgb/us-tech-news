@@ -1,7 +1,7 @@
 {
   "date": "2026-12-06",
   "window_days": 7,
-  "source_count": 910,
+  "source_count": 921,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 98,
+      "count": 103,
       "kind": "ticker"
     },
     {
@@ -18,7 +18,7 @@
       "search_terms": [
         "TSLA"
       ],
-      "count": 79,
+      "count": 82,
       "kind": "ticker"
     },
     {
@@ -27,7 +27,7 @@
       "search_terms": [
         "GOOGL"
       ],
-      "count": 71,
+      "count": 72,
       "kind": "ticker"
     },
     {
@@ -54,7 +54,7 @@
       "search_terms": [
         "AAPL"
       ],
-      "count": 54,
+      "count": 55,
       "kind": "ticker"
     },
     {
@@ -115,7 +115,7 @@
       "kind": "ticker"
     }
   ],
-  "updated_at": "2026-12-06T05:21:08.857688+00:00",
+  "updated_at": "2026-12-06T10:52:52.039730+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -12856,6 +12856,160 @@
       "sentiment": "neutral",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-12-06T05:21:06.324613+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "The Stock Market Dropped Into Correction Territory. Investors Should Do This Right Now.",
+      "link": "https://www.fool.com/investing/2026/12/06/stock-market-dropped-into-correction-investors-do-this-now/?.tsrc=rss",
+      "published": "Sun, 06 Dec 2026 10:27:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T10:52:42.861143+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Got $1,000? 2 High-Yield Pipeline Stocks to Buy Before 2027",
+      "link": "https://www.fool.com/investing/2026/12/06/got-usd1-000-2-high-yield-pipeline-stocks-to-buy-before-2027/?.tsrc=rss",
+      "published": "Sun, 06 Dec 2026 10:25:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T10:52:42.861186+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "With ULA and Blue Origin Grounded, Can Europe Save Amazon's LEO Satellite Plans?",
+      "link": "https://www.fool.com/investing/2026/12/06/ula-and-blue-origin-grounded-can-europe-save-amazon-leo-satellite-plans/?.tsrc=rss",
+      "published": "Sun, 06 Dec 2026 10:25:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T10:52:42.861247+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "1 Stock to Buy and Hold Forever Now That the AI Trade Is Cracking",
+      "link": "https://www.fool.com/investing/2026/12/06/1-stock-to-buy-and-hold-forever-now-that-the-ai-trade-is-cracking/?.tsrc=rss",
+      "published": "Sun, 06 Dec 2026 10:04:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T10:52:42.861271+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "MU, SNDK Valuations Sink As Analysts Bet On Memory Bust — Beth Kindig Explains Why Wall Street Could Be Wrong",
+      "link": "https://stocktwits.com/news-articles/markets/equity/mu-sndk-valuations-sink-analysts-bet-memory-bust-beth-kindig-wall-street-wrong/cN5fdraR9sU?.tsrc=rss",
+      "published": "Sun, 06 Dec 2026 09:17:16 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T10:52:42.861326+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Dan Ives Calls Apple “the Single Best Buy Here.” Here’s What It Has to Deliver",
+      "link": "https://www.tikr.com/blog/dan-ives-calls-apple-the-single-best-buy-here-heres-what-it-has-to-deliver?ref=yahoofinance&tlnk=yf-261206-cff38p89&.tsrc=rss",
+      "published": "Sun, 06 Dec 2026 06:27:42 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T10:52:43.189991+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Musk Wants a Cybercab “Every 5 Seconds.” Around the Clock, That’s 6.3 Million a Year",
+      "link": "https://www.tikr.com/blog/musk-wants-a-cybercab-every-5-seconds-around-the-clock-thats-6-3-million-a-year?ref=yahoofinance&tlnk=yf-261206-g4cv8wvr&.tsrc=rss",
+      "published": "Sun, 06 Dec 2026 04:59:24 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T10:52:44.124326+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "SpaceX and Tesla Are Closing In on a Merger. Should You Buy SpaceX Stock Before They Do?",
+      "link": "https://www.fool.com/investing/2026/12/06/spacex-and-tesla-are-closing-in-on-a-merger-should-you-buy-spacex-stock-before-they-do/?.tsrc=rss",
+      "published": "Sun, 06 Dec 2026 09:35:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T10:52:45.375949+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Why Is Nobody Talking About the Hidden Risk in a SpaceX and Tesla Merger?",
+      "link": "https://www.fool.com/investing/2026/12/06/why-is-nobody-talking-about-the-hidden-risk-in-a-spacex-and-tesla-merger/?.tsrc=rss",
+      "published": "Sun, 06 Dec 2026 07:50:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T10:52:45.376014+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Musk Says EU-Wide and China FSD Approval Could Come “This Month.” That’s a New Front Against BYD",
+      "link": "https://www.tikr.com/blog/musk-says-eu-wide-and-china-fsd-approval-could-come-this-month-thats-a-new-front-against-byd?ref=yahoofinance&tlnk=yf-261206-f2j6g2wv&.tsrc=rss",
+      "published": "Sun, 06 Dec 2026 05:10:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T10:52:45.376068+00:00"
+    },
+    {
+      "ticker": "QCOM",
+      "title": "QUALCOMM: 3 Key Takeaways for Long-Term Investors",
+      "link": "https://www.fool.com/earnings/takeaways/2026/12/06/qualcomm-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
+      "published": "Sun, 06 Dec 2026 07:04:23 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T10:52:48.130661+00:00"
     }
   ]
 }

@@ -1,13 +1,54 @@
 {
   "date": "2026-12-06",
-  "score": null,
-  "label": "No data",
+  "score": 60,
+  "label": "Bullish",
   "counts": {
-    "positive": 0,
-    "negative": 0,
-    "neutral": 0
+    "positive": 3,
+    "negative": 2,
+    "neutral": 5
   },
-  "total": 0,
-  "updated_at": "2026-12-06T05:21:08.835541+00:00",
-  "articles": []
+  "total": 10,
+  "updated_at": "2026-12-06T10:52:52.020203+00:00",
+  "articles": [
+    {
+      "link": "https://www.fool.com/investing/2026/12/06/stock-market-dropped-into-correction-investors-do-this-now/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/06/got-usd1-000-2-high-yield-pipeline-stocks-to-buy-before-2027/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/06/ula-and-blue-origin-grounded-can-europe-save-amazon-leo-satellite-plans/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/06/1-stock-to-buy-and-hold-forever-now-that-the-ai-trade-is-cracking/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://stocktwits.com/news-articles/markets/equity/mu-sndk-valuations-sink-analysts-bet-memory-bust-beth-kindig-wall-street-wrong/cN5fdraR9sU?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://www.tikr.com/blog/dan-ives-calls-apple-the-single-best-buy-here-heres-what-it-has-to-deliver?ref=yahoofinance&tlnk=yf-261206-cff38p89&.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/06/spacex-and-tesla-are-closing-in-on-a-merger-should-you-buy-spacex-stock-before-they-do/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/06/why-is-nobody-talking-about-the-hidden-risk-in-a-spacex-and-tesla-merger/?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://www.tikr.com/blog/musk-says-eu-wide-and-china-fsd-approval-could-come-this-month-thats-a-new-front-against-byd?ref=yahoofinance&tlnk=yf-261206-f2j6g2wv&.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.fool.com/earnings/takeaways/2026/12/06/qualcomm-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
+      "sentiment": "neutral"
+    }
+  ]
 }
