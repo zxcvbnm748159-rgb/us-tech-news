@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
   "window_days": 7,
-  "source_count": 990,
+  "source_count": 1003,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 123,
+      "count": 125,
       "kind": "ticker"
     },
     {
@@ -18,7 +18,7 @@
       "search_terms": [
         "TSLA"
       ],
-      "count": 83,
+      "count": 87,
       "kind": "ticker"
     },
     {
@@ -27,7 +27,7 @@
       "search_terms": [
         "GOOGL"
       ],
-      "count": 82,
+      "count": 85,
       "kind": "ticker"
     },
     {
@@ -36,7 +36,7 @@
       "search_terms": [
         "AMZN"
       ],
-      "count": 68,
+      "count": 69,
       "kind": "ticker"
     },
     {
@@ -54,7 +54,7 @@
       "search_terms": [
         "AAPL"
       ],
-      "count": 55,
+      "count": 57,
       "kind": "ticker"
     },
     {
@@ -111,11 +111,11 @@
       "search_terms": [
         "PLTR"
       ],
-      "count": 41,
+      "count": 42,
       "kind": "ticker"
     }
   ],
-  "updated_at": "2026-12-05T23:43:07.106515+00:00",
+  "updated_at": "2026-12-06T02:36:10.710076+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -13976,6 +13976,188 @@
       "sentiment": "positive",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-12-05T23:43:06.048035+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "History Shows: Since 1946, 8 of 13 S&P 500 Bear Markets Also Had Recessions. Here's Why the Recent Stock Market Correction Might Not Be That Bad.",
+      "link": "https://www.fool.com/investing/2026/12/05/history-shows-since-1946-8-of-13-s-and-p-500-bear-markets-also-had-recessions-here-s-why-the-recent-stock-market-correction-might-not-be-that-bad/?.tsrc=rss",
+      "published": "Sun, 06 Dec 2026 00:50:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T02:36:06.965549+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Prediction: The AI Trade Will Do This by the End of 2027",
+      "link": "https://www.fool.com/investing/2026/12/05/prediction-the-ai-trade-will-do-this-by-the-end-of-2027/?.tsrc=rss",
+      "published": "Sun, 06 Dec 2026 00:20:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T02:36:06.965596+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Apple, Google and Microsoft issue a rare warning on encryption",
+      "link": "https://www.thestreet.com/technology/apple-google-and-microsoft-issue-a-rare-warning-on-encryption?.tsrc=rss",
+      "published": "Sun, 06 Dec 2026 02:03:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T02:36:07.145294+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Siri, Buy Me an iPhone: What Apple’s Bet on AI Commerce Means for AAPL Stock",
+      "link": "https://www.barchart.com/story/news/9157524/siri-buy-me-an-iphone-what-apples-bet-on-ai-commerce-means-for-aapl-stock?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 18:30:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T02:36:07.145346+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Constellation’s Google Deal Is Large. The First Added Power Is Still Years Away",
+      "link": "https://finance.yahoo.com/energy/articles/constellation-google-deal-large-first-004510213.html?.tsrc=rss",
+      "published": "Sun, 06 Dec 2026 00:45:10 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T02:36:07.475098+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Elon Musk’s Tesla Stake Has Lost $55 Billion Since Last December. Pledged Shares Fell to 207 Million From 236 Million",
+      "link": "https://www.tikr.com/blog/elon-musks-tesla-stake-has-lost-56-billion-since-last-december-pledged-shares-fell-to-207-million-from-236-million?ref=yahoofinance&tlnk=yf-261205-43h5m3c2&.tsrc=rss",
+      "published": "Sun, 06 Dec 2026 00:20:31 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T02:36:07.475196+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Musk Says “Demand Exceeds Production Right Now” at Tesla. Europe’s November Numbers Back Him",
+      "link": "https://www.tikr.com/blog/musk-says-demand-exceeds-production-right-now-at-tesla-europes-november-numbers-back-him?ref=yahoofinance&tlnk=yf-261205-f7wxv5x4&.tsrc=rss",
+      "published": "Sun, 06 Dec 2026 00:20:28 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T02:36:07.475230+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Celsius vs. On: Which Stock Is a Better Buy for 2027?",
+      "link": "https://www.fool.com/coverage/better-buy/2026/12/05/celsius-vs-on-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+      "published": "Sat, 05 Dec 2026 23:35:53 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T02:36:07.601099+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Tesla Said Little About a SpaceX Merger. Bettors Still Give It 90% Odds, Gene Munster Says",
+      "link": "https://finance.yahoo.com/technology/articles/tesla-said-little-spacex-merger-013006591.html?.tsrc=rss",
+      "published": "Sun, 06 Dec 2026 01:30:06 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T02:36:07.965674+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Does Elon Musk Have the Votes for a Tesla-SpaceX Merger?",
+      "link": "https://www.fool.com/investing/2026/12/05/does-elon-musk-have-the-votes-for-a-tesla-spacex-merger/?.tsrc=rss",
+      "published": "Sun, 06 Dec 2026 01:25:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T02:36:07.965706+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Tesla And 2 Other Insider Owned Growth Stocks To Watch",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-2-other-insider-owned-010835758.html?.tsrc=rss",
+      "published": "Sun, 06 Dec 2026 01:08:35 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T02:36:07.965753+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Musk Is “99% Confident” FSD Will Work Everywhere on Earth. China Just Gave Only a Partial Nod",
+      "link": "https://www.tikr.com/blog/musk-is-99-confident-fsd-will-work-everywhere-on-earth-china-just-gave-only-a-partial-nod?ref=yahoofinance&tlnk=yf-261205-x37pwx3f&.tsrc=rss",
+      "published": "Sun, 06 Dec 2026 00:35:57 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T02:36:07.965786+00:00"
+    },
+    {
+      "ticker": "PLTR",
+      "title": "Here's What Would Get Me off the Sidelines on Palantir Stock",
+      "link": "https://www.fool.com/investing/2026/12/05/here-s-what-would-get-me-off-the-sidelines-on-palantir-stock/?.tsrc=rss",
+      "published": "Sun, 06 Dec 2026 01:01:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-06T02:36:09.417809+00:00"
     }
   ]
 }
