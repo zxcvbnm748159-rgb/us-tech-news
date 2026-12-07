@@ -1,14 +1,14 @@
 {
   "date": "2026-12-06",
-  "score": 71,
+  "score": 72,
   "label": "Bullish",
   "counts": {
-    "positive": 32,
+    "positive": 33,
     "negative": 13,
-    "neutral": 40
+    "neutral": 42
   },
-  "total": 85,
-  "updated_at": "2026-12-06T23:49:19.459580+00:00",
+  "total": 88,
+  "updated_at": "2026-12-07T00:56:56.925960+00:00",
   "articles": [
     {
       "link": "https://www.fool.com/investing/2026/12/06/stock-market-dropped-into-correction-investors-do-this-now/?.tsrc=rss",
@@ -348,6 +348,18 @@
     },
     {
       "link": "https://www.fool.com/investing/2026/12/06/is-sandisk-stock-a-buy-right-now/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-fall-with.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-index-futures-rise-003006114.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/m/6e85b09d-85c4-334b-8bf3-297f89687160/stock-futures-edge-higher.html?.tsrc=rss",
       "sentiment": "neutral"
     }
   ]
