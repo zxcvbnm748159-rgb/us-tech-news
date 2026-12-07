@@ -1,7 +1,7 @@
 {
   "date": "2026-12-07",
   "window_days": 7,
-  "source_count": 863,
+  "source_count": 877,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 106,
+      "count": 111,
       "kind": "ticker"
     },
     {
@@ -18,7 +18,7 @@
       "search_terms": [
         "TSLA"
       ],
-      "count": 79,
+      "count": 80,
       "kind": "ticker"
     },
     {
@@ -36,7 +36,7 @@
       "search_terms": [
         "AAPL"
       ],
-      "count": 54,
+      "count": 55,
       "kind": "ticker"
     },
     {
@@ -45,7 +45,7 @@
       "search_terms": [
         "AMZN"
       ],
-      "count": 53,
+      "count": 54,
       "kind": "ticker"
     },
     {
@@ -54,7 +54,7 @@
       "search_terms": [
         "MSFT"
       ],
-      "count": 50,
+      "count": 51,
       "kind": "ticker"
     },
     {
@@ -84,7 +84,7 @@
       "search_terms": [
         "AVGO"
       ],
-      "count": 38,
+      "count": 39,
       "kind": "ticker"
     },
     {
@@ -93,7 +93,7 @@
       "search_terms": [
         "SNDK"
       ],
-      "count": 37,
+      "count": 38,
       "kind": "ticker"
     },
     {
@@ -111,11 +111,11 @@
       "search_terms": [
         "AMD"
       ],
-      "count": 34,
+      "count": 35,
       "kind": "ticker"
     }
   ],
-  "updated_at": "2026-12-07T05:44:20.842226+00:00",
+  "updated_at": "2026-12-07T09:20:12.150629+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -12198,6 +12198,202 @@
       "sentiment": "positive",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-12-07T05:44:20.822505+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Market Chatter: DOJ Probes Alice Huang for Possible Crimes Tied to Acting as Foreign Government Agent",
+      "link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-doj-probes-alice-091342297.html?.tsrc=rss",
+      "published": "Mon, 07 Dec 2026 09:13:42 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-07T09:20:08.279856+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "European shares slip as Nvidia jitters, central bank rate-hike week weigh",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-slip-nvidia-jitters-083500716.html?.tsrc=rss",
+      "published": "Mon, 07 Dec 2026 08:35:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-07T09:20:08.279908+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Tech Turmoil to Roll Into This Week: Market Analysis",
+      "link": "https://finance.yahoo.com/video/tech-turmoil-roll-week-market-081926906.html?.tsrc=rss",
+      "published": "Mon, 07 Dec 2026 08:19:26 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-07T09:20:08.279941+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Advantest Introduces ACS Edge 4.0 to Power the AI-Driven Test Cell Built on NVIDIA Grace Blackwell",
+      "link": "https://finance.yahoo.com/technology/ai/articles/advantest-introduces-acs-edge-4-081000704.html?.tsrc=rss",
+      "published": "Mon, 07 Dec 2026 08:10:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-07T09:20:08.280024+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Jensen Huang Returns To Washington As Nvidia Risks Loom; Adobe And Broadcom Earnings To Keep Investors Clued In",
+      "link": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-returns-to-washington-as-nvidia-risks-loom-adobe-and-broadcom-earnings-to-keep-investors-clued-in/cN5WaRUR9tu?.tsrc=rss",
+      "published": "Mon, 07 Dec 2026 08:07:17 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-07T09:20:08.280090+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Zacks Industry Outlook Highlights Dell and Apple",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-industry-outlook-highlights-dell-072000974.html?.tsrc=rss",
+      "published": "Mon, 07 Dec 2026 07:20:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-07T09:20:08.485210+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "MSFT Suffers Worst Week In Over 6 Years: CEO Satya Nadella Pushes For Affordable AI",
+      "link": "https://stocktwits.com/news-articles/markets/equity/msft-suffers-worst-week-in-over-6-years-ceo-satya-nadella-pushes-for-affordable-ai/cN5W44gR9tm?.tsrc=rss",
+      "published": "Mon, 07 Dec 2026 05:43:33 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-07T09:20:08.662343+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "SentinelOne (S) Brings Prompt Security Guardrails To Enterprise AI Across AWS",
+      "link": "https://finance.yahoo.com/technology/ai/articles/sentinelone-brings-prompt-security-guardrails-080914439.html?.tsrc=rss",
+      "published": "Mon, 07 Dec 2026 08:09:14 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-07T09:20:09.000577+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Here's What Tesla Shares Could Be Worth After a SpaceX Merger",
+      "link": "https://www.fool.com/investing/2026/12/07/here-s-what-tesla-shares-could-be-worth-after-a-spacex-merger/?.tsrc=rss",
+      "published": "Mon, 07 Dec 2026 09:10:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-07T09:20:09.349068+00:00"
+    },
+    {
+      "ticker": "AMD",
+      "title": "Chamath Says Nvidia’s “King of the Kings” Era Won’t Come Back. That’s Good News for AMD",
+      "link": "https://www.tikr.com/blog/chamath-says-nvidias-king-of-the-kings-era-wont-come-back-thats-good-news-for-amd?ref=yahoofinance&tlnk=yf-261207-frqwf437&.tsrc=rss",
+      "published": "Mon, 07 Dec 2026 03:26:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-07T09:20:09.538698+00:00"
+    },
+    {
+      "ticker": "AVGO",
+      "title": "Broadcom And 2 More Top Value Stocks To Watch",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/broadcom-2-more-top-value-081057469.html?.tsrc=rss",
+      "published": "Mon, 07 Dec 2026 08:10:57 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-07T09:20:09.713565+00:00"
+    },
+    {
+      "ticker": "PLTR",
+      "title": "Palantir vs. IBM: Here's the AI Software Stock I Think Is Better Set Up for 2027",
+      "link": "https://www.fool.com/investing/2026/12/07/palantir-vs-ibm-here-s-the-ai-software-stock-i-think-is-better-set-up-for-2027/?.tsrc=rss",
+      "published": "Mon, 07 Dec 2026 09:03:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-07T09:20:10.716047+00:00"
+    },
+    {
+      "ticker": "PLTR",
+      "title": "British rival to Palantir backed by Schroders in $30m funding deal",
+      "link": "https://uk.finance.yahoo.com/news/british-rival-palantir-backed-schroders-090000442.html?.tsrc=rss",
+      "published": "Mon, 07 Dec 2026 09:00:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-07T09:20:10.716100+00:00"
+    },
+    {
+      "ticker": "SNDK",
+      "title": "BE Stock Dips After Outperforming PANW, CRWD, SNDK, MU Last Week — Morningstar Sees 52% Downside But Retail Says ‘Buy’ The Dip",
+      "link": "https://stocktwits.com/news-articles/markets/equity/be-stock-dips-after-outperforming-panw-crwd-sndk-mu-last-week-morningstar-sees-52-downside-but-retail-says-buy-the-dip/cN5WBtWR9ts?.tsrc=rss",
+      "published": "Mon, 07 Dec 2026 07:59:10 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-07T09:20:12.130659+00:00"
     }
   ]
 }
