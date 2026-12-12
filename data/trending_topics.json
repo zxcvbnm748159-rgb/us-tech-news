@@ -1,7 +1,7 @@
 {
   "date": "2026-12-12",
   "window_days": 7,
-  "source_count": 1029,
+  "source_count": 1083,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 113,
+      "count": 118,
       "kind": "ticker"
     },
     {
@@ -18,7 +18,7 @@
       "search_terms": [
         "TSLA"
       ],
-      "count": 81,
+      "count": 86,
       "kind": "ticker"
     },
     {
@@ -27,7 +27,7 @@
       "search_terms": [
         "GOOGL"
       ],
-      "count": 77,
+      "count": 81,
       "kind": "ticker"
     },
     {
@@ -36,7 +36,7 @@
       "search_terms": [
         "MSFT"
       ],
-      "count": 66,
+      "count": 70,
       "kind": "ticker"
     },
     {
@@ -45,7 +45,7 @@
       "search_terms": [
         "AAPL"
       ],
-      "count": 60,
+      "count": 64,
       "kind": "ticker"
     },
     {
@@ -53,6 +53,15 @@
       "query": "AMZN",
       "search_terms": [
         "AMZN"
+      ],
+      "count": 60,
+      "kind": "ticker"
+    },
+    {
+      "label": "AVGO",
+      "query": "AVGO",
+      "search_terms": [
+        "AVGO"
       ],
       "count": 55,
       "kind": "ticker"
@@ -63,16 +72,7 @@
       "search_terms": [
         "META"
       ],
-      "count": 52,
-      "kind": "ticker"
-    },
-    {
-      "label": "SNDK",
-      "query": "SNDK",
-      "search_terms": [
-        "SNDK"
-      ],
-      "count": 51,
+      "count": 55,
       "kind": "ticker"
     },
     {
@@ -81,16 +81,16 @@
       "search_terms": [
         "AMD"
       ],
-      "count": 50,
+      "count": 53,
       "kind": "ticker"
     },
     {
-      "label": "AVGO",
-      "query": "AVGO",
+      "label": "SNDK",
+      "query": "SNDK",
       "search_terms": [
-        "AVGO"
+        "SNDK"
       ],
-      "count": 50,
+      "count": 53,
       "kind": "ticker"
     },
     {
@@ -99,23 +99,20 @@
       "search_terms": [
         "ORCL"
       ],
-      "count": 48,
+      "count": 51,
       "kind": "ticker"
     },
     {
-      "label": "Earnings",
-      "query": "Earnings",
+      "label": "IBM",
+      "query": "IBM",
       "search_terms": [
-        "earnings",
-        "quarterly results",
-        "revenue guidance",
-        "profit forecast"
+        "IBM"
       ],
-      "count": 47,
-      "kind": "topic"
+      "count": 48,
+      "kind": "ticker"
     }
   ],
-  "updated_at": "2026-12-12T07:58:58.478091+00:00",
+  "updated_at": "2026-12-12T17:38:12.953077+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -14522,6 +14519,762 @@
       "sentiment": "negative",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-12-12T07:58:58.454249+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "The Democratic Blue Wave in November Raises a New Concern for the Trump Bull Market (and It Has Nothing to Do With the Debt Ceiling)",
+      "link": "https://www.fool.com/investing/2026/12/12/democratic-blue-wave-in-november-raises-new-concern-for-trump-bull-market-not-debt-ceiling/?.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 16:56:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:08.625410+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2027",
+      "link": "https://www.fool.com/investing/2026/12/12/prediction-nvidia-stock-worth-this-much-by-end-of-2027/?.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 16:52:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:08.625470+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Quantum Computing Is Heading Into a Make-or-Break 2027. If You Could Only Buy 1 Stock Before It Starts, This Is It.",
+      "link": "https://www.fool.com/investing/2026/12/12/quantum-computing-heading-make-or-break-2027-if-only-buy-1-stock-before-it-starts-ionq/?.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 16:52:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:08.625503+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Palantir Has “the Best Financials” of Any Company in the Market, Says CEO Alex Karp. Is He Right?",
+      "link": "https://www.tikr.com/blog/palantir-has-the-best-financials-of-any-company-in-the-market-says-ceo-alex-karp-is-he-right?ref=yahoofinance&tlnk=yf-261212-fr5fj2x3&.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 16:35:47 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:08.625551+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Vera Rubin Will “Do Five Times the Tokens per Dollar” on Open Models, Says Jason Calacanis. Nvidia’s Edge Is Back",
+      "link": "https://www.tikr.com/blog/jason-calacanis-vera-rubin-tokens-per-dollar-nvidia?ref=yahoofinance&tlnk=yf-261212-h74q5hmv&.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 16:21:54 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:08.625581+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Bank of America names the ‘Cloud 9 haven’ stocks that are collectively up 23% this year — nearly 8x the S&P 500",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/bank-america-names-cloud-9-160000076.html?.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 16:00:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:08.823205+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Billionaire David Booth’s Dimensional Fund Advisors Reported a $551 Billion 13F Portfolio, Led by Nvidia, Apple and Microsoft",
+      "link": "https://247wallst.com/investing/2026/12/12/billionaire-david-booths-dimensional-fund-advisors-reported-a-551-billion-13f-portfolio-led-by-nvidia-apple-and-microsoft/?.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 15:37:41 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:08.823257+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Apple Is Up 29% So Far This Year. Is It a Buy Heading Into 2027?",
+      "link": "https://www.fool.com/investing/2026/12/12/apple-is-up-29-this-year-is-it-a-buy-heading-into-2027/?.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 09:35:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:08.823280+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Bad News: Memory Prices Are “Up About 350% in a Year,” per CNBC. Apple’s CFO Pins Most of Its Margin Pressure on It",
+      "link": "https://www.tikr.com/blog/bad-news-memory-prices-are-up-about-350-in-a-year-per-cnbc-apples-cfo-pins-most-of-its-margin-pressure-on-it?ref=yahoofinance&tlnk=yf-261212-r3cmxr5q&.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 04:19:33 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:08.823347+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Forget Microsoft: AMD Has More to Lose if OpenAI Is “the WeWork of AI”",
+      "link": "https://www.tikr.com/blog/forget-microsoft-amd-has-more-to-lose-if-openai-is-the-wework-of-ai?ref=yahoofinance&tlnk=yf-261212-422487wr&.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 15:26:54 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:09.025430+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "There “Wasn’t Supposed to Be Any Interest Rate Sensitivity” to AI Spending. A Fed Hike Could Say Otherwise for Microsoft",
+      "link": "https://www.tikr.com/blog/there-wasnt-supposed-to-be-any-interest-rate-sensitivity-to-ai-spending-a-fed-hike-could-say-otherwise-for-microsoft?ref=yahoofinance&tlnk=yf-261212-qq96m8rx&.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 15:21:19 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:09.025499+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Not Alphabet. Not Microsoft. Here’s My Top Cloud Stock for 2027.",
+      "link": "https://www.fool.com/investing/2026/12/12/not-alphabet-not-microsoft-here-s-my-top-cloud-stock-for-2027/?.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 15:20:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:09.025535+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Investors Were Asked to “Suspend Our Collective Disbelief” on Hyperscaler Spending, per a Halftime Panelist. Now Microsoft Must Show Returns",
+      "link": "https://www.tikr.com/blog/investors-were-asked-to-suspend-our-collective-disbelief-on-hyperscaler-spending-per-a-halftime-panelist-now-microsoft-must-show-returns?ref=yahoofinance&tlnk=yf-261212-prh32973&.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 14:20:20 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:09.025568+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Gemini “Has Reached More Retail Consumers” Than Any Other Model, per Sebastian Mallaby. OpenAI Can’t Match Alphabet’s Reach",
+      "link": "https://www.tikr.com/blog/sebastian-mallaby-gemini-consumer-reach-alphabet-openai?ref=yahoofinance&tlnk=yf-261212-pxw4f5hv&.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 17:06:21 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:09.243142+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Bill Gates Says AI Can Break Bitcoin’s Encryption. Is He Right?",
+      "link": "https://247wallst.com/investing/cryptocurrency/2026/12/12/bill-gates-says-ai-can-break-bitcoins-encryption-is-he-right/?.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 16:31:03 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:09.243180+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Could Cipher Digital Actually Climb 323%? Or Is Clear Street Totally Wrong?",
+      "link": "https://www.tikr.com/blog/could-cipher-digital-actually-climb-294-or-is-clear-street-totally-wrong?ref=yahoofinance&tlnk=yf-261212-8hh7m56h&.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 15:52:21 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:09.243229+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Hyperscaler Capex Growth Slows to “About 45%” After 110% This Year, per an Investor on Bloomberg. Nvidia Feels the Downshift",
+      "link": "https://www.tikr.com/blog/hyperscaler-capex-growth-slows-to-about-45-after-110-this-year-per-an-investor-on-bloomberg-nvidia-feels-the-downshift?ref=yahoofinance&tlnk=yf-261212-45jv3f33&.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 15:24:50 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:09.243272+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Netflix Just Won the World Cup Rights for 2030 and 2034",
+      "link": "https://247wallst.com/investing/2026/12/12/netflix-just-won-the-world-cup-rights-for-2030-and-2034/?.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 17:13:21 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:09.463462+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Dollar General takes on Walmart, Amazon with new delivery service",
+      "link": "https://www.thestreet.com/retail/dollar-general-takes-on-walmart-amazon-with-new-delivery-service?.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 16:17:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:09.463520+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "“We Don’t See Any Buildup of Inventory,” Says Western Digital’s CEO. The Classic Peak Signal Isn’t Showing Up",
+      "link": "https://www.tikr.com/blog/we-dont-see-any-buildup-of-inventory-says-western-digitals-ceo-the-classic-peak-signal-isnt-showing-up?ref=yahoofinance&tlnk=yf-261212-hgrg5428&.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 15:28:48 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:09.463556+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Blasts Rip Through Major Serbian Explosives Factory",
+      "link": "https://finance.yahoo.com/video/blasts-rip-major-serbian-explosives-143400030.html?.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 14:34:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:09.463572+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Acadia Energy And 2 Renewable Energy Stocks To Watch",
+      "link": "https://finance.yahoo.com/energy/articles/acadia-energy-2-renewable-energy-130928849.html?.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 13:09:28 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:09.463607+00:00"
+    },
+    {
+      "ticker": "META",
+      "title": "Meta Stock Rose 10% in a Week the Market Fell. Time to Take Profits?",
+      "link": "https://247wallst.com/investing/2026/12/12/meta-stock-rose-10-in-a-week-the-market-fell-time-to-take-profits/?.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 13:33:33 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:09.651870+00:00"
+    },
+    {
+      "ticker": "META",
+      "title": "2 No-Brainer AI Stocks to Buy Hand Over Fist for 2027",
+      "link": "https://www.fool.com/investing/2026/12/12/2-no-brainer-ai-stocks-to-buy-hand-over-fist-for-2027/?.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 11:05:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:09.651921+00:00"
+    },
+    {
+      "ticker": "META",
+      "title": "Shopify Is Up 14% in a Week. Is Meta’s Muse Really That Good?",
+      "link": "https://www.tikr.com/blog/shopify-is-up-14-in-a-week-is-metas-muse-really-that-good?ref=yahoofinance&tlnk=yf-261212-2jvpwgjf&.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 03:48:16 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:09.651959+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "“The Bid That Carried This Stock for Six Weeks Is Gone”: Tesla Sinks 11% in a Month as SpaceX Talks End",
+      "link": "https://www.tikr.com/blog/the-bid-that-carried-this-stock-for-six-weeks-is-gone-tesla-sinks-11-in-a-month-as-spacex-talks-end?ref=yahoofinance&tlnk=yf-261212-6w225rw4&.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 17:19:13 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:09.845698+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "“Fake News”: Musk Attacks Merger Report. And Now Tesla’s Slide Has Shrunk the Gap That Killed the SpaceX Deal",
+      "link": "https://www.tikr.com/blog/fake-news-musk-attacks-merger-report-and-now-teslas-slide-has-shrunk-the-gap-that-killed-the-spacex-deal?ref=yahoofinance&tlnk=yf-261212-m9xpmw58&.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 16:51:56 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:09.845787+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Paying 28 Times for a Bank Is “Paying Tesla Prices for a Toyota.” Nubank Bulls Have an Answer",
+      "link": "https://www.tikr.com/blog/paying-28-times-for-a-bank-is-paying-tesla-prices-for-a-toyota-nubank-bulls-have-an-answer?ref=yahoofinance&tlnk=yf-261212-886h9mqh&.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 15:10:35 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:09.845816+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Tesla Stock-Split Watch: It's Been More Than 4 Years Since the Last One. Here's What Would Have to Happen for the Next.",
+      "link": "https://www.fool.com/investing/2026/12/12/tesla-stock-split-watch-its-been-more-than-4-years-since-the-last-one-heres-what-would-have-to-happen-for-the-next/?.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 15:05:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:09.845843+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "BNP Paribas Exane Sees 23% Downside in Tesla Now That the SpaceX Deal Is Dead",
+      "link": "https://www.tikr.com/blog/bnp-paribas-exane-sees-23-downside-in-tesla-now-that-the-spacex-deal-is-dead?ref=yahoofinance&tlnk=yf-261212-c7cmm7hr&.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 13:57:46 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:09.845889+00:00"
+    },
+    {
+      "ticker": "AMD",
+      "title": "Prediction: This Artificial Intelligence (AI) Stock Will Beat Nvidia and AMD in 2027",
+      "link": "https://www.fool.com/investing/2026/12/12/prediction-this-artificial-intelligence-ai-stock-will-beat-nvidia-and-amd-in-2027/?.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 14:26:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:10.037876+00:00"
+    },
+    {
+      "ticker": "AMD",
+      "title": "Why AMD Could Be a Top AI Stock for 2027",
+      "link": "https://www.fool.com/investing/2026/12/12/why-amd-could-be-top-ai-stock-for-2027/?.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 12:52:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:10.037924+00:00"
+    },
+    {
+      "ticker": "AMD",
+      "title": "AMD Has Slid Since October: Why Citi Still Sees 71% Upside After Cutting Its Target",
+      "link": "https://www.tikr.com/blog/amd-has-slid-since-october-why-citi-still-sees-77-upside-after-cutting-its-target?ref=yahoofinance&tlnk=yf-261212-4fm95g6j&.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 10:51:11 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:10.037966+00:00"
+    },
+    {
+      "ticker": "AVGO",
+      "title": "Broadcom's AI Sales Just Surged 245%, Yet the Stock Is Still Down Over 30%. Here's the Exact Price I'd Pay to Buy It for 2027.",
+      "link": "https://www.fool.com/investing/2026/12/12/broadcom-s-ai-sales-just-surged-245-yet-the-stock-is-still-down-over-30-here-s-the-exact-price-i-d-pay-to-buy-it-for-2027/?.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 17:20:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:10.234055+00:00"
+    },
+    {
+      "ticker": "AVGO",
+      "title": "Broadcom’s AI Chips Beat by $600 Million. Nothing Else Moved the Needle",
+      "link": "https://www.tikr.com/blog/broadcom-ai-chips-beat-q4-earnings-arista?ref=yahoofinance&tlnk=yf-261212-43j57j56&.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 12:38:36 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:10.234093+00:00"
+    },
+    {
+      "ticker": "AVGO",
+      "title": "Is xAI Broadcom’s Mystery Fifth AI Customer? Two Analysts Think So",
+      "link": "https://247wallst.com/investing/2026/12/12/is-xai-broadcoms-mystery-fifth-ai-customer-two-analysts-think-so/?.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 12:32:24 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:10.234114+00:00"
+    },
+    {
+      "ticker": "AVGO",
+      "title": "Broadcom Is Propping Up Two AI Startups, but Hock Tan Expects Them to Walk Soon: 'We Expect Them to Be Independent…'",
+      "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-propping-two-ai-startups-123005351.html?.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 12:30:05 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:10.234149+00:00"
+    },
+    {
+      "ticker": "AVGO",
+      "title": "Broadcom Just Proved Why It's a Better Buy Than Nvidia for 2027",
+      "link": "https://www.fool.com/investing/2026/12/12/broadcom-just-proved-why-it-s-a-better-buy-than-nvidia-for-2027/?.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 12:23:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:10.234184+00:00"
+    },
+    {
+      "ticker": "ORCL",
+      "title": "The stock market is losing its most important asset. Investors should be worried.",
+      "link": "https://finance.yahoo.com/markets/article/the-stock-market-is-losing-its-most-important-asset-investors-should-be-worried-130000824.html?.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 13:00:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:10.427297+00:00"
+    },
+    {
+      "ticker": "ORCL",
+      "title": "OpenAI’s Big Customers Are Pulling Back on GPT-6.2 Astra. That’s a Problem for Oracle Stock",
+      "link": "https://247wallst.com/investing/2026/12/12/openais-big-customers-are-pulling-back-on-gpt-6-2-astra-thats-a-problem-for-oracle-stock/?.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 12:43:19 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:10.427364+00:00"
+    },
+    {
+      "ticker": "ORCL",
+      "title": "MarketBeat Week in Review - 12/7 - 12/11",
+      "link": "https://www.marketbeat.com/articles/marketbeat-week-in-review-2026-12-7-12-11/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 12:00:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:10.427382+00:00"
+    },
+    {
+      "ticker": "CRM",
+      "title": "“Coupled to the Megatrend,” Software Grows 40%; Decoupled, 10%, per a Top VC. Snowflake Is In, Salesforce Isn’t",
+      "link": "https://www.tikr.com/blog/coupled-to-the-megatrend-software-grows-40-decoupled-10-per-a-top-vc-snowflake-is-in-salesforce-isnt?ref=yahoofinance&tlnk=yf-261212-hq5pw5mm&.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 11:00:15 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:10.614508+00:00"
+    },
+    {
+      "ticker": "NFLX",
+      "title": "Netflix (NFLX) Lands $3.5 Billion U.S. World Cup Rights Deal",
+      "link": "https://finance.yahoo.com/media-advertising/articles/netflix-nflx-lands-3-5-160704833.html?.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 16:07:04 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:10.800488+00:00"
+    },
+    {
+      "ticker": "NFLX",
+      "title": "Why Netflix Could Be a Big Winner in 2027",
+      "link": "https://www.fool.com/investing/2026/12/12/why-netflix-could-be-a-big-winner-in-2027/?.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 11:11:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:10.800547+00:00"
+    },
+    {
+      "ticker": "INTC",
+      "title": "Intel Stock Has Moved 7% or More in a Day 40 Times in 2026. Here's How Big a Position I Think Makes Sense.",
+      "link": "https://www.fool.com/investing/2026/12/12/intel-stock-has-moved-7-or-more-in-a-day-40-times-in-2026-here-s-how-big-a-position-i-think-makes-sense/?.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 09:01:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:10.997832+00:00"
+    },
+    {
+      "ticker": "QCOM",
+      "title": "BP or Qualcomm: Only One Gets My Dividend Dollars for the Next 10 Years",
+      "link": "https://www.tikr.com/blog/bp-or-qualcomm-only-one-gets-my-dividend-dollars-for-the-next-10-years?ref=yahoofinancedividend&tlnk=yf-261212-q27rpp25&.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 14:20:37 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:11.198534+00:00"
+    },
+    {
+      "ticker": "PLTR",
+      "title": "“It’s Crazy Important That Nvidia Works,” Says Palantir’s Alex Karp. Nvidia’s Open Models Are a Big Reason Why",
+      "link": "https://www.tikr.com/blog/its-crazy-important-that-nvidia-works-says-palantirs-alex-karp-nvidias-open-models-are-a-big-reason-why?ref=yahoofinance&tlnk=yf-261212-2j4h7pr7&.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 12:20:45 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:11.392424+00:00"
+    },
+    {
+      "ticker": "IBM",
+      "title": "IBM Sees “$30 Billion in Annual Quantum Revenue” Potential Within a Decade. IonQ’s Lead Faces a Giant",
+      "link": "https://www.tikr.com/blog/ibm-sees-30-billion-in-annual-quantum-revenue-potential-within-a-decade-ionqs-lead-faces-a-giant?ref=yahoofinance&tlnk=yf-261212-vcrh3mw9&.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 13:50:35 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:11.775580+00:00"
+    },
+    {
+      "ticker": "IBM",
+      "title": "IBM's quantum pitch now comes with a number",
+      "link": "https://www.thestreet.com/investing/ibm-quantum-pitch-30-billion-number?.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 12:03:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:11.775651+00:00"
+    },
+    {
+      "ticker": "IBM",
+      "title": "The quantum threat to the internet is also a gold rush for the companies building it",
+      "link": "https://finance.yahoo.com/technology/article/the-quantum-threat-to-the-internet-is-also-a-gold-rush-for-the-companies-building-it-110000782.html?.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 11:00:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:11.775687+00:00"
+    },
+    {
+      "ticker": "ADBE",
+      "title": "ServiceNow Sinks 11% in a Week to a New 52-Week Low After Adobe’s Guide. Is the Selling Overdone?",
+      "link": "https://www.tikr.com/blog/servicenow-sinks-11-in-a-week-to-a-new-52-week-low-after-adobes-guide-is-the-selling-overdone?ref=yahoofinance&tlnk=yf-261212-jrw74rj8&.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 14:51:05 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:11.960354+00:00"
+    },
+    {
+      "ticker": "TSM",
+      "title": "A Taiwan Crisis Means “a $10 Trillion GDP Loss,” per a Hard Fork Guest. TSMC Holders Own That Risk",
+      "link": "https://www.tikr.com/blog/a-taiwan-crisis-means-a-10-trillion-gdp-loss-per-a-hard-fork-guest-tsmc-holders-own-that-risk?ref=yahoofinance&tlnk=yf-261212-88fjrjm2&.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 15:45:37 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:12.153415+00:00"
+    },
+    {
+      "ticker": "SNDK",
+      "title": "Here's What $1,000 Invested in Sandisk Could Be Worth by the End of 2030",
+      "link": "https://www.fool.com/investing/2026/12/12/what-usd1-000-invested-in-sandisk-could-be-worth-by-end-2030/?.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 15:50:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:12.931653+00:00"
+    },
+    {
+      "ticker": "SNDK",
+      "title": "Buyers Make “a 10-Year, 15-Year Commitment” on Land and Power, Says Sandisk’s CEO. His Memory Contracts Should Hold Too",
+      "link": "https://www.tikr.com/blog/buyers-make-a-10-year-15-year-commitment-on-land-and-power-says-sandisks-ceo-his-memory-contracts-should-hold-too?ref=yahoofinance&tlnk=yf-261212-8w8x2vw4&.tsrc=rss",
+      "published": "Sat, 12 Dec 2026 15:28:30 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-12T17:38:12.931705+00:00"
     }
   ]
 }
