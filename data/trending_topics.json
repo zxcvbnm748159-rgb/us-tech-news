@@ -1,7 +1,7 @@
 {
   "date": "2026-12-13",
   "window_days": 7,
-  "source_count": 1023,
+  "source_count": 1033,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 104,
+      "count": 107,
       "kind": "ticker"
     },
     {
@@ -18,7 +18,7 @@
       "search_terms": [
         "TSLA"
       ],
-      "count": 79,
+      "count": 82,
       "kind": "ticker"
     },
     {
@@ -36,7 +36,7 @@
       "search_terms": [
         "GOOGL"
       ],
-      "count": 66,
+      "count": 67,
       "kind": "ticker"
     },
     {
@@ -72,6 +72,15 @@
       "search_terms": [
         "AVGO"
       ],
+      "count": 52,
+      "kind": "ticker"
+    },
+    {
+      "label": "ORCL",
+      "query": "ORCL",
+      "search_terms": [
+        "ORCL"
+      ],
       "count": 51,
       "kind": "ticker"
     },
@@ -85,10 +94,10 @@
       "kind": "ticker"
     },
     {
-      "label": "ORCL",
-      "query": "ORCL",
+      "label": "SNDK",
+      "query": "SNDK",
       "search_terms": [
-        "ORCL"
+        "SNDK"
       ],
       "count": 50,
       "kind": "ticker"
@@ -101,18 +110,9 @@
       ],
       "count": 49,
       "kind": "ticker"
-    },
-    {
-      "label": "SNDK",
-      "query": "SNDK",
-      "search_terms": [
-        "SNDK"
-      ],
-      "count": 49,
-      "kind": "ticker"
     }
   ],
-  "updated_at": "2026-12-13T07:15:44.079139+00:00",
+  "updated_at": "2026-12-13T10:18:56.693371+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -14435,6 +14435,146 @@
       "sentiment": "neutral",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-12-13T07:15:43.051422+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Nvidia “Has Its Problems Right Now. Broadcom Does Not,” per Stephanie Link. Is It Time to Switch?",
+      "link": "https://www.tikr.com/blog/nvidia-has-its-problems-right-now-broadcom-does-not-per-stephanie-link-is-it-time-to-switch?ref=yahoofinance&tlnk=yf-261213-fgv55hrq&.tsrc=rss",
+      "published": "Sun, 13 Dec 2026 09:50:36 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-13T10:18:52.146942+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "AI Capex Is “Running Into a Lot of Its Own Frications,” per a CNBC Guest. Nvidia Sells Into It",
+      "link": "https://www.tikr.com/blog/ai-capex-is-running-into-a-lot-of-its-own-frications-per-a-cnbc-guest-nvidia-sells-into-it?ref=yahoofinance&tlnk=yf-261213-f77rrh8m&.tsrc=rss",
+      "published": "Sun, 13 Dec 2026 08:36:04 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-13T10:18:52.147008+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes — IO Fund Flags Key Risks",
+      "link": "https://stocktwits.com/news-articles/markets/equity/nvda-amd-avgo-stocks-in-focus-us-closes-3-china-ai-chip-loopholes/cN5tKjAR9zM?.tsrc=rss",
+      "published": "Sun, 13 Dec 2026 08:30:50 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-13T10:18:52.147087+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Anthropic Is Near Its High. Rosenblatt Sees Another 19%",
+      "link": "https://www.tikr.com/blog/anthropic-is-near-its-high-rosenblatt-sees-another-19?ref=yahoofinance&tlnk=yf-261213-qcp66cmm&.tsrc=rss",
+      "published": "Sun, 13 Dec 2026 02:36:55 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-13T10:18:52.745716+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "5 big analyst AI moves: Micron and Tesla downgraded, 2027 top picks unveiled",
+      "link": "https://finance.yahoo.com/technology/ai/articles/5-big-analyst-ai-moves-093002603.html?.tsrc=rss",
+      "published": "Sun, 13 Dec 2026 09:30:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-13T10:18:53.378008+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Dan Ives Says Tesla Investors Now Have to Judge the Stock on Its Own. Here's How to Do It.",
+      "link": "https://www.fool.com/investing/2026/12/13/dan-ives-says-tesla-investors-now-have-to-judge-the-stock-on-its-own-here-s-how-to-do-it/?.tsrc=rss",
+      "published": "Sun, 13 Dec 2026 09:01:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-13T10:18:53.378064+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Tesla Trades at 15x Expected Revenue vs. One for Autos, per George Noble. Can Robotaxis Close the Gap?",
+      "link": "https://www.tikr.com/blog/tesla-trades-at-15x-expected-revenue-vs-one-for-autos-per-george-noble-can-robotaxis-close-the-gap?ref=yahoofinance&tlnk=yf-261213-8vwr2mpp&.tsrc=rss",
+      "published": "Sun, 13 Dec 2026 02:29:21 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-13T10:18:53.378149+00:00"
+    },
+    {
+      "ticker": "AVGO",
+      "title": "“For Every Nvidia, You Have a Broadcom,” per Stephanie Link. Broadcom Holders Get the Steadier Half of AI",
+      "link": "https://www.tikr.com/blog/for-every-nvidia-you-have-a-broadcom-per-stephanie-link-broadcom-holders-get-the-steadier-half-of-ai?ref=yahoofinance&tlnk=yf-261213-xqmxwv6m&.tsrc=rss",
+      "published": "Sun, 13 Dec 2026 07:52:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-13T10:18:53.813447+00:00"
+    },
+    {
+      "ticker": "ORCL",
+      "title": "What To Expect In Markets This Week: ORCL, MU, NKE, BB, ACN Earnings, Fed Speeches, PPI And More",
+      "link": "https://stocktwits.com/news-articles/markets/equity/what-to-expect-markets-this-week-dec-13-2026/cN5tjQcR9zw?.tsrc=rss",
+      "published": "Sun, 13 Dec 2026 09:38:58 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-13T10:18:53.999351+00:00"
+    },
+    {
+      "ticker": "SNDK",
+      "title": "Sandisk (SNDK) Stock Sees Modest Fair Value Cut As Analysts Debate AI Demand",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sndk-stock-sees-modest-080757355.html?.tsrc=rss",
+      "published": "Sun, 13 Dec 2026 08:07:57 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-13T10:18:56.659748+00:00"
     }
   ]
 }
