@@ -1,7 +1,7 @@
 {
   "date": "2026-12-14",
   "window_days": 7,
-  "source_count": 1003,
+  "source_count": 1032,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 102,
+      "count": 107,
       "kind": "ticker"
     },
     {
@@ -18,16 +18,7 @@
       "search_terms": [
         "TSLA"
       ],
-      "count": 79,
-      "kind": "ticker"
-    },
-    {
-      "label": "MSFT",
-      "query": "MSFT",
-      "search_terms": [
-        "MSFT"
-      ],
-      "count": 67,
+      "count": 82,
       "kind": "ticker"
     },
     {
@@ -36,7 +27,16 @@
       "search_terms": [
         "GOOGL"
       ],
-      "count": 66,
+      "count": 70,
+      "kind": "ticker"
+    },
+    {
+      "label": "MSFT",
+      "query": "MSFT",
+      "search_terms": [
+        "MSFT"
+      ],
+      "count": 68,
       "kind": "ticker"
     },
     {
@@ -45,7 +45,7 @@
       "search_terms": [
         "AAPL"
       ],
-      "count": 57,
+      "count": 60,
       "kind": "ticker"
     },
     {
@@ -53,6 +53,15 @@
       "query": "AMZN",
       "search_terms": [
         "AMZN"
+      ],
+      "count": 57,
+      "kind": "ticker"
+    },
+    {
+      "label": "ORCL",
+      "query": "ORCL",
+      "search_terms": [
+        "ORCL"
       ],
       "count": 55,
       "kind": "ticker"
@@ -67,15 +76,6 @@
       "kind": "ticker"
     },
     {
-      "label": "ORCL",
-      "query": "ORCL",
-      "search_terms": [
-        "ORCL"
-      ],
-      "count": 52,
-      "kind": "ticker"
-    },
-    {
       "label": "Earnings",
       "query": "Earnings",
       "search_terms": [
@@ -84,17 +84,8 @@
         "revenue guidance",
         "profit forecast"
       ],
-      "count": 51,
+      "count": 52,
       "kind": "topic"
-    },
-    {
-      "label": "AMD",
-      "query": "AMD",
-      "search_terms": [
-        "AMD"
-      ],
-      "count": 50,
-      "kind": "ticker"
     },
     {
       "label": "META",
@@ -102,7 +93,16 @@
       "search_terms": [
         "META"
       ],
-      "count": 49,
+      "count": 52,
+      "kind": "ticker"
+    },
+    {
+      "label": "AMD",
+      "query": "AMD",
+      "search_terms": [
+        "AMD"
+      ],
+      "count": 51,
       "kind": "ticker"
     },
     {
@@ -111,11 +111,11 @@
       "search_terms": [
         "SNDK"
       ],
-      "count": 49,
+      "count": 50,
       "kind": "ticker"
     }
   ],
-  "updated_at": "2026-12-14T17:17:40.125686+00:00",
+  "updated_at": "2026-12-14T18:20:15.615617+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -14158,6 +14158,412 @@
       "sentiment": "negative",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-12-14T17:17:40.098999+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "If You'd Invested $10,000 in Nvidia, Broadcom, and Micron at the Start of 2026, Here's What You'd Have Now",
+      "link": "https://www.fool.com/investing/2026/12/14/if-you-d-invested-usd10-000-in-nvidia-broadcom-and-micron-at-the-start-of-2026-here-s-what-you-d-have-now/?.tsrc=rss",
+      "published": "Mon, 14 Dec 2026 18:05:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-14T18:20:11.765797+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "‘The Bottom Can’t Be Predicted Yet,’ Says Steve Eisman of ‘The Big Short.’ NVIDIA Has Plunged 28% in a Month as Huang Faces Washington Scrutiny",
+      "link": "https://247wallst.com/investing/2026/12/14/the-bottom-cant-be-predicted-yet-says-steve-eisman-of-the-big-short-nvidia-has-plunged-28-in-a-month-as-huang-faces-washington-scrutiny/?.tsrc=rss",
+      "published": "Mon, 14 Dec 2026 17:56:21 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-14T18:20:11.765858+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Is Nvidia Stock a Buy After Hitting Its Lowest Price Since May 2025?",
+      "link": "https://www.fool.com/investing/2026/12/14/is-nvidia-stock-a-buy-after-hitting-its-lowest-price-since-may-2025/?.tsrc=rss",
+      "published": "Mon, 14 Dec 2026 17:43:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-14T18:20:11.765915+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Perplexity CEO unveils $35B valuation, Nvidia backing in year-end business update",
+      "link": "https://finance.yahoo.com/technology/ai/articles/perplexity-ceo-unveils-35b-valuation-173418867.html?.tsrc=rss",
+      "published": "Mon, 14 Dec 2026 17:34:18 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-14T18:20:11.765995+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Billionaire Charles Schwab’s Schwab Investment Management Reported a $774 Billion 13F Portfolio, Up 3.1%, Led by Nvidia, Apple and Microsoft",
+      "link": "https://247wallst.com/investing/2026/12/14/billionaire-charles-schwabs-schwab-investment-management-reported-a-774-billion-13f-portfolio-up-3-1-led-by-nvidia-apple-and-microsoft/?.tsrc=rss",
+      "published": "Mon, 14 Dec 2026 17:32:25 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-14T18:20:11.766030+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Apple CEO John Ternus calls AI 'profoundly important,' but won't ship 'technology for technology's sake'",
+      "link": "https://finance.yahoo.com/markets/stocks/article/apple-ceo-john-ternus-calls-ai-profoundly-important-but-wont-ship-technology-for-technologys-sake-171743414.html?.tsrc=rss",
+      "published": "Mon, 14 Dec 2026 17:17:43 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-14T18:20:11.934345+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Market Chatter: Apple watch import ban case turned down by US Supreme Court, Reuters Reports",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-apple-watch-import-173734486.html?.tsrc=rss",
+      "published": "Mon, 14 Dec 2026 17:37:34 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-14T18:20:11.934414+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Apple Rises 25% in a Year: Buy, Sell or Hold the AAPL Stock?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/apple-rises-25-buy-sell-162100263.html?.tsrc=rss",
+      "published": "Mon, 14 Dec 2026 16:21:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-14T18:20:11.934441+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Microsoft Stocks Move Lower After an 11-Hour Azure Storage Outage",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stocks-move-lower-11-175110712.html?.tsrc=rss",
+      "published": "Mon, 14 Dec 2026 17:51:10 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-14T18:20:12.059006+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "3 Reasons for AI Optimism: Agents, Inflation, Productivity",
+      "link": "https://finance.yahoo.com/technology/ai/articles/3-reasons-ai-optimism-agents-165800418.html?.tsrc=rss",
+      "published": "Mon, 14 Dec 2026 16:58:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-14T18:20:12.220088+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "The AI Boom Runs on Borrowed Money, and This Week Shows Whether the Bills Get Paid",
+      "link": "https://www.marketbeat.com/articles/the-ai-boom-runs-on-borrowed-money-and-this-week-shows-whether-the-bills-get-paid/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+      "published": "Mon, 14 Dec 2026 18:00:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-14T18:20:12.220157+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Alphabet Stocks Rise 1.53% After JPMorgan Names It a Top 2027 Internet Pick",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/alphabet-stocks-rise-1-53-175044613.html?.tsrc=rss",
+      "published": "Mon, 14 Dec 2026 17:50:44 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-14T18:20:12.220199+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Don’t Own Nvidia? Your Retirement Account Might",
+      "link": "https://moneylion.com/trending/money/dont-own-nvidia-retirement-account-might?.tsrc=rss",
+      "published": "Mon, 14 Dec 2026 17:00:41 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-14T18:20:12.220221+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Amazon Stocks Move Higher as Stifel Models 42% AWS Growth for 2027",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/amazon-stocks-move-higher-stifel-175059030.html?.tsrc=rss",
+      "published": "Mon, 14 Dec 2026 17:50:59 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-14T18:20:12.419444+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Amazon Stock Has a Profitability Opportunity That Could Surprise Investors in 2027",
+      "link": "https://247wallst.com/investing/2026/12/14/amazon-stock-has-a-profitability-opportunity-that-could-surprise-investors-in-2027/?.tsrc=rss",
+      "published": "Mon, 14 Dec 2026 17:47:31 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-14T18:20:12.419512+00:00"
+    },
+    {
+      "ticker": "META",
+      "title": "What Explains Friday's Move In Meta Stock?",
+      "link": "https://www.trefis.com/stock/meta/articles/634664/what-explains-friday-s-move-in-meta-stock/2026-12-14?.tsrc=rss",
+      "published": "Mon, 14 Dec 2026 17:52:05 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-14T18:20:12.558524+00:00"
+    },
+    {
+      "ticker": "META",
+      "title": "Meta Stocks Move Lower After Global Instagram, Facebook and WhatsApp Outage",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/meta-stocks-move-lower-global-174855507.html?.tsrc=rss",
+      "published": "Mon, 14 Dec 2026 17:48:55 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-14T18:20:12.558588+00:00"
+    },
+    {
+      "ticker": "META",
+      "title": "Stock Market Midday, Dec. 14: Markets Edge Higher as Tech Steadies, Oracle Gains Ahead of Earnings",
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-midday-dec-14-markets-edge-higher-as-tech-steadies-oracle-gains-ahead-of-earnings/?.tsrc=rss",
+      "published": "Mon, 14 Dec 2026 17:34:25 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-14T18:20:12.558631+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Tesla Stocks Jump 4.44% as China Appears on Its FSD Subscription List",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-jump-4-44-174314061.html?.tsrc=rss",
+      "published": "Mon, 14 Dec 2026 17:43:14 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-14T18:20:12.725961+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Teslas Carry About 80 Million Cameras. Who Gets To See The Footage?",
+      "link": "https://www.trefis.com/stock/tsla/articles/634447/teslas-carry-about-80-million-cameras-who-gets-to-see-the-footage/2026-12-14?.tsrc=rss",
+      "published": "Mon, 14 Dec 2026 17:25:11 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-14T18:20:12.725996+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Musk: “Access Your Grok Bots From Your Tesla!” The Merger Is Dead. So What Does Tesla Get Out of It?",
+      "link": "https://www.tikr.com/blog/musk-access-your-grok-bots-from-your-tesla-the-merger-is-dead-so-what-does-tesla-get-out-of-it?ref=yahoofinance&tlnk=yf-261214-wh38jxjg&.tsrc=rss",
+      "published": "Mon, 14 Dec 2026 17:20:58 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-14T18:20:12.726058+00:00"
+    },
+    {
+      "ticker": "AMD",
+      "title": "AMD just delivered a massive AI demand signal, not unlike Broadcom",
+      "link": "https://finance.yahoo.com/markets/article/amd-just-delivered-a-massive-ai-demand-signal-not-unlike-broadcom-180056253.html?.tsrc=rss",
+      "published": "Mon, 14 Dec 2026 18:00:56 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-14T18:20:12.881065+00:00"
+    },
+    {
+      "ticker": "ORCL",
+      "title": "Oracle to Report With Focus on Data Center Delivery",
+      "link": "https://finance.yahoo.com/video/oracle-report-focus-data-center-180349833.html?.tsrc=rss",
+      "published": "Mon, 14 Dec 2026 18:03:49 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-14T18:20:13.224329+00:00"
+    },
+    {
+      "ticker": "ORCL",
+      "title": "Update: US Equity Indexes Retreat in Midday Trading",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-retreat-midday-180156281.html?.tsrc=rss",
+      "published": "Mon, 14 Dec 2026 18:01:56 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-14T18:20:13.224386+00:00"
+    },
+    {
+      "ticker": "ORCL",
+      "title": "Oracle Stocks Jump 6.18% Hours Before Its Make-or-Break AI Cloud Report",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/oracle-stocks-jump-6-18-174444142.html?.tsrc=rss",
+      "published": "Mon, 14 Dec 2026 17:44:44 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-14T18:20:13.224409+00:00"
+    },
+    {
+      "ticker": "CRM",
+      "title": "Salesforce Is Back at 2019 Prices—But Its Business Is Telling a Different Story",
+      "link": "https://www.marketbeat.com/articles/salesforce-is-back-at-2019-pricesbut-its-business-is-telling-a-different-story/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+      "published": "Mon, 14 Dec 2026 17:25:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-14T18:20:13.419396+00:00"
+    },
+    {
+      "ticker": "IBM",
+      "title": "IBM (IBM) Unveils New AI And Security Push Through Cloud Marketplace And Group",
+      "link": "https://finance.yahoo.com/technology/ai/articles/ibm-ibm-unveils-ai-security-171046252.html?.tsrc=rss",
+      "published": "Mon, 14 Dec 2026 17:10:46 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-14T18:20:14.543163+00:00"
+    },
+    {
+      "ticker": "ADBE",
+      "title": "Adobe Stock Just Became 1 of Legendary Investor Michael Burry’s Largest Holdings, But Growth Remains Subpar",
+      "link": "https://www.barchart.com/story/news/9270628/adobe-stock-just-became-1-of-legendary-investor-michael-burrys-largest-holdings-but-growth-remains-subpar?.tsrc=rss",
+      "published": "Mon, 14 Dec 2026 11:47:41 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-14T18:20:14.707152+00:00"
+    },
+    {
+      "ticker": "SNDK",
+      "title": "SanDisk Stocks Surge 9.18% in a Memory Rebound Before Micron's Thursday Report",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sandisk-stocks-surge-9-18-173647137.html?.tsrc=rss",
+      "published": "Mon, 14 Dec 2026 17:36:47 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-14T18:20:15.595668+00:00"
     }
   ]
 }
