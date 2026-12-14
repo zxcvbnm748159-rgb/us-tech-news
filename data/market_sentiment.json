@@ -1,14 +1,14 @@
 {
   "date": "2026-12-13",
-  "score": 60,
-  "label": "Bullish",
+  "score": 58,
+  "label": "Mixed",
   "counts": {
-    "positive": 25,
-    "negative": 17,
-    "neutral": 26
+    "positive": 29,
+    "negative": 21,
+    "neutral": 28
   },
-  "total": 68,
-  "updated_at": "2026-12-14T00:25:24.762266+00:00",
+  "total": 78,
+  "updated_at": "2026-12-14T02:04:28.399425+00:00",
   "articles": [
     {
       "link": "https://www.fool.com/investing/2026/12/13/an-nsa-warning-just-rattled-crypto-2-cybersecurity-stocks-poised-to-profit-from-the-fear-heading-into-2027/?.tsrc=rss",
@@ -280,6 +280,46 @@
     },
     {
       "link": "https://www.tikr.com/blog/there-is-a-financial-guarantee-sandisks-cfo-says-customers-who-quit-contracts-pay-a-penalty-the-floors-have-teeth?ref=yahoofinance&tlnk=yf-261213-jm8v3j7j&.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-rise-wall-014057872.html?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/13/could-nvidia-really-go-to-usd0-my-honest-answer/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.tikr.com/blog/an-open-model-ban-would-crater-the-stock-market-says-chamath-palihapitiya-nvidia-and-meta-have-the-most-to-lose?ref=yahoofinance&tlnk=yf-261213-4gh8fjqm&.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/13/if-i-had-only-300-per-month-to-invest-in-etfs-this-is-the-portfolio-id-build/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.tikr.com/blog/opinion-were-in-a-bubble-and-were-going-to-have-a-bigger-bubble-per-mike-novogratz-then-a-nasdaq-plunge?ref=yahoofinance&tlnk=yf-261213-66pxhpm5&.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/snowflake-stock-2-ai-giants-010822296.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://247wallst.com/investing/2026/12/13/jim-cramer-says-investors-should-fear-losing-their-gains-more-than-paying-taxes/?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://www.tikr.com/blog/more-than-one-percentage-point-of-gdp-growth-comes-from-ai-per-torsten-slok-he-sees-a-slowdown-next-year?ref=yahoofinance&tlnk=yf-261213-r6mf6725&.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-stock-gets-fair-003643340.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://beincrypto.com/stock-futures-rise-oracle-earnings/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
       "sentiment": "negative"
     }
   ]

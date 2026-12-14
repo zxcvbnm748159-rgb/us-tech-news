@@ -1,7 +1,7 @@
 {
   "date": "2026-12-13",
   "window_days": 7,
-  "source_count": 1092,
+  "source_count": 1102,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 112,
+      "count": 117,
       "kind": "ticker"
     },
     {
@@ -18,7 +18,7 @@
       "search_terms": [
         "TSLA"
       ],
-      "count": 87,
+      "count": 88,
       "kind": "ticker"
     },
     {
@@ -36,7 +36,7 @@
       "search_terms": [
         "GOOGL"
       ],
-      "count": 71,
+      "count": 72,
       "kind": "ticker"
     },
     {
@@ -54,7 +54,7 @@
       "search_terms": [
         "AMZN"
       ],
-      "count": 58,
+      "count": 60,
       "kind": "ticker"
     },
     {
@@ -63,7 +63,7 @@
       "search_terms": [
         "ORCL"
       ],
-      "count": 55,
+      "count": 56,
       "kind": "ticker"
     },
     {
@@ -103,16 +103,19 @@
       "kind": "ticker"
     },
     {
-      "label": "IBM",
-      "query": "IBM",
+      "label": "Earnings",
+      "query": "Earnings",
       "search_terms": [
-        "IBM"
+        "earnings",
+        "quarterly results",
+        "revenue guidance",
+        "profit forecast"
       ],
       "count": 50,
-      "kind": "ticker"
+      "kind": "topic"
     }
   ],
-  "updated_at": "2026-12-14T00:25:24.786231+00:00",
+  "updated_at": "2026-12-14T02:04:28.434505+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -15401,6 +15404,146 @@
       "sentiment": "negative",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-12-14T00:25:24.761800+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "U.S. stock futures rise as Wall St nurses weekly losses on AI, rate jitters",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-rise-wall-014057872.html?.tsrc=rss",
+      "published": "Mon, 14 Dec 2026 01:40:57 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-14T02:04:25.251378+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Could Nvidia Really Go to $0? My Honest Answer.",
+      "link": "https://www.fool.com/investing/2026/12/13/could-nvidia-really-go-to-usd0-my-honest-answer/?.tsrc=rss",
+      "published": "Mon, 14 Dec 2026 01:07:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-14T02:04:25.251454+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "An Open-Model Ban Would “Crater the Stock Market,” Says Chamath Palihapitiya. Nvidia and Meta Have the Most to Lose",
+      "link": "https://www.tikr.com/blog/an-open-model-ban-would-crater-the-stock-market-says-chamath-palihapitiya-nvidia-and-meta-have-the-most-to-lose?ref=yahoofinance&tlnk=yf-261213-4gh8fjqm&.tsrc=rss",
+      "published": "Mon, 14 Dec 2026 00:21:19 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-14T02:04:25.251545+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "If I Had Only $300 per Month to Invest in ETFs, This Is the Portfolio I'd Build",
+      "link": "https://www.fool.com/investing/2026/12/13/if-i-had-only-300-per-month-to-invest-in-etfs-this-is-the-portfolio-id-build/?.tsrc=rss",
+      "published": "Mon, 14 Dec 2026 00:20:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-14T02:04:25.251590+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Opinion: “We’re in a Bubble and We’re Going to Have a Bigger Bubble,” per Mike Novogratz. Then a Nasdaq Plunge",
+      "link": "https://www.tikr.com/blog/opinion-were-in-a-bubble-and-were-going-to-have-a-bigger-bubble-per-mike-novogratz-then-a-nasdaq-plunge?ref=yahoofinance&tlnk=yf-261213-66pxhpm5&.tsrc=rss",
+      "published": "Sun, 13 Dec 2026 23:50:57 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-14T02:04:25.251647+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Snowflake Stock and 2 AI Giants Facing a Stronger US Dollar",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/snowflake-stock-2-ai-giants-010822296.html?.tsrc=rss",
+      "published": "Mon, 14 Dec 2026 01:08:22 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-14T02:04:25.653108+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Jim Cramer Says Investors Should Fear Losing Their Gains More Than Paying Taxes",
+      "link": "https://247wallst.com/investing/2026/12/13/jim-cramer-says-investors-should-fear-losing-their-gains-more-than-paying-taxes/?.tsrc=rss",
+      "published": "Mon, 14 Dec 2026 00:07:28 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-14T02:04:25.779387+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "“More Than One Percentage Point” of GDP Growth Comes From AI, per Torsten Slok. He Sees a Slowdown Next Year",
+      "link": "https://www.tikr.com/blog/more-than-one-percentage-point-of-gdp-growth-comes-from-ai-per-torsten-slok-he-sees-a-slowdown-next-year?ref=yahoofinance&tlnk=yf-261213-r6mf6725&.tsrc=rss",
+      "published": "Mon, 14 Dec 2026 00:05:22 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-14T02:04:25.779511+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Tesla (TSLA) Stock Gets Fair Value Trim After SpaceX Merger Talks End",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-stock-gets-fair-003643340.html?.tsrc=rss",
+      "published": "Mon, 14 Dec 2026 00:36:43 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-14T02:04:26.059124+00:00"
+    },
+    {
+      "ticker": "ORCL",
+      "title": "Stock Futures Rise as Oracle Earnings Put AI Debt Fears to the Test",
+      "link": "https://beincrypto.com/stock-futures-rise-oracle-earnings/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "published": "Mon, 14 Dec 2026 01:13:04 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-14T02:04:26.441816+00:00"
     }
   ]
 }
