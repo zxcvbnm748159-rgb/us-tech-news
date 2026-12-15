@@ -1,14 +1,14 @@
 {
   "date": "2026-12-15",
-  "score": 71,
+  "score": 74,
   "label": "Bullish",
   "counts": {
-    "positive": 20,
-    "negative": 8,
-    "neutral": 27
+    "positive": 40,
+    "negative": 14,
+    "neutral": 58
   },
-  "total": 55,
-  "updated_at": "2026-12-15T13:23:51.835849+00:00",
+  "total": 112,
+  "updated_at": "2026-12-15T15:12:46.470726+00:00",
   "articles": [
     {
       "link": "https://www.marketbeat.com/articles/5-stocks-where-analyst-downgrades-may-have-created-buying-opportunities/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
@@ -228,6 +228,234 @@
     },
     {
       "link": "https://stocktwits.com/news-articles/markets/equity/mu-sndk-skhy-in-focus-counterpoint-says-smartphones-with-recycled-memory-will-double-next-year-amid-record-chip-prices/cN5UxWPRaGA?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/article/nvidia-stopping-shipments-of-approved-ai-chips-to-china-report-150941191.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.tikr.com/blog/data-center-build-outs-are-really-slowing-down-after-the-midterms-per-dan-niles-nvidia-feels-it-first?ref=yahoofinance&tlnk=yf-261215-9qqm55fh&.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/ai-gpu-chip-market-forecast-150200278.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/generative-ai-gpu-market-forecast-150000569.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/articles/u-electronic-components-semiconductor-manufacturing-145100230.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://247wallst.com/investing/2026/12/15/apple-has-137-billion-it-doesnt-need/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://247wallst.com/investing/2026/12/15/todays-63-year-olds-hold-more-stock-than-pre-retirees-did-before-the-2008-crash/?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/citi-sees-apple-aapl-amid-141542967.html?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://investorshub.advfn.com/market-news/article/41866/apple-begins-shipping-mac-mini-computers-assembled-at-houston-manufacturing-facility?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/accelerating-azure-growth-copilot-adoption-145615748.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/healthcare/articles/generative-ai-healthcare-market-forecast-144800829.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/mobile-threat-defense-market-forecast-144700693.html?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://finance.yahoo.com/healthcare/articles/ai-patient-engagement-market-forecast-144600515.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/email-load-reduction-ai-market-143800881.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/3-key-reasons-hold-netflix-135300794.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/ai-supercomputer-market-outlook-report-143700602.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.proactiveinvestors.com/companies/news/1103580/oracle-price-target-cut-to-120-as-yorkville-ives-flags-ai-customer-concentration-1103580.html?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://www.trefis.com/stock/amzn/articles/634952/buy-amazon-stock-now-or-wait-for-the-cash/2026-12-15?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://247wallst.com/investing/2026/12/15/10000-in-amazon-stock-vs-10000-in-eli-lilly-which-could-be-worth-more-by-2030/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-gives-amazon-nearly-pay-141251231.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/small-business/articles/outdoor-equipped-vertx-mark-two-140000867.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.tikr.com/blog/servers-cost-three-times-more-to-run-on-prem-than-ever-says-awss-ceo-memory-prices-are-amazons-sales-pitch?ref=yahoofinance&tlnk=yf-261215-vgf6gcww&.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/sweetgreen-integrates-muse-proactive-agentic-144500034.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://247wallst.com/investing/2026/12/15/meta-at-700-vs-750-vs-800-what-would-your-investment-be-worth/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.tikr.com/blog/tesla-rises-4-on-long-awaited-eu-assisted-driving-approval-the-software-is-ready-to-go?ref=yahoofinance&tlnk=yf-261215-xcw72gpc&.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/m/c4b87f47-b6d4-39f4-a79f-dba935b041bb/tesla-becomes-first-carmaker.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://247wallst.com/investing/2026/12/15/jim-cramer-says-hed-much-rather-own-spacex-than-tesla-today-tesla-is-rising-4-after-eu-states-voted-to-approve-its-assisted-driving-system/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.euronews.com/2026/12/15/tesla-gets-green-light-for-assisted-driving-in-all-27-eu-countries?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/ai-accelerated-high-performance-computing-144000482.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/articles/small-form-factor-sff-board-142000960.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/article/nvidia-edges-higher-as-chip-stocks-attempt-comeback-141649141.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64159902/broadcom-ai-chip-sales-soar?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/baird-sees-broadcom-avgo-bofa-141543354.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/articles/opti9-accelerates-private-cloud-expansion-140000247.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-st-023725299.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/15/oracle-just-delivered-great-news-for-nvidia/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/m/01175a71-c07d-3d2c-a49f-db8f8b48aa0d/stock-market-today%3A-dow.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://247wallst.com/investing/2026/12/15/sp-500-today-what-investors-need-to-know-as-the-stock-market-opens/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/articles/virtualitics-appoints-dave-rey-vice-140000197.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.tikr.com/blog/salesforce-sinks-24-in-a-month-servicenow-24-as-ai-fears-hit-software-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261215-gx96c428&.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://247wallst.com/investing/2026/12/15/intel-doesnt-have-to-beat-tsmc-to-make-its-foundry-business-a-success/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.tikr.com/blog/qualcomm-is-down-13-in-2026-as-its-phone-chips-slump-time-to-buy-the-non-handset-revenue-inflection?ref=yahoofinance&tlnk=yf-261215-fgx37wq3&.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/open-secure-ai-alliance-reaches-140000465.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-sustain-remarkable-rule-40-134900549.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/zeta-global-palantir-expand-strategic-133000363.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-technologies-inc-pltr-attracting-130008356.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.trefis.com/stock/smci/articles/634911/what-is-the-biggest-threat-to-your-super-micro-stock/2026-12-15?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/super-micro-computer-inc-smci-130007610.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/articles/enterprise-architecture-software-market-report-142900583.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/articles/enterprise-technology-services-market-forecast-142500347.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-international-business-130010529.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/m-61-generation-fumbling-handoff-110000367.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/articles/graphical-user-interface-gui-development-142300631.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-tsm-posted-record-141548072.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/articles/third-generation-semiconductor-wafer-foundry-141400363.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/worth-investing-tsmc-tsm-based-133006634.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.tikr.com/blog/tsmc-is-up-just-11-in-a-year-as-november-sales-jumped-63-5-time-to-load-up?ref=yahoofinance&tlnk=yf-261215-2wqc2g5h&.tsrc=rss",
       "sentiment": "neutral"
     }
   ]
