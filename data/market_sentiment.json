@@ -3,12 +3,12 @@
   "score": 67,
   "label": "Bullish",
   "counts": {
-    "positive": 2,
-    "negative": 1,
-    "neutral": 4
+    "positive": 4,
+    "negative": 2,
+    "neutral": 7
   },
-  "total": 7,
-  "updated_at": "2026-12-16T06:42:27.843983+00:00",
+  "total": 13,
+  "updated_at": "2026-12-16T08:18:41.529263+00:00",
   "articles": [
     {
       "link": "https://www.fool.com/investing/2026/12/16/nvidia-vs-micron-which-artificial-intelligence-ai-stock-is-the-better-buy-right-now/?.tsrc=rss",
@@ -37,6 +37,30 @@
     {
       "link": "https://finance.yahoo.com/markets/stocks/articles/oracle-bears-saw-fall-051110609.html?.tsrc=rss",
       "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.euronews.com/2026/12/16/nvidia-shares-down-50-from-peak-as-reports-of-further-huang-affairs-emerge?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/16/nvidia-is-now-down-more-than-50-history-says-this-is-when-it-will-recover-those-losse/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://stocktwits.com/news-articles/markets/equity/nvda-avgo-mu-amd-china-trump-chip-exports-nvidia-misses-bofa-top-5-2027/cNdGbpxRaRp?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://stocktwits.com/news-articles/markets/equity/nvidia-s-huang-faces-fresh-scrutiny-as-new-york-reportedly-probes-board-oversight-lutnick-defends-export-controls/cNdGb9JRaRV?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/economy/policy/articles/asian-stocks-extend-selling-traders-023757545.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/intel-doubters-overlooked-071017838.html?.tsrc=rss",
+      "sentiment": "negative"
     }
   ]
 }

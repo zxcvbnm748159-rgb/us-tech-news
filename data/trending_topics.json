@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
   "window_days": 7,
-  "source_count": 860,
+  "source_count": 866,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 87,
+      "count": 92,
       "kind": "ticker"
     },
     {
@@ -115,7 +115,7 @@
       "kind": "ticker"
     }
   ],
-  "updated_at": "2026-12-16T06:42:27.867424+00:00",
+  "updated_at": "2026-12-16T08:18:41.557888+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -12156,6 +12156,90 @@
       "sentiment": "negative",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-12-16T06:42:27.843341+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Nvidia shares down 50% from peak as reports of further Huang affairs emerge",
+      "link": "https://www.euronews.com/2026/12/16/nvidia-shares-down-50-from-peak-as-reports-of-further-huang-affairs-emerge?.tsrc=rss",
+      "published": "Wed, 16 Dec 2026 08:06:36 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-16T08:18:38.748058+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Nvidia Is Now Down More Than 50%. History Says This Is What Happens Next",
+      "link": "https://www.fool.com/investing/2026/12/16/nvidia-is-now-down-more-than-50-history-says-this-is-when-it-will-recover-those-losse/?.tsrc=rss",
+      "published": "Wed, 16 Dec 2026 08:05:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-16T08:18:38.748115+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses BofA’s Top 5 For 2027",
+      "link": "https://stocktwits.com/news-articles/markets/equity/nvda-avgo-mu-amd-china-trump-chip-exports-nvidia-misses-bofa-top-5-2027/cNdGbpxRaRp?.tsrc=rss",
+      "published": "Wed, 16 Dec 2026 07:44:36 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-16T08:18:38.748243+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Nvidia’s Huang Faces Fresh Scrutiny As New York Reportedly Probes Board Oversight — Lutnick Defends Export Controls",
+      "link": "https://stocktwits.com/news-articles/markets/equity/nvidia-s-huang-faces-fresh-scrutiny-as-new-york-reportedly-probes-board-oversight-lutnick-defends-export-controls/cNdGb9JRaRV?.tsrc=rss",
+      "published": "Wed, 16 Dec 2026 07:27:21 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-16T08:18:38.748316+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Asian stocks extend selling as traders eye more rate hikes",
+      "link": "https://finance.yahoo.com/economy/policy/articles/asian-stocks-extend-selling-traders-023757545.html?.tsrc=rss",
+      "published": "Wed, 16 Dec 2026 07:12:54 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-16T08:18:38.748360+00:00"
+    },
+    {
+      "ticker": "INTC",
+      "title": "What Intel Doubters Overlooked",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/intel-doubters-overlooked-071017838.html?.tsrc=rss",
+      "published": "Wed, 16 Dec 2026 07:10:17 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-16T08:18:40.260286+00:00"
     }
   ]
 }
