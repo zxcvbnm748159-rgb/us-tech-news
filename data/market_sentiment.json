@@ -3,12 +3,12 @@
   "score": 69,
   "label": "Bullish",
   "counts": {
-    "positive": 69,
-    "negative": 31,
-    "neutral": 116
+    "positive": 79,
+    "negative": 35,
+    "neutral": 124
   },
-  "total": 216,
-  "updated_at": "2026-12-17T01:40:47.868298+00:00",
+  "total": 238,
+  "updated_at": "2026-12-17T03:31:50.187319+00:00",
   "articles": [
     {
       "link": "https://www.fool.com/investing/2026/12/16/nvidia-vs-micron-which-artificial-intelligence-ai-stock-is-the-better-buy-right-now/?.tsrc=rss",
@@ -872,6 +872,94 @@
     },
     {
       "link": "https://www.tikr.com/blog/cathie-wood-just-bought-11-million-of-taiwan-semiconductor?ref=yahoofinance&tlnk=yf-261216-3m2f5mp3&.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-loads-up-on-absi-stock-for-a-second-day-offloads-nvda-amzn-meta-pltr-shop/cNdcRjmRacO?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://stocktwits.com/news-articles/markets/equity/dan-niles-santa-claus-rally-micron-earnings-orcl-jabil-ai-spending-2027-outlook/cNdcGBFRacJ?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://www.thestreet.com/investing/stocks/nvidias-secret-weapon-asml-is-suddenly-in-trouble?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/16/nvidia-finally-filed-its-10-q-could-it-could-kickstart-a-rally-to-end-2026/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-get-out-nvidia-micron-picks-elon-musk-spacex-own-next-10-years/cNdTCNfRace?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/16/apple-just-picked-micron-to-make-memory-chips-in-virginia-here-s-what-the-deal-is-actually-worth-to-micron-stock/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://247wallst.com/investing/2026/12/16/tim-cook-promised-to-put-apples-tariff-refunds-into-american-manufacturing-now-apple-is-committing-8-5-billion-to-micron-for-memory-made-in-virginia/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://beincrypto.com/micron-earnings-rally-or-sink-stock/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/apple-not-nvidia-could-trigger-013005855.html?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://stocktwits.com/news-articles/markets/equity/amazon-microsoft-join-google-meta-in-trump-s-ai-safety-pact-what-it-means-for-big-tech/cNdcG9KRacB?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/energy/articles/chevron-cvx-gets-texas-approval-021647108.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/agreed-allow-amazon-microsoft-trump-013532974.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/investors-may-respond-google-googl-021108586.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://247wallst.com/investing/2026/12/16/mackenzie-scott-just-gave-feeding-america-1-billion-about-1-of-what-her-amazon-shares-from-the-jeff-bezos-divorce-would-be-worth-today-heres-what-a-66-year-old-who-bought-amazon-that-day-saves-by/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/m/2b3ea87e-8660-3ccb-bb2f-48b8b6b3efc3/dow-jones-futures-rise-with.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://247wallst.com/investing/2026/12/16/jim-cramer-is-delighted-for-spacex-holders-that-the-tesla-deal-died/?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://www.barchart.com/story/news/9316882/trump-floats-more-chip-exports-to-china-how-to-play-amd-stock-here?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-stock-fair-value-021137749.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/elon-musk-went-nvidia-now-014900571.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.thestreet.com/investing/stocks/ubs-has-strong-words-for-broadcom-stock-market-investors?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.barchart.com/story/news/9316411/what-a-bigger-palantir-partnership-means-for-zeta-global-stock?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/investors-reacting-ibm-ibm-aws-021102817.html?.tsrc=rss",
       "sentiment": "neutral"
     }
   ]
