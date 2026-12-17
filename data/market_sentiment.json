@@ -3,12 +3,12 @@
   "score": 81,
   "label": "Bullish",
   "counts": {
-    "positive": 80,
-    "negative": 19,
-    "neutral": 88
+    "positive": 86,
+    "negative": 20,
+    "neutral": 97
   },
-  "total": 187,
-  "updated_at": "2026-12-17T20:53:12.865702+00:00",
+  "total": 203,
+  "updated_at": "2026-12-17T21:42:49.978203+00:00",
   "articles": [
     {
       "link": "https://www.fool.com/investing/2026/12/17/nervous-about-the-stock-market-history-has-reassuring-news-for-investors/?.tsrc=rss",
@@ -756,6 +756,70 @@
     },
     {
       "link": "https://finance.yahoo.com/technology/ai/articles/why-goldman-sachs-remains-bullish-172311493.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/video/the-ai-trade-is-back-as-funding-fears-ease-212640520.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-end-higher-212126921.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/17/stock-market-sell-off-3-space-ev-and-air-taxi-stocks-down-60-or-more-that-i-d-buy-right-now/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.thestreet.com/investing/nvidia-jensen-huang-succession-risk?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://www.ibtimes.com/stocks-surge-nvidia-ai-trade-moderna-merck-oil-prices-3811032?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/video/metas-alexandr-wang-spices-things-up-with-dune-inspired-muse-video-2-launch-212305415.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/article/micron-stock-falls-despite-handily-topping-estimates-amid-high-expectations-212103405.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/berkshire-brk-b-could-2027-210500092.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/article/nyc-passes-mamdani-backed-bill-that-amazon-said-will-make-it-move-delivery-operations-out-of-the-city-212134148.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.supplychaindive.com/news/new-york-city-passes-bill-tightening-oversight-on-amazon-delivery-model/886050/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.mediapost.com/publications/article/420190/meta-quest-expands-3d-film-offerings-via-nbcu-part.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://stocktwits.com/news-articles/markets/equity/meta-plans-to-float-enterprise-version-of-muse-ai-in-first-half-of-2027/cNdctgORa2D?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.tikr.com/blog/musk-promises-2027-will-be-even-wilder-teslas-robotaxi-now-has-to-show-up-in-its-revenue?ref=yahoofinance&tlnk=yf-261217-mcfgjvmj&.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/17/if-buy-broadcom-avgo-stock-below-usd400-per-share-make-you-millionaire/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.constructiondive.com/news/intel-bechtel-arizona-semiconductor-fab/886249/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/intel-intc-stock-could-33-210945856.html?.tsrc=rss",
       "sentiment": "neutral"
     }
   ]

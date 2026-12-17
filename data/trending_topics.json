@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "window_days": 7,
-  "source_count": 1094,
+  "source_count": 1110,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 124,
+      "count": 129,
       "kind": "ticker"
     },
     {
@@ -18,7 +18,7 @@
       "search_terms": [
         "GOOGL"
       ],
-      "count": 81,
+      "count": 82,
       "kind": "ticker"
     },
     {
@@ -27,7 +27,16 @@
       "search_terms": [
         "TSLA"
       ],
-      "count": 77,
+      "count": 78,
+      "kind": "ticker"
+    },
+    {
+      "label": "AAPL",
+      "query": "AAPL",
+      "search_terms": [
+        "AAPL"
+      ],
+      "count": 74,
       "kind": "ticker"
     },
     {
@@ -37,15 +46,6 @@
         "MSFT"
       ],
       "count": 73,
-      "kind": "ticker"
-    },
-    {
-      "label": "AAPL",
-      "query": "AAPL",
-      "search_terms": [
-        "AAPL"
-      ],
-      "count": 72,
       "kind": "ticker"
     },
     {
@@ -63,7 +63,7 @@
       "search_terms": [
         "AMZN"
       ],
-      "count": 66,
+      "count": 68,
       "kind": "ticker"
     },
     {
@@ -72,7 +72,16 @@
       "search_terms": [
         "AVGO"
       ],
-      "count": 63,
+      "count": 64,
+      "kind": "ticker"
+    },
+    {
+      "label": "META",
+      "query": "META",
+      "search_terms": [
+        "META"
+      ],
+      "count": 54,
       "kind": "ticker"
     },
     {
@@ -85,24 +94,6 @@
       "kind": "ticker"
     },
     {
-      "label": "AMD",
-      "query": "AMD",
-      "search_terms": [
-        "AMD"
-      ],
-      "count": 52,
-      "kind": "ticker"
-    },
-    {
-      "label": "META",
-      "query": "META",
-      "search_terms": [
-        "META"
-      ],
-      "count": 52,
-      "kind": "ticker"
-    },
-    {
       "label": "AI Chip",
       "query": "AI Chip",
       "search_terms": [
@@ -111,11 +102,20 @@
         "accelerator",
         "semiconductor"
       ],
-      "count": 51,
+      "count": 52,
       "kind": "topic"
+    },
+    {
+      "label": "AMD",
+      "query": "AMD",
+      "search_terms": [
+        "AMD"
+      ],
+      "count": 52,
+      "kind": "ticker"
     }
   ],
-  "updated_at": "2026-12-17T20:53:12.889993+00:00",
+  "updated_at": "2026-12-17T21:42:50.014032+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -15432,6 +15432,230 @@
       "sentiment": "neutral",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-12-17T20:53:12.865222+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "The AI trade is back as funding fears ease",
+      "link": "https://finance.yahoo.com/video/the-ai-trade-is-back-as-funding-fears-ease-212640520.html?.tsrc=rss",
+      "published": "Thu, 17 Dec 2026 21:26:40 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-17T21:42:46.688139+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "US Equity Markets End Higher as AI Optimism Fuels Tech Rally",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-end-higher-212126921.html?.tsrc=rss",
+      "published": "Thu, 17 Dec 2026 21:21:26 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-17T21:42:46.688224+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Stock Market Sell-Off: 3 Space, EV, and Air Taxi Stocks Down 60% or More That I'd Buy Right Now",
+      "link": "https://www.fool.com/investing/2026/12/17/stock-market-sell-off-3-space-ev-and-air-taxi-stocks-down-60-or-more-that-i-d-buy-right-now/?.tsrc=rss",
+      "published": "Thu, 17 Dec 2026 21:20:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-17T21:42:46.688273+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Nvidia's dependence on Jensen Huang is becoming a liability",
+      "link": "https://www.thestreet.com/investing/nvidia-jensen-huang-succession-risk?.tsrc=rss",
+      "published": "Thu, 17 Dec 2026 21:07:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-17T21:42:46.688327+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "The AI Trade is Gaining Steam Again as Lutnick Stands by Nvidia. Stocks Soared.",
+      "link": "https://www.ibtimes.com/stocks-surge-nvidia-ai-trade-moderna-merck-oil-prices-3811032?.tsrc=rss",
+      "published": "Thu, 17 Dec 2026 21:05:34 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-17T21:42:46.688389+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Meta's Alexandr Wang 'spices' things up with Dune-inspired Muse Video 2 launch",
+      "link": "https://finance.yahoo.com/video/metas-alexandr-wang-spices-things-up-with-dune-inspired-muse-video-2-launch-212305415.html?.tsrc=rss",
+      "published": "Thu, 17 Dec 2026 21:23:05 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-17T21:42:46.825471+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Micron stock falls despite handily topping estimates amid high expectations",
+      "link": "https://finance.yahoo.com/markets/stocks/article/micron-stock-falls-despite-handily-topping-estimates-amid-high-expectations-212103405.html?.tsrc=rss",
+      "published": "Thu, 17 Dec 2026 21:21:03 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-17T21:42:46.825523+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Berkshire (BRK.B) Could Be 2027’s Biggest Rate Hike Winner",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/berkshire-brk-b-could-2027-210500092.html?.tsrc=rss",
+      "published": "Thu, 17 Dec 2026 21:05:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-17T21:42:47.098434+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "NYC passes Mamdani-backed bill that Amazon said will make it move delivery operations out of the city",
+      "link": "https://finance.yahoo.com/technology/article/nyc-passes-mamdani-backed-bill-that-amazon-said-will-make-it-move-delivery-operations-out-of-the-city-212134148.html?.tsrc=rss",
+      "published": "Thu, 17 Dec 2026 21:21:34 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-17T21:42:47.239662+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "New York City passes bill tightening oversight on Amazon delivery model",
+      "link": "https://www.supplychaindive.com/news/new-york-city-passes-bill-tightening-oversight-on-amazon-delivery-model/886050/?.tsrc=rss",
+      "published": "Thu, 17 Dec 2026 21:29:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-17T21:42:47.239729+00:00"
+    },
+    {
+      "ticker": "META",
+      "title": "Meta Quest Expands 3D Film Offerings Via NBCU Partnership",
+      "link": "https://www.mediapost.com/publications/article/420190/meta-quest-expands-3d-film-offerings-via-nbcu-part.html?.tsrc=rss",
+      "published": "Thu, 17 Dec 2026 21:34:52 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-17T21:42:47.449051+00:00"
+    },
+    {
+      "ticker": "META",
+      "title": "Meta Reportedly Plans To Float Enterprise Version Of Muse AI In First Half Of 2027",
+      "link": "https://stocktwits.com/news-articles/markets/equity/meta-plans-to-float-enterprise-version-of-muse-ai-in-first-half-of-2027/cNdctgORa2D?.tsrc=rss",
+      "published": "Thu, 17 Dec 2026 21:09:21 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-17T21:42:47.449118+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Musk Promises 2027 “Will Be Even Wilder.” Tesla’s Robotaxi Now Has to Show Up in Its Revenue",
+      "link": "https://www.tikr.com/blog/musk-promises-2027-will-be-even-wilder-teslas-robotaxi-now-has-to-show-up-in-its-revenue?ref=yahoofinance&tlnk=yf-261217-mcfgjvmj&.tsrc=rss",
+      "published": "Thu, 17 Dec 2026 21:03:11 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-17T21:42:47.585807+00:00"
+    },
+    {
+      "ticker": "AVGO",
+      "title": "If You Buy Broadcom (AVGO) Stock Below $400 Per Share, Could It Make You a Millionaire?",
+      "link": "https://www.fool.com/investing/2026/12/17/if-buy-broadcom-avgo-stock-below-usd400-per-share-make-you-millionaire/?.tsrc=rss",
+      "published": "Thu, 17 Dec 2026 21:20:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-17T21:42:47.918628+00:00"
+    },
+    {
+      "ticker": "INTC",
+      "title": "Intel picks Bechtel for EPC role on $20B Arizona semiconductor fab project",
+      "link": "https://www.constructiondive.com/news/intel-bechtel-arizona-semiconductor-fab/886249/?.tsrc=rss",
+      "published": "Thu, 17 Dec 2026 21:34:05 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-17T21:42:48.540953+00:00"
+    },
+    {
+      "ticker": "INTC",
+      "title": "Intel (INTC) Stock Could Be 33% Undervalued Despite Export Easing Talk",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/intel-intc-stock-could-33-210945856.html?.tsrc=rss",
+      "published": "Thu, 17 Dec 2026 21:09:45 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-17T21:42:48.541026+00:00"
     }
   ]
 }
