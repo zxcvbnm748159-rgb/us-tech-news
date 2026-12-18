@@ -1,14 +1,14 @@
 {
   "date": "2026-12-18",
-  "score": 71,
+  "score": 62,
   "label": "Bullish",
   "counts": {
-    "positive": 12,
-    "negative": 5,
-    "neutral": 15
+    "positive": 15,
+    "negative": 9,
+    "neutral": 21
   },
-  "total": 32,
-  "updated_at": "2026-12-18T11:15:34.443014+00:00",
+  "total": 45,
+  "updated_at": "2026-12-18T11:52:30.325634+00:00",
   "articles": [
     {
       "link": "https://finance.yahoo.com/markets/article/the-stock-market-just-staged-a-monster-rally-dont-believe-the-hype-104926888.html?.tsrc=rss",
@@ -136,6 +136,58 @@
     },
     {
       "link": "https://finance.yahoo.com/markets/stocks/articles/german-semiconductor-stocks-fall-micron-081355704.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/18/nvidia-vs-broadcom-vs-micron-which-is-the-best-chip-stock-to-buy-for-2027/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/latest-news-ai-chips-boosting-113733129.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/socgen-warns-fed-could-derail-113716279.html?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://finance.yahoo.com/m/9fb619af-df1b-3b63-a8a9-e50c60331585/dow-jones-futures%3A-techs-fall.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://uk.finance.yahoo.com/news/bank-led-coalition-backs-cma-092500943.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/18/a-revived-relativity-space-could-make-rocket-lab-irrelevant/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://247wallst.com/investing/2026/12/18/jim-cramer-says-wall-street-got-too-negative-on-oracle-as-the-stock-surged-10/?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/articles/market-chatter-meta-platforms-loses-112701972.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/uber-uber-stock-worry-cheaper-110847391.html?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://www.euronews.com/2026/12/18/nvidia-shares-jump-nearly-12-as-lutnick-says-ceo-jensen-huang-shouldnt-face-charges?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.trefis.com/stock/avgo/articles/636275/what-could-send-broadcom-stock-higher/2026-12-18?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.tikr.com/blog/oracle-has-disappointed-for-a-year-why-dbs-still-sees-50-upside-after-a-target-cut?ref=yahoofinance&tlnk=yf-261218-hjh7c79v&.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://investorshub.advfn.com/market-news/article/42156/qualcomm-confirms-global-workforce-reductions-as-smartphone-chip-demand-remains-subdued?.tsrc=rss",
       "sentiment": "neutral"
     }
   ]

@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "window_days": 7,
-  "source_count": 1025,
+  "source_count": 1038,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 132,
+      "count": 136,
       "kind": "ticker"
     },
     {
@@ -18,7 +18,7 @@
       "search_terms": [
         "GOOGL"
       ],
-      "count": 84,
+      "count": 86,
       "kind": "ticker"
     },
     {
@@ -27,7 +27,7 @@
       "search_terms": [
         "ORCL"
       ],
-      "count": 73,
+      "count": 74,
       "kind": "ticker"
     },
     {
@@ -36,7 +36,7 @@
       "search_terms": [
         "TSLA"
       ],
-      "count": 73,
+      "count": 74,
       "kind": "ticker"
     },
     {
@@ -45,7 +45,7 @@
       "search_terms": [
         "AAPL"
       ],
-      "count": 71,
+      "count": 72,
       "kind": "ticker"
     },
     {
@@ -72,7 +72,7 @@
       "search_terms": [
         "AVGO"
       ],
-      "count": 58,
+      "count": 59,
       "kind": "ticker"
     },
     {
@@ -93,7 +93,7 @@
         "accelerator",
         "semiconductor"
       ],
-      "count": 47,
+      "count": 48,
       "kind": "topic"
     },
     {
@@ -102,7 +102,7 @@
       "search_terms": [
         "META"
       ],
-      "count": 47,
+      "count": 48,
       "kind": "ticker"
     },
     {
@@ -111,11 +111,11 @@
       "search_terms": [
         "AMD"
       ],
-      "count": 46,
+      "count": 47,
       "kind": "ticker"
     }
   ],
-  "updated_at": "2026-12-18T11:15:34.468265+00:00",
+  "updated_at": "2026-12-18T11:52:30.352005+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -14466,6 +14466,188 @@
       "sentiment": "neutral",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-12-18T11:15:34.442652+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Nvidia vs. Broadcom vs. Micron: Which Is the Best Chip Stock to Buy for 2027?",
+      "link": "https://www.fool.com/investing/2026/12/18/nvidia-vs-broadcom-vs-micron-which-is-the-best-chip-stock-to-buy-for-2027/?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 11:40:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T11:52:27.574493+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Latest News In AI Chips - Boosting Vehicle AI Performance With Cerence And NVIDIA Technology",
+      "link": "https://finance.yahoo.com/technology/ai/articles/latest-news-ai-chips-boosting-113733129.html?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 11:37:33 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T11:52:27.574582+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "SocGen Warns Fed Could Derail AI Stock Rally in 2027",
+      "link": "https://finance.yahoo.com/technology/ai/articles/socgen-warns-fed-could-derail-113716279.html?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 11:37:16 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T11:52:27.574624+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia Leads Nasdaq Surge",
+      "link": "https://finance.yahoo.com/m/9fb619af-df1b-3b63-a8a9-e50c60331585/dow-jones-futures%3A-techs-fall.html?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 11:36:08 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T11:52:27.574653+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Bank-led coalition backs CMA plan to challenge Apple Pay dominance",
+      "link": "https://uk.finance.yahoo.com/news/bank-led-coalition-backs-cma-092500943.html?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 09:25:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T11:52:27.695955+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "A Revived Relativity Space Could Make Rocket Lab Irrelevant",
+      "link": "https://www.fool.com/investing/2026/12/18/a-revived-relativity-space-could-make-rocket-lab-irrelevant/?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 11:26:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T11:52:27.921694+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Jim Cramer Says Wall Street Got Too Negative on Oracle as the Stock Surged 10%",
+      "link": "https://247wallst.com/investing/2026/12/18/jim-cramer-says-wall-street-got-too-negative-on-oracle-as-the-stock-surged-10/?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 11:17:16 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T11:52:27.921770+00:00"
+    },
+    {
+      "ticker": "META",
+      "title": "Market Chatter: Meta Platforms Loses UK Legal Challenge Over Ofcom Fees and Potential Fines",
+      "link": "https://finance.yahoo.com/technology/articles/market-chatter-meta-platforms-loses-112701972.html?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 11:27:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T11:52:28.176132+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Should Uber (UBER) Stock Worry About Cheaper Robotaxis And New Legal Risks?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/uber-uber-stock-worry-cheaper-110847391.html?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 11:08:47 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T11:52:28.308830+00:00"
+    },
+    {
+      "ticker": "AMD",
+      "title": "Nvidia shares jump nearly 12% as Lutnick says CEO Jensen Huang should not face charges",
+      "link": "https://www.euronews.com/2026/12/18/nvidia-shares-jump-nearly-12-as-lutnick-says-ceo-jensen-huang-shouldnt-face-charges?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 11:40:26 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T11:52:28.443143+00:00"
+    },
+    {
+      "ticker": "AVGO",
+      "title": "What Could Send Broadcom Stock Higher?",
+      "link": "https://www.trefis.com/stock/avgo/articles/636275/what-could-send-broadcom-stock-higher/2026-12-18?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 11:20:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T11:52:28.568913+00:00"
+    },
+    {
+      "ticker": "ORCL",
+      "title": "Oracle Has Disappointed for a Year: Why DBS Still Sees 50% Upside After a Target Cut",
+      "link": "https://www.tikr.com/blog/oracle-has-disappointed-for-a-year-why-dbs-still-sees-50-upside-after-a-target-cut?ref=yahoofinance&tlnk=yf-261218-hjh7c79v&.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 11:18:11 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T11:52:28.707774+00:00"
+    },
+    {
+      "ticker": "QCOM",
+      "title": "Qualcomm Confirms Global Workforce Reductions as Smartphone Chip Demand Remains Subdued",
+      "link": "https://investorshub.advfn.com/market-news/article/42156/qualcomm-confirms-global-workforce-reductions-as-smartphone-chip-demand-remains-subdued?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 11:07:43 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T11:52:29.225337+00:00"
     }
   ]
 }
