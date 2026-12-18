@@ -3,12 +3,12 @@
   "score": 66,
   "label": "Bullish",
   "counts": {
-    "positive": 68,
-    "negative": 35,
-    "neutral": 88
+    "positive": 76,
+    "negative": 39,
+    "neutral": 100
   },
-  "total": 191,
-  "updated_at": "2026-12-18T20:53:45.972999+00:00",
+  "total": 215,
+  "updated_at": "2026-12-18T21:29:52.914678+00:00",
   "articles": [
     {
       "link": "https://finance.yahoo.com/markets/article/the-stock-market-just-staged-a-monster-rally-dont-believe-the-hype-104926888.html?.tsrc=rss",
@@ -772,6 +772,102 @@
     },
     {
       "link": "https://finance.yahoo.com/m/b91280d7-f1ee-3c88-b0d9-853263d2e8c9/micron%2C-sandisk%2C-nvidia%2C.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://app.moby.co/home/news/news-amodei-charms-on-60-minutes-before-nasdaq-100-entry?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.tikr.com/blog/im-taking-the-under-on-1-6-trillion-of-ai-capex-says-marathons-ceo-nvidia-has-the-most-to-lose?ref=yahoofinance&tlnk=yf-261218-gwcpcq56&.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://www.thestreet.com/investing/stocks/michael-burry-sees-new-risk-for-nvidia-and-oracle-stock?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://firstformoney.com/nvidias-board-talked-with-trump-administration-before-reinstating-jensen-huang-as-ceo/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-week-211621976.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/articles/mobile-security-software-market-forecast-210300486.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/articles/streaming-data-processing-system-software-205700167.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.tikr.com/blog/where-is-the-money-meta-and-microsoft-need-more-cash-to-fund-the-ai-buildout?ref=yahoofinance&tlnk=yf-261218-x5mw24x4&.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.tikr.com/blog/company-ai-spend-has-only-risen-by-maybe-single-digits-lately-per-ramp-microsofts-payback-just-got-harder?ref=yahoofinance&tlnk=yf-261218-m9ppjp9g&.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-rise-afternoon-204846932.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/articles/amazon-taps-rival-zipline-drone-185901083.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-names-8-semiconductor-211525851.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/weekly-earnings-results-jabil-surges-211945263.html?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://finance.yahoo.com/healthcare/articles/north-america-electronic-health-record-211000115.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/articles/aerospace-configuration-management-software-market-205600389.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.tikr.com/blog/opinion-all-software-is-going-to-be-designed-for-agents-salesforce-and-servicenow-have-to-rebuild-around-it?ref=yahoofinance&tlnk=yf-261218-295245fq&.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.tikr.com/blog/customers-own-the-model-but-palantir-still-owns-the-factory-that-keeps-its-pricing-power-intact?ref=yahoofinance&tlnk=yf-261218-jmw9qmpj&.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/articles/gcc-app-analytics-market-forecast-205400580.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.tikr.com/blog/adobes-chances-of-success-a-0-chance-its-too-late-per-jason-lemkin-adobe-holders-should-hope-hes-wrong?ref=yahoofinance&tlnk=yf-261218-q8mgvwh8&.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.tikr.com/blog/adobes-zero-growth-guide-is-your-last-flashing-red-warning-sign-the-saaspocalypse-is-here?ref=yahoofinance&tlnk=yf-261218-p75wf4cm&.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://www.tikr.com/blog/whats-the-catalyst-for-adobe-to-ever-return-to-growth-asks-jason-lemkin-salesforce-holders-should-ask-too?ref=yahoofinance&tlnk=yf-261218-x364r5mq&.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/articles/taiwan-semiconductor-manufacturing-tsm-plans-211042899.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/top-research-reports-tsmc-berkshire-201500720.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.tikr.com/blog/nand-prices-are-cracking-extremely-quickly-sandisks-contract-floors-are-about-to-earn-their-keep?ref=yahoofinance&tlnk=yf-261218-97vm3xh5&.tsrc=rss",
       "sentiment": "neutral"
     }
   ]

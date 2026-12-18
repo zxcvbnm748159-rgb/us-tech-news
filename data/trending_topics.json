@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "window_days": 7,
-  "source_count": 1184,
+  "source_count": 1208,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 147,
+      "count": 151,
       "kind": "ticker"
     },
     {
@@ -18,7 +18,16 @@
       "search_terms": [
         "GOOGL"
       ],
-      "count": 97,
+      "count": 98,
+      "kind": "ticker"
+    },
+    {
+      "label": "ORCL",
+      "query": "ORCL",
+      "search_terms": [
+        "ORCL"
+      ],
+      "count": 86,
       "kind": "ticker"
     },
     {
@@ -31,21 +40,12 @@
       "kind": "ticker"
     },
     {
-      "label": "ORCL",
-      "query": "ORCL",
-      "search_terms": [
-        "ORCL"
-      ],
-      "count": 83,
-      "kind": "ticker"
-    },
-    {
       "label": "AAPL",
       "query": "AAPL",
       "search_terms": [
         "AAPL"
       ],
-      "count": 81,
+      "count": 82,
       "kind": "ticker"
     },
     {
@@ -54,7 +54,7 @@
       "search_terms": [
         "MSFT"
       ],
-      "count": 75,
+      "count": 79,
       "kind": "ticker"
     },
     {
@@ -63,7 +63,7 @@
       "search_terms": [
         "AMZN"
       ],
-      "count": 73,
+      "count": 74,
       "kind": "ticker"
     },
     {
@@ -81,7 +81,7 @@
       "search_terms": [
         "SNDK"
       ],
-      "count": 60,
+      "count": 61,
       "kind": "ticker"
     },
     {
@@ -90,16 +90,7 @@
       "search_terms": [
         "AMD"
       ],
-      "count": 55,
-      "kind": "ticker"
-    },
-    {
-      "label": "META",
-      "query": "META",
-      "search_terms": [
-        "META"
-      ],
-      "count": 55,
+      "count": 56,
       "kind": "ticker"
     },
     {
@@ -111,11 +102,20 @@
         "accelerator",
         "semiconductor"
       ],
-      "count": 53,
+      "count": 55,
       "kind": "topic"
+    },
+    {
+      "label": "META",
+      "query": "META",
+      "search_terms": [
+        "META"
+      ],
+      "count": 55,
+      "kind": "ticker"
     }
   ],
-  "updated_at": "2026-12-18T20:53:46.007912+00:00",
+  "updated_at": "2026-12-18T21:29:52.949349+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -16692,6 +16692,342 @@
       "sentiment": "neutral",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-12-18T20:53:45.972325+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Anthropic’s Amodei Charms on 60 Minutes Before Nasdaq-100 Entry",
+      "link": "https://app.moby.co/home/news/news-amodei-charms-on-60-minutes-before-nasdaq-100-entry?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 21:16:43 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T21:29:49.319616+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "“I’m Taking the Under” on $1.6 Trillion of AI Capex, Says Marathon’s CEO. Nvidia Has the Most to Lose",
+      "link": "https://www.tikr.com/blog/im-taking-the-under-on-1-6-trillion-of-ai-capex-says-marathons-ceo-nvidia-has-the-most-to-lose?ref=yahoofinance&tlnk=yf-261218-gwcpcq56&.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 21:12:43 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T21:29:49.319714+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Michael Burry sees new risk for Nvidia and Oracle stock",
+      "link": "https://www.thestreet.com/investing/stocks/michael-burry-sees-new-risk-for-nvidia-and-oracle-stock?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 21:07:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T21:29:49.319768+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Nvidia’s Board Talked With Trump Administration Before Reinstating Jensen Huang as CEO",
+      "link": "https://firstformoney.com/nvidias-board-talked-with-trump-administration-before-reinstating-jensen-huang-as-ceo/?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 20:58:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T21:29:49.319802+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "US Equity Indexes Rise This Week as Santa Rally in Big Tech Defies Higher Treasury Yields, Dollar's 21-Month High",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-week-211621976.html?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 21:16:21 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T21:29:49.440696+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Mobile Security Software Market Forecast to Grow from $12.70 Billion (2025) to $44.37 Billion by 2034, Profiling Microsoft, Palo Alto Networks, CrowdStrike & 7 Other Key Players",
+      "link": "https://finance.yahoo.com/technology/articles/mobile-security-software-market-forecast-210300486.html?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 21:03:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T21:29:49.575766+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Streaming Data Processing System Software Market Forecast to Grow from $9.54 Billion (2026) to $16.04 Billion by 2030, Profiling Microsoft, Amazon Web Services, Google & 22 Other Key Players",
+      "link": "https://finance.yahoo.com/technology/articles/streaming-data-processing-system-software-205700167.html?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 20:57:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T21:29:49.575863+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "“Where Is the Money?” Meta and Microsoft Need More Cash to Fund the AI Buildout",
+      "link": "https://www.tikr.com/blog/where-is-the-money-meta-and-microsoft-need-more-cash-to-fund-the-ai-buildout?ref=yahoofinance&tlnk=yf-261218-x5mw24x4&.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 20:43:11 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T21:29:49.575899+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Company AI Spend Has “Only Risen by Maybe Single Digits” Lately, per Ramp. Microsoft’s Payback Just Got Harder",
+      "link": "https://www.tikr.com/blog/company-ai-spend-has-only-risen-by-maybe-single-digits-lately-per-ramp-microsofts-payback-just-got-harder?ref=yahoofinance&tlnk=yf-261218-m9ppjp9g&.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 19:20:53 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T21:29:49.575937+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Sector Update: Tech Stocks Rise Late Afternoon",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-rise-afternoon-204846932.html?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 20:48:46 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T21:29:50.153365+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Amazon Taps Rival Zipline for Drone Deliveries Starting in 2027",
+      "link": "https://finance.yahoo.com/technology/articles/amazon-taps-rival-zipline-drone-185901083.html?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 18:59:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T21:29:50.315681+00:00"
+    },
+    {
+      "ticker": "AMD",
+      "title": "Wells Fargo Names 8 Semiconductor “Top Picks” for 2027, Expects 42% Industry Growth",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-names-8-semiconductor-211525851.html?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 21:15:25 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T21:29:50.768834+00:00"
+    },
+    {
+      "ticker": "ORCL",
+      "title": "Weekly earnings results: Jabil surges on guidance while Micron, Nike and Accenture disappoint",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/weekly-earnings-results-jabil-surges-211945263.html?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 21:19:45 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T21:29:51.041907+00:00"
+    },
+    {
+      "ticker": "ORCL",
+      "title": "North America Electronic Health Record Market Forecast to Grow from $22.25 Billion (2024) to $44.2 Billion by 2031, Profiling Oracle, eClinicalWorks, McKesson & 7 Other Key Players",
+      "link": "https://finance.yahoo.com/healthcare/articles/north-america-electronic-health-record-211000115.html?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 21:10:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T21:29:51.041979+00:00"
+    },
+    {
+      "ticker": "ORCL",
+      "title": "Aerospace Configuration Management Software Market Forecast to Grow from $1.96 Billion (2026) to $3.03 Billion by 2030, Profiling Siemens, IBM, Oracle & 17 Other Key Players",
+      "link": "https://finance.yahoo.com/technology/articles/aerospace-configuration-management-software-market-205600389.html?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 20:56:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T21:29:51.042039+00:00"
+    },
+    {
+      "ticker": "CRM",
+      "title": "Opinion: “All Software Is Going to Be Designed for Agents.” Salesforce and ServiceNow Have to Rebuild Around It",
+      "link": "https://www.tikr.com/blog/opinion-all-software-is-going-to-be-designed-for-agents-salesforce-and-servicenow-have-to-rebuild-around-it?ref=yahoofinance&tlnk=yf-261218-295245fq&.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 20:06:33 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T21:29:51.183093+00:00"
+    },
+    {
+      "ticker": "PLTR",
+      "title": "“Customers Own the Model, but Palantir Still Owns the Factory.” That Keeps Its Pricing Power Intact",
+      "link": "https://www.tikr.com/blog/customers-own-the-model-but-palantir-still-owns-the-factory-that-keeps-its-pricing-power-intact?ref=yahoofinance&tlnk=yf-261218-jmw9qmpj&.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 20:10:57 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T21:29:51.763060+00:00"
+    },
+    {
+      "ticker": "IBM",
+      "title": "GCC App Analytics Market Forecast to Grow from $238.25 Million (2025) to $1.43 Billion by 2034, Profiling Adobe, Amplitude, IBM & 4 Other Key Players",
+      "link": "https://finance.yahoo.com/technology/articles/gcc-app-analytics-market-forecast-205400580.html?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 20:54:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T21:29:52.037591+00:00"
+    },
+    {
+      "ticker": "ADBE",
+      "title": "Adobe’s Chances of Success? “A 0% Chance. It’s Too Late,” per Jason Lemkin. Adobe Holders Should Hope He’s Wrong",
+      "link": "https://www.tikr.com/blog/adobes-chances-of-success-a-0-chance-its-too-late-per-jason-lemkin-adobe-holders-should-hope-hes-wrong?ref=yahoofinance&tlnk=yf-261218-q8mgvwh8&.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 20:33:54 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T21:29:52.233775+00:00"
+    },
+    {
+      "ticker": "ADBE",
+      "title": "Adobe’s Zero-Growth Guide Is “Your Last Flashing Red Warning Sign.” The SaaSpocalypse is Here.",
+      "link": "https://www.tikr.com/blog/adobes-zero-growth-guide-is-your-last-flashing-red-warning-sign-the-saaspocalypse-is-here?ref=yahoofinance&tlnk=yf-261218-p75wf4cm&.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 20:08:56 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T21:29:52.233849+00:00"
+    },
+    {
+      "ticker": "ADBE",
+      "title": "“What’s the Catalyst for Adobe to Ever Return to Growth?” Asks Jason Lemkin. Salesforce Holders Should Ask Too",
+      "link": "https://www.tikr.com/blog/whats-the-catalyst-for-adobe-to-ever-return-to-growth-asks-jason-lemkin-salesforce-holders-should-ask-too?ref=yahoofinance&tlnk=yf-261218-x364r5mq&.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 20:07:10 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T21:29:52.233890+00:00"
+    },
+    {
+      "ticker": "TSM",
+      "title": "Taiwan Semiconductor Manufacturing (TSM) Plans $23 Billion Texas Chip Campus With State Grants",
+      "link": "https://finance.yahoo.com/technology/articles/taiwan-semiconductor-manufacturing-tsm-plans-211042899.html?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 21:10:42 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T21:29:52.388137+00:00"
+    },
+    {
+      "ticker": "TSM",
+      "title": "Top Research Reports for TSMC, Berkshire Hathaway & AstraZeneca",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/top-research-reports-tsmc-berkshire-201500720.html?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 20:15:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T21:29:52.388179+00:00"
+    },
+    {
+      "ticker": "SNDK",
+      "title": "NAND Prices Are “Cracking Extremely Quickly.” Sandisk’s Contract Floors Are About to Earn Their Keep",
+      "link": "https://www.tikr.com/blog/nand-prices-are-cracking-extremely-quickly-sandisks-contract-floors-are-about-to-earn-their-keep?ref=yahoofinance&tlnk=yf-261218-97vm3xh5&.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 21:11:15 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T21:29:52.914116+00:00"
     }
   ]
 }
