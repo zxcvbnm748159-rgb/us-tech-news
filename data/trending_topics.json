@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "window_days": 7,
-  "source_count": 1125,
+  "source_count": 1134,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 141,
+      "count": 142,
       "kind": "ticker"
     },
     {
@@ -18,7 +18,7 @@
       "search_terms": [
         "GOOGL"
       ],
-      "count": 91,
+      "count": 92,
       "kind": "ticker"
     },
     {
@@ -27,7 +27,7 @@
       "search_terms": [
         "TSLA"
       ],
-      "count": 79,
+      "count": 80,
       "kind": "ticker"
     },
     {
@@ -36,7 +36,7 @@
       "search_terms": [
         "ORCL"
       ],
-      "count": 78,
+      "count": 79,
       "kind": "ticker"
     },
     {
@@ -54,7 +54,7 @@
       "search_terms": [
         "MSFT"
       ],
-      "count": 69,
+      "count": 70,
       "kind": "ticker"
     },
     {
@@ -90,7 +90,7 @@
       "search_terms": [
         "AMD"
       ],
-      "count": 52,
+      "count": 54,
       "kind": "ticker"
     },
     {
@@ -99,7 +99,7 @@
       "search_terms": [
         "META"
       ],
-      "count": 52,
+      "count": 53,
       "kind": "ticker"
     },
     {
@@ -111,11 +111,11 @@
         "accelerator",
         "semiconductor"
       ],
-      "count": 49,
+      "count": 52,
       "kind": "topic"
     }
   ],
-  "updated_at": "2026-12-18T16:52:00.565815+00:00",
+  "updated_at": "2026-12-18T17:15:25.349523+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -15866,6 +15866,132 @@
       "sentiment": "negative",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-12-18T16:52:00.540173+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Nvidia could make more money renting out its AI chips than selling them - analyst",
+      "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-could-more-money-renting-164721683.html?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 16:47:21 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T17:15:23.445908+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "ADL and JLens Welcome Microsoft Shareholders' Overwhelming Rejection of Two Israel-Related Human Rights Reporting Proposals",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/adl-jlens-welcome-microsoft-shareholders-170000868.html?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 17:00:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T17:15:23.621952+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Elon Musk Says “Not True” on SpaceX AI Chip Deal With Broadcom. Wall Street Has Good Reason to Think Otherwise.",
+      "link": "https://247wallst.com/investing/2026/12/18/elon-musk-says-not-true-on-spacex-ai-chip-deal-with-broadcom-wall-street-has-good-reason-to-think-otherwise/?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 16:37:31 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T17:15:23.699782+00:00"
+    },
+    {
+      "ticker": "META",
+      "title": "Meta Stocks Rise as RBC Names It a Best Idea for 2027",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/meta-stocks-rise-rbc-names-165047080.html?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 16:50:47 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T17:15:23.858852+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Elon Musk Says ‘Yeah, That's Real’ After Texts Resurface Showing Bill Gates Held a $500 Million Bet Against Tesla While Pitching Him on Philanthropy",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-says-yeah-thats-160008959.html?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 16:00:08 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T17:15:23.949847+00:00"
+    },
+    {
+      "ticker": "AMD",
+      "title": "Wells Fargo Sets $650 AMD Stock Target on AI Chip Growth",
+      "link": "https://finance.yahoo.com/technology/ai/articles/wells-fargo-sets-650-amd-170313571.html?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 17:03:13 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T17:15:24.028558+00:00"
+    },
+    {
+      "ticker": "AMD",
+      "title": "AMD Could Be Headed for a Different Kind of Rally. Here’s What Investors Should Watch",
+      "link": "https://247wallst.com/investing/2026/12/18/amd-could-be-headed-for-a-different-kind-of-rally-heres-what-investors-should-watch/?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 16:47:05 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T17:15:24.028670+00:00"
+    },
+    {
+      "ticker": "ORCL",
+      "title": "Will Christmas Week Deliver Cheery Earnings From HR Outsourcer Paychex, KB Home?",
+      "link": "https://finance.yahoo.com/m/d3429bfb-6d8b-34bc-b71a-a73b15792c7d/will-christmas-week-deliver.html?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 17:08:34 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T17:15:24.194475+00:00"
+    },
+    {
+      "ticker": "INTC",
+      "title": "A 65-Year-Old Who Bought 1,000 Intel Shares at $36 Has Watched a Six-Month Slide Send It Down 57%. Here’s What’s Left of His $98,000 Gain",
+      "link": "https://247wallst.com/investing/2026/12/18/a-65-year-old-who-bought-1000-intel-shares-at-36-has-watched-a-six-month-slide-send-it-down-57-heres-whats-left-of-his-98000-gain/?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 16:54:38 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T17:15:24.458146+00:00"
     }
   ]
 }
