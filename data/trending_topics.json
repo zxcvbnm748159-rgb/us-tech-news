@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "window_days": 7,
-  "source_count": 1141,
+  "source_count": 1161,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 134,
+      "count": 139,
       "kind": "ticker"
     },
     {
@@ -18,7 +18,7 @@
       "search_terms": [
         "GOOGL"
       ],
-      "count": 85,
+      "count": 90,
       "kind": "ticker"
     },
     {
@@ -36,7 +36,16 @@
       "search_terms": [
         "AAPL"
       ],
-      "count": 78,
+      "count": 79,
+      "kind": "ticker"
+    },
+    {
+      "label": "ORCL",
+      "query": "ORCL",
+      "search_terms": [
+        "ORCL"
+      ],
+      "count": 77,
       "kind": "ticker"
     },
     {
@@ -49,21 +58,12 @@
       "kind": "ticker"
     },
     {
-      "label": "ORCL",
-      "query": "ORCL",
-      "search_terms": [
-        "ORCL"
-      ],
-      "count": 75,
-      "kind": "ticker"
-    },
-    {
       "label": "AMZN",
       "query": "AMZN",
       "search_terms": [
         "AMZN"
       ],
-      "count": 70,
+      "count": 71,
       "kind": "ticker"
     },
     {
@@ -72,7 +72,7 @@
       "search_terms": [
         "AVGO"
       ],
-      "count": 64,
+      "count": 65,
       "kind": "ticker"
     },
     {
@@ -81,7 +81,7 @@
       "search_terms": [
         "SNDK"
       ],
-      "count": 55,
+      "count": 56,
       "kind": "ticker"
     },
     {
@@ -90,7 +90,7 @@
       "search_terms": [
         "META"
       ],
-      "count": 54,
+      "count": 55,
       "kind": "ticker"
     },
     {
@@ -102,7 +102,7 @@
         "accelerator",
         "semiconductor"
       ],
-      "count": 53,
+      "count": 54,
       "kind": "topic"
     },
     {
@@ -111,11 +111,11 @@
       "search_terms": [
         "AMD"
       ],
-      "count": 53,
+      "count": 54,
       "kind": "ticker"
     }
   ],
-  "updated_at": "2026-12-18T00:00:48.138290+00:00",
+  "updated_at": "2026-12-18T03:37:36.656431+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -16090,6 +16090,286 @@
       "sentiment": "neutral",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-12-18T00:00:48.100203+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Dow Jones Futures Fall, Micron Tumbles After Nvidia Leads Nasdaq Surge",
+      "link": "https://finance.yahoo.com/m/9fb619af-df1b-3b63-a8a9-e50c60331585/dow-jones-futures-fall%2C.html?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 03:34:36 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T03:37:33.392572+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "BlackBerry Sees New Growth Beyond Cars – CEO Says ‘Stay Tuned’ On Nvidia, Qualcomm-Led Opportunities",
+      "link": "https://stocktwits.com/news-articles/markets/equity/blackberry-qnx-ceo-nvidia-qualcomm-growth-industrial-automation/cNdd7AFRaP5?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 03:11:40 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T03:37:33.392674+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Micron ‘Needed A Much Bigger Number, Buyback’, Jim Cramer Says As MU Stock Slides After Q1 Report And Drags NVDA, SNDK, DELL",
+      "link": "https://stocktwits.com/news-articles/markets/equity/micron-needed-a-much-bigger-number-buyback-jim-cramer-says-as-mu-stock-slides-after-q1-report-and-drags-nvda-sndk-dell/cNddeGGRaPP?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 02:44:04 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T03:37:33.392766+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Asian stock markets head into weekend on AI-backed rally",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stock-markets-head-weekend-024227207.html?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 02:42:27 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T03:37:33.392785+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Not Jensen Huang. Not China. This Is the Biggest Risk for Nvidia Stock in 2027.",
+      "link": "https://www.fool.com/investing/2026/12/17/not-jensen-huang-not-china-this-is-the-biggest-risk-for-nvidia-stock-in-2027/?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 02:20:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T03:37:33.392822+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "CNBC’s Scott Wapner Says the Nasdaq Just Did Something It Hasn’t Done Since 2008",
+      "link": "https://247wallst.com/investing/2026/12/17/cnbcs-scott-wapner-says-the-nasdaq-just-did-something-it-hasnt-done-since-2008/?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 00:07:50 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T03:37:33.579930+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Reddit’s Google risk explained as data deal enters final 120-day stage",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/reddit-google-risk-explained-data-023239794.html?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 02:32:39 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T03:37:33.853472+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Reddit shares slip as Google deal enters final 120-day period, renewal unclear",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/reddit-shares-slip-google-deal-022901059.html?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 02:29:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T03:37:33.853524+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Prediction: 2027 Will Be Tesla Robotaxi's Breakout Year -- Here's Why",
+      "link": "https://www.fool.com/investing/2026/12/17/prediction-2027-will-be-tesla-robotaxi-s-breakout-year-here-s-why/?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 02:20:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T03:37:33.853548+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Top 5 Debt Free Stocks to Buy for 2027",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/top-5-debt-free-stocks-013508325.html?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 01:35:08 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T03:37:33.853576+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Could Applied Digital Actually Climb 55%? Or Is Wells Fargo Totally Wrong?",
+      "link": "https://www.tikr.com/blog/could-applied-digital-actually-climb-55-or-is-wells-fargo-totally-wrong?ref=yahoofinance&tlnk=yf-261217-7cfh2wqv&.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 00:50:18 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T03:37:33.853619+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Amazon-directed Delivery Act OK’d in NYC; rocky implementation road",
+      "link": "https://finance.yahoo.com/small-business/articles/amazon-directed-delivery-act-ok-021931195.html?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 02:19:31 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T03:37:33.985101+00:00"
+    },
+    {
+      "ticker": "META",
+      "title": "‘The SaaS Apocalypse Was Real’: Joseph Carlson Dumps Salesforce, Intuit, Buys $186,000 Worth Of Meta",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/saas-apocalypse-real-joseph-carlson-013007986.html?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 01:30:07 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T03:37:34.129281+00:00"
+    },
+    {
+      "ticker": "AMD",
+      "title": "Advanced Micro Devices (AMD) Owns No Fabs. That Is Why It Holds More Cash Than Debt",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-owns-013855631.html?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 01:38:55 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T03:37:34.463280+00:00"
+    },
+    {
+      "ticker": "AVGO",
+      "title": "‘Not True’: What to Know as Elon Musk Denies Claims That Broadcom Is Making AI Chips for SpaceX",
+      "link": "https://www.barchart.com/story/news/9337740/not-true-what-to-know-as-elon-musk-denies-claims-that-broadcom-is-making-ai-chips-for-spacex?.tsrc=rss",
+      "published": "Thu, 17 Dec 2026 20:44:38 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T03:37:34.628907+00:00"
+    },
+    {
+      "ticker": "ORCL",
+      "title": "Oracle’s AI Expansion Could Be a Big Win for Credo",
+      "link": "https://247wallst.com/investing/2026/12/17/oracles-ai-expansion-could-be-a-big-win-for-credo/?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 01:21:46 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T03:37:34.761706+00:00"
+    },
+    {
+      "ticker": "ORCL",
+      "title": "One Mistaken Assumption Could Signal an Opportunity in Oracle Stock",
+      "link": "https://www.fool.com/investing/2026/12/17/one-mistaken-assumption-could-signal-an-opportunity-in-oracle-stock/?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 00:39:38 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T03:37:34.761748+00:00"
+    },
+    {
+      "ticker": "NFLX",
+      "title": "‘Does He Know You Pay for Cable TV?’: Ross Gerber Slams Zohran Mamdani After NYC Mayor Pushes Back Against Netflix FIFA Deal",
+      "link": "https://finance.yahoo.com/media-advertising/articles/does-know-pay-cable-tv-003005138.html?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 00:30:05 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T03:37:35.070805+00:00"
+    },
+    {
+      "ticker": "INTC",
+      "title": "Nvidia Sold $6.5 Billion of Intel Stock and Bought More SpaceX Stock. Here’s Which One I’d Buy.",
+      "link": "https://www.fool.com/investing/2026/12/17/nvidia-sold-about-usd6-5-billion-of-intel-and-bought-more-spacex-here-s-which-one-i-d-buy/?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 00:26:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T03:37:35.209796+00:00"
+    },
+    {
+      "ticker": "SNDK",
+      "title": "SanDisk (SNDK) Cleared Its Entire Debt in Eighteen Months. NAND Prices Did It.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sndk-cleared-entire-debt-013824945.html?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 01:38:24 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-18T03:37:36.635346+00:00"
     }
   ]
 }
