@@ -1,14 +1,14 @@
 {
   "date": "2026-12-19",
-  "score": 48,
+  "score": 45,
   "label": "Mixed",
   "counts": {
-    "positive": 12,
-    "negative": 13,
-    "neutral": 27
+    "positive": 14,
+    "negative": 17,
+    "neutral": 36
   },
-  "total": 52,
-  "updated_at": "2026-12-19T16:24:42.507370+00:00",
+  "total": 67,
+  "updated_at": "2026-12-19T19:13:52.573407+00:00",
   "articles": [
     {
       "link": "https://247wallst.com/investing/2026/12/19/sp-500-on-track-for-grim-milestone-last-seen-in-1941-98-years-of-market-history-says-heres-what-happens-next/?.tsrc=rss",
@@ -217,6 +217,66 @@
     {
       "link": "https://www.tikr.com/blog/nand-over-earned-as-an-overflow-from-dram-sandisks-record-profit-may-have-been-borrowed?ref=yahoofinance&tlnk=yf-261219-cw7hf89w&.tsrc=rss",
       "sentiment": "positive"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/19/prediction-now-is-the-time-to-buy-nvidia-stock-on-the-dip/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.tikr.com/blog/cerebras-just-gained-51-in-a-month-can-it-really-triple-revenue-in-2027?ref=yahoofinance&tlnk=yf-261219-mppqc779&.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/19/is-nvidia-stock-a-steal-at-usd137-before-2027-here-s-what-the-valuation-says/?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://247wallst.com/investing/2026/12/19/trump-says-hed-like-to-fire-lisa-cook-the-feds-rate-hike-hawk/?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/19/berkshire-hathaway-owns-usd700-million-of-spacex-but-it-s-not-what-you-think/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.powermag.com/x-energy-smrs-touted-for-amazon-vistra-nuclear-project-in-pennsylvania/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.tikr.com/blog/amazon-anthropic-stake-worth-505-billion-forward-pe?ref=yahoofinance&tlnk=yf-261219-4pc9c2f8&.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.thestreet.com/investing/stocks/jim-cramer-cuts-to-the-chase-with-amazon-stock-investors?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.thestreet.com/investing/stocks/metas-new-ai-video-tool-sends-a-signal-to-meta-stock-investors?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/does-meta-meta-face-uk-160758793.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.tikr.com/blog/tesla-can-cut-5-off-a-ride-and-still-come-out-a-dollar-ahead-of-uber-says-jim-cramer?ref=yahoofinance&tlnk=yf-261219-9j6946wf&.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/19/2026-is-drawing-to-a-close-3-things-tesla-investors-should-know-before-2027/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/19/oracle-s-stock-collapsed-in-2026-is-it-a-buy-for-2027/?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/articles/does-oracle-orcl-fix-24-180847864.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/economy/policy/articles/former-sec-branch-chief-regulates-130000461.html?.tsrc=rss",
+      "sentiment": "neutral"
     }
   ]
 }

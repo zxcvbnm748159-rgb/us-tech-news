@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
   "window_days": 7,
-  "source_count": 1202,
+  "source_count": 1217,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 155,
+      "count": 158,
       "kind": "ticker"
     },
     {
@@ -18,7 +18,7 @@
       "search_terms": [
         "GOOGL"
       ],
-      "count": 103,
+      "count": 104,
       "kind": "ticker"
     },
     {
@@ -27,7 +27,7 @@
       "search_terms": [
         "ORCL"
       ],
-      "count": 89,
+      "count": 91,
       "kind": "ticker"
     },
     {
@@ -36,7 +36,7 @@
       "search_terms": [
         "AAPL"
       ],
-      "count": 85,
+      "count": 86,
       "kind": "ticker"
     },
     {
@@ -45,7 +45,7 @@
       "search_terms": [
         "TSLA"
       ],
-      "count": 82,
+      "count": 84,
       "kind": "ticker"
     },
     {
@@ -63,7 +63,7 @@
       "search_terms": [
         "AMZN"
       ],
-      "count": 73,
+      "count": 76,
       "kind": "ticker"
     },
     {
@@ -85,19 +85,19 @@
       "kind": "ticker"
     },
     {
-      "label": "AMD",
-      "query": "AMD",
-      "search_terms": [
-        "AMD"
-      ],
-      "count": 56,
-      "kind": "ticker"
-    },
-    {
       "label": "META",
       "query": "META",
       "search_terms": [
         "META"
+      ],
+      "count": 58,
+      "kind": "ticker"
+    },
+    {
+      "label": "AMD",
+      "query": "AMD",
+      "search_terms": [
+        "AMD"
       ],
       "count": 56,
       "kind": "ticker"
@@ -115,7 +115,7 @@
       "kind": "topic"
     }
   ],
-  "updated_at": "2026-12-19T16:24:42.542058+00:00",
+  "updated_at": "2026-12-19T19:13:52.595137+00:00",
   "articles": [
     {
       "ticker": "GOOGL",
@@ -16944,6 +16944,216 @@
       "sentiment": "positive",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-12-19T16:24:42.506987+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Prediction: Now Is the Time to Buy Nvidia Stock on the Dip",
+      "link": "https://www.fool.com/investing/2026/12/19/prediction-now-is-the-time-to-buy-nvidia-stock-on-the-dip/?.tsrc=rss",
+      "published": "Sat, 19 Dec 2026 18:25:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-19T19:13:48.618019+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Cerebras Just Gained 51% in a Month. Can It Really “Triple Revenue in 2027”?",
+      "link": "https://www.tikr.com/blog/cerebras-just-gained-51-in-a-month-can-it-really-triple-revenue-in-2027?ref=yahoofinance&tlnk=yf-261219-mppqc779&.tsrc=rss",
+      "published": "Sat, 19 Dec 2026 18:08:14 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-19T19:13:48.618089+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Is Nvidia Stock a Steal at $137 Before 2027? Here's What the Valuation Says.",
+      "link": "https://www.fool.com/investing/2026/12/19/is-nvidia-stock-a-steal-at-usd137-before-2027-here-s-what-the-valuation-says/?.tsrc=rss",
+      "published": "Sat, 19 Dec 2026 17:53:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-19T19:13:48.618140+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Trump Says He’d “Like To” Fire Lisa Cook, the Fed’s Rate-Hike Hawk",
+      "link": "https://247wallst.com/investing/2026/12/19/trump-says-hed-like-to-fire-lisa-cook-the-feds-rate-hike-hawk/?.tsrc=rss",
+      "published": "Sat, 19 Dec 2026 16:57:30 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-19T19:13:48.774635+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Berkshire Hathaway Owns $700 Million of SpaceX -- but It's Not What You Think",
+      "link": "https://www.fool.com/investing/2026/12/19/berkshire-hathaway-owns-usd700-million-of-spacex-but-it-s-not-what-you-think/?.tsrc=rss",
+      "published": "Sat, 19 Dec 2026 17:35:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-19T19:13:49.174866+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "X-Energy SMRs Touted for Amazon-Vistra Nuclear Project in Pennsylvania",
+      "link": "https://www.powermag.com/x-energy-smrs-touted-for-amazon-vistra-nuclear-project-in-pennsylvania/?.tsrc=rss",
+      "published": "Sat, 19 Dec 2026 17:43:55 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-19T19:13:49.403966+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Is Amazon’s Anthropic Stake Now Worth About $505 Billion? Amazon’s Near-Decade-Low P/E Doesn’t Show It",
+      "link": "https://www.tikr.com/blog/amazon-anthropic-stake-worth-505-billion-forward-pe?ref=yahoofinance&tlnk=yf-261219-4pc9c2f8&.tsrc=rss",
+      "published": "Sat, 19 Dec 2026 17:21:41 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-19T19:13:49.404038+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Jim Cramer cuts to the chase with Amazon stock investors",
+      "link": "https://www.thestreet.com/investing/stocks/jim-cramer-cuts-to-the-chase-with-amazon-stock-investors?.tsrc=rss",
+      "published": "Sat, 19 Dec 2026 17:17:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-19T19:13:49.404079+00:00"
+    },
+    {
+      "ticker": "META",
+      "title": "Meta’s new AI video tool sends a signal to Meta stock investors",
+      "link": "https://www.thestreet.com/investing/stocks/metas-new-ai-video-tool-sends-a-signal-to-meta-stock-investors?.tsrc=rss",
+      "published": "Sat, 19 Dec 2026 17:33:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-19T19:13:49.669983+00:00"
+    },
+    {
+      "ticker": "META",
+      "title": "What Does Meta (META) Face From A New UK WhatsApp AI Probe?",
+      "link": "https://finance.yahoo.com/technology/ai/articles/does-meta-meta-face-uk-160758793.html?.tsrc=rss",
+      "published": "Sat, 19 Dec 2026 16:07:58 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-19T19:13:49.670020+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Tesla Can Cut $5 Off a Ride and “Still Come Out a Dollar Ahead” of Uber, Says Jim Cramer",
+      "link": "https://www.tikr.com/blog/tesla-can-cut-5-off-a-ride-and-still-come-out-a-dollar-ahead-of-uber-says-jim-cramer?ref=yahoofinance&tlnk=yf-261219-9j6946wf&.tsrc=rss",
+      "published": "Sat, 19 Dec 2026 17:37:27 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-19T19:13:49.834379+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "2026 Is Drawing to a Close. 3 Things Tesla Investors Should Know Before 2027.",
+      "link": "https://www.fool.com/investing/2026/12/19/2026-is-drawing-to-a-close-3-things-tesla-investors-should-know-before-2027/?.tsrc=rss",
+      "published": "Sat, 19 Dec 2026 17:20:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-19T19:13:49.834420+00:00"
+    },
+    {
+      "ticker": "ORCL",
+      "title": "Oracle's Stock Collapsed in 2026. Is It a Buy for 2027?",
+      "link": "https://www.fool.com/investing/2026/12/19/oracle-s-stock-collapsed-in-2026-is-it-a-buy-for-2027/?.tsrc=rss",
+      "published": "Sat, 19 Dec 2026 18:53:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-19T19:13:50.352764+00:00"
+    },
+    {
+      "ticker": "ORCL",
+      "title": "What Does Oracle (ORCL) Need To Fix After The 24 Year Oracle24Shell Flaw?",
+      "link": "https://finance.yahoo.com/technology/articles/does-oracle-orcl-fix-24-180847864.html?.tsrc=rss",
+      "published": "Sat, 19 Dec 2026 18:08:47 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-19T19:13:50.352804+00:00"
+    },
+    {
+      "ticker": "INTC",
+      "title": "Former SEC branch chief: Who regulates the government when it buys stocks?",
+      "link": "https://finance.yahoo.com/economy/policy/articles/former-sec-branch-chief-regulates-130000461.html?.tsrc=rss",
+      "published": "Sat, 19 Dec 2026 13:00:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-19T19:13:50.857769+00:00"
     }
   ]
 }
