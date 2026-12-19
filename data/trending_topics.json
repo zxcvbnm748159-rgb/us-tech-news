@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
   "window_days": 7,
-  "source_count": 1192,
+  "source_count": 1202,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 153,
+      "count": 155,
       "kind": "ticker"
     },
     {
@@ -27,7 +27,7 @@
       "search_terms": [
         "ORCL"
       ],
-      "count": 87,
+      "count": 89,
       "kind": "ticker"
     },
     {
@@ -36,7 +36,7 @@
       "search_terms": [
         "AAPL"
       ],
-      "count": 84,
+      "count": 85,
       "kind": "ticker"
     },
     {
@@ -45,7 +45,7 @@
       "search_terms": [
         "TSLA"
       ],
-      "count": 81,
+      "count": 82,
       "kind": "ticker"
     },
     {
@@ -54,7 +54,7 @@
       "search_terms": [
         "MSFT"
       ],
-      "count": 75,
+      "count": 77,
       "kind": "ticker"
     },
     {
@@ -81,7 +81,16 @@
       "search_terms": [
         "SNDK"
       ],
-      "count": 60,
+      "count": 61,
+      "kind": "ticker"
+    },
+    {
+      "label": "AMD",
+      "query": "AMD",
+      "search_terms": [
+        "AMD"
+      ],
+      "count": 56,
       "kind": "ticker"
     },
     {
@@ -104,18 +113,9 @@
       ],
       "count": 55,
       "kind": "topic"
-    },
-    {
-      "label": "AMD",
-      "query": "AMD",
-      "search_terms": [
-        "AMD"
-      ],
-      "count": 55,
-      "kind": "ticker"
     }
   ],
-  "updated_at": "2026-12-19T15:28:08.177528+00:00",
+  "updated_at": "2026-12-19T16:24:42.542058+00:00",
   "articles": [
     {
       "ticker": "GOOGL",
@@ -16804,6 +16804,146 @@
       "sentiment": "negative",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-12-19T15:28:08.157907+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "AI Capex Is “About Half of S&P Earnings Growth in 2026,” per Goldman. Any Capex Cut Hits the Whole Index",
+      "link": "https://www.tikr.com/blog/ai-capex-is-about-half-of-sp-earnings-growth-in-2026-per-goldman-any-capex-cut-hits-the-whole-index?ref=yahoofinance&tlnk=yf-261219-mrh65fh9&.tsrc=rss",
+      "published": "Sat, 19 Dec 2026 15:52:08 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-19T16:24:39.822897+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Nvidia Can Pay a “$50 Billion Fine,” per Josh Brown. A Data Center Moratorium Is the Real Threat",
+      "link": "https://www.tikr.com/blog/nvidia-can-pay-a-50-billion-fine-per-josh-brown-a-data-center-moratorium-is-the-real-threat?ref=yahoofinance&tlnk=yf-261219-w7ccfj73&.tsrc=rss",
+      "published": "Sat, 19 Dec 2026 15:21:38 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-19T16:24:39.822994+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Apple Is “Doing Nothing in AI” and Still Led Big Tech This Year. Microsoft’s Capex Has Some Explaining to Do",
+      "link": "https://www.tikr.com/blog/apple-is-doing-nothing-in-ai-and-still-led-big-tech-this-year-microsofts-capex-has-some-explaining-to-do?ref=yahoofinance&tlnk=yf-261219-8rfjrhcq&.tsrc=rss",
+      "published": "Sat, 19 Dec 2026 15:20:53 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-19T16:24:39.932075+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Opinion: “99% of the Population” Will Barely Feel AI, per Elad Gil. So Who Pays for Microsoft’s Build?",
+      "link": "https://www.tikr.com/blog/elad-gil-99-percent-ai-unaffected-microsoft-capex?ref=yahoofinance&tlnk=yf-261219-wj54m4v3&.tsrc=rss",
+      "published": "Sat, 19 Dec 2026 15:06:30 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-19T16:24:40.034343+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "The Pentagon Reportedly Wants a $50 Billion Compute Infusion. Amazon, Microsoft and Oracle Are First in Line",
+      "link": "https://www.tikr.com/blog/pentagon-50-billion-ai-compute-amazon-microsoft-oracle?ref=yahoofinance&tlnk=yf-261219-j654wqc7&.tsrc=rss",
+      "published": "Sat, 19 Dec 2026 15:06:28 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-19T16:24:40.034429+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Tesla Built Its 30,000th Megapack 2 XL, Over 117 GWh in 4 Years. Can Energy Carry Tesla While Cars Stall?",
+      "link": "https://www.tikr.com/blog/tesla-built-its-30000th-megapack-2-xl-over-117-gwh-in-4-years-can-energy-carry-tesla-while-cars-stall?ref=yahoofinance&tlnk=yf-261219-hr82976r&.tsrc=rss",
+      "published": "Sat, 19 Dec 2026 15:36:31 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-19T16:24:40.507162+00:00"
+    },
+    {
+      "ticker": "AMD",
+      "title": "The Top Stocks to Double Up on for 2027",
+      "link": "https://www.fool.com/investing/2026/12/19/the-top-stocks-to-double-up-on-for-2027-amd-mrvl/?.tsrc=rss",
+      "published": "Sat, 19 Dec 2026 16:10:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-19T16:24:40.636336+00:00"
+    },
+    {
+      "ticker": "ORCL",
+      "title": "Arm Soars 24% in a Week on Anthropic’s Robotics Tie-Up and a Chip Rebound. Time to Buy?",
+      "link": "https://www.tikr.com/blog/arm-soars-24-in-a-week-on-anthropics-robotics-tie-up-and-a-chip-rebound-time-to-buy?ref=yahoofinance&tlnk=yf-261219-hrgc26qj&.tsrc=rss",
+      "published": "Sat, 19 Dec 2026 16:08:09 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-19T16:24:40.879383+00:00"
+    },
+    {
+      "ticker": "ORCL",
+      "title": "Oracle Is Down by 50% This Year, but Now Might Be the Best Time to Buy",
+      "link": "https://www.fool.com/investing/2026/12/19/oracle-is-down-by-50-this-year-but-now-might-be-the-best-time-to-buy/?.tsrc=rss",
+      "published": "Sat, 19 Dec 2026 16:00:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-19T16:24:40.879471+00:00"
+    },
+    {
+      "ticker": "SNDK",
+      "title": "NAND “Over Earned as an Overflow From DRAM.” Sandisk’s Record Profit May Have Been Borrowed",
+      "link": "https://www.tikr.com/blog/nand-over-earned-as-an-overflow-from-dram-sandisks-record-profit-may-have-been-borrowed?ref=yahoofinance&tlnk=yf-261219-cw7hf89w&.tsrc=rss",
+      "published": "Sat, 19 Dec 2026 15:20:48 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-19T16:24:42.506987+00:00"
     }
   ]
 }

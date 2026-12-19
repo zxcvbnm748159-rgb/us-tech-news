@@ -1,14 +1,14 @@
 {
   "date": "2026-12-19",
-  "score": 43,
+  "score": 48,
   "label": "Mixed",
   "counts": {
-    "positive": 9,
-    "negative": 12,
-    "neutral": 21
+    "positive": 12,
+    "negative": 13,
+    "neutral": 27
   },
-  "total": 42,
-  "updated_at": "2026-12-19T15:28:08.158260+00:00",
+  "total": 52,
+  "updated_at": "2026-12-19T16:24:42.507370+00:00",
   "articles": [
     {
       "link": "https://247wallst.com/investing/2026/12/19/sp-500-on-track-for-grim-milestone-last-seen-in-1941-98-years-of-market-history-says-heres-what-happens-next/?.tsrc=rss",
@@ -177,6 +177,46 @@
     {
       "link": "https://www.fool.com/investing/2026/12/19/sandisk-stock-collapsed-70-from-its-june-highs-here-s-why-it-s-a-buy-before-2027/?.tsrc=rss",
       "sentiment": "negative"
+    },
+    {
+      "link": "https://www.tikr.com/blog/ai-capex-is-about-half-of-sp-earnings-growth-in-2026-per-goldman-any-capex-cut-hits-the-whole-index?ref=yahoofinance&tlnk=yf-261219-mrh65fh9&.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.tikr.com/blog/nvidia-can-pay-a-50-billion-fine-per-josh-brown-a-data-center-moratorium-is-the-real-threat?ref=yahoofinance&tlnk=yf-261219-w7ccfj73&.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://www.tikr.com/blog/apple-is-doing-nothing-in-ai-and-still-led-big-tech-this-year-microsofts-capex-has-some-explaining-to-do?ref=yahoofinance&tlnk=yf-261219-8rfjrhcq&.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.tikr.com/blog/elad-gil-99-percent-ai-unaffected-microsoft-capex?ref=yahoofinance&tlnk=yf-261219-wj54m4v3&.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.tikr.com/blog/pentagon-50-billion-ai-compute-amazon-microsoft-oracle?ref=yahoofinance&tlnk=yf-261219-j654wqc7&.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.tikr.com/blog/tesla-built-its-30000th-megapack-2-xl-over-117-gwh-in-4-years-can-energy-carry-tesla-while-cars-stall?ref=yahoofinance&tlnk=yf-261219-hr82976r&.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/19/the-top-stocks-to-double-up-on-for-2027-amd-mrvl/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.tikr.com/blog/arm-soars-24-in-a-week-on-anthropics-robotics-tie-up-and-a-chip-rebound-time-to-buy?ref=yahoofinance&tlnk=yf-261219-hrgc26qj&.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/19/oracle-is-down-by-50-this-year-but-now-might-be-the-best-time-to-buy/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.tikr.com/blog/nand-over-earned-as-an-overflow-from-dram-sandisks-record-profit-may-have-been-borrowed?ref=yahoofinance&tlnk=yf-261219-cw7hf89w&.tsrc=rss",
+      "sentiment": "positive"
     }
   ]
 }
