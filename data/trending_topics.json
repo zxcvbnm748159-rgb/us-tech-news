@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
   "window_days": 7,
-  "source_count": 1240,
+  "source_count": 1244,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 163,
+      "count": 165,
       "kind": "ticker"
     },
     {
@@ -18,7 +18,7 @@
       "search_terms": [
         "GOOGL"
       ],
-      "count": 106,
+      "count": 107,
       "kind": "ticker"
     },
     {
@@ -115,7 +115,7 @@
       "kind": "ticker"
     }
   ],
-  "updated_at": "2026-12-19T22:08:55.192459+00:00",
+  "updated_at": "2026-12-19T23:41:13.695908+00:00",
   "articles": [
     {
       "ticker": "GOOGL",
@@ -17476,6 +17476,62 @@
       "sentiment": "positive",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-12-19T22:08:53.911158+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Better AI Stock for 2027: Nvidia vs. Anthropic",
+      "link": "https://www.fool.com/investing/2026/12/19/better-ai-stock-for-2027-nvidia-vs-anthropic/?.tsrc=rss",
+      "published": "Sat, 19 Dec 2026 23:05:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-19T23:41:10.763742+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "‘We’re Super Bullish’: Elon Musk’s SpaceX Wins Major Vote of Confidence From Apollo as $44 Billion AI Financing Deal Takes Shape",
+      "link": "https://finance.yahoo.com/technology/ai/articles/super-bullish-elon-musk-spacex-213004339.html?.tsrc=rss",
+      "published": "Sat, 19 Dec 2026 21:30:04 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-19T23:41:10.763903+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Cramer’s OpenAI warning sends a signal to Oracle stock investors",
+      "link": "https://www.thestreet.com/investing/stocks/cramers-openai-warning-sends-a-signal-to-oracle-stock-investors?.tsrc=rss",
+      "published": "Sat, 19 Dec 2026 23:07:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-19T23:41:11.139178+00:00"
+    },
+    {
+      "ticker": "PLTR",
+      "title": "Palantir's Stock Is Back Where It Started 2026. Its Business Isn't.",
+      "link": "https://www.fool.com/investing/2026/12/19/palantir-stock-back-where-it-started-2026-business-isnt/?.tsrc=rss",
+      "published": "Sat, 19 Dec 2026 23:24:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-19T23:41:12.596883+00:00"
     }
   ]
 }
