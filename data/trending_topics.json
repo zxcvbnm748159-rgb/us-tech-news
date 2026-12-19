@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "window_days": 7,
-  "source_count": 1247,
+  "source_count": 1249,
   "topics": [
     {
       "label": "NVDA",
@@ -22,6 +22,15 @@
       "kind": "ticker"
     },
     {
+      "label": "TSLA",
+      "query": "TSLA",
+      "search_terms": [
+        "TSLA"
+      ],
+      "count": 89,
+      "kind": "ticker"
+    },
+    {
       "label": "AAPL",
       "query": "AAPL",
       "search_terms": [
@@ -37,15 +46,6 @@
         "ORCL"
       ],
       "count": 88,
-      "kind": "ticker"
-    },
-    {
-      "label": "TSLA",
-      "query": "TSLA",
-      "search_terms": [
-        "TSLA"
-      ],
-      "count": 87,
       "kind": "ticker"
     },
     {
@@ -115,7 +115,7 @@
       "kind": "topic"
     }
   ],
-  "updated_at": "2026-12-19T03:31:59.278335+00:00",
+  "updated_at": "2026-12-19T04:26:22.217832+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -17574,6 +17574,34 @@
       "sentiment": "neutral",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-12-19T03:31:59.250845+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Elon Musk's $500 million Nvidia chip claim still hangs over Tesla",
+      "link": "https://www.thestreet.com/investing/stocks/elon-musk-500-million-nvidia-chip-claim-still-hangs-over-tesla?.tsrc=rss",
+      "published": "Sat, 19 Dec 2026 04:17:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-19T04:26:20.926411+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Not Robotaxis. Not Energy. The Business Elon Musk Says Will Be 80% of Tesla's Revenue Doesn't Have a Single Paying Customer Yet.",
+      "link": "https://www.fool.com/investing/2026/12/18/not-robotaxis-not-energy-the-business-elon-musk-says-will-be-80-of-teslas-revenue-doesnt-have-a-single-paying-customer-yet/?.tsrc=rss",
+      "published": "Sat, 19 Dec 2026 03:35:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-19T04:26:20.926489+00:00"
     }
   ]
 }
