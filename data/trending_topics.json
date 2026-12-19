@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "window_days": 7,
-  "source_count": 1233,
+  "source_count": 1247,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 155,
+      "count": 160,
       "kind": "ticker"
     },
     {
@@ -18,7 +18,16 @@
       "search_terms": [
         "GOOGL"
       ],
-      "count": 102,
+      "count": 103,
+      "kind": "ticker"
+    },
+    {
+      "label": "AAPL",
+      "query": "AAPL",
+      "search_terms": [
+        "AAPL"
+      ],
+      "count": 88,
       "kind": "ticker"
     },
     {
@@ -27,7 +36,7 @@
       "search_terms": [
         "ORCL"
       ],
-      "count": 87,
+      "count": 88,
       "kind": "ticker"
     },
     {
@@ -40,21 +49,12 @@
       "kind": "ticker"
     },
     {
-      "label": "AAPL",
-      "query": "AAPL",
-      "search_terms": [
-        "AAPL"
-      ],
-      "count": 86,
-      "kind": "ticker"
-    },
-    {
       "label": "MSFT",
       "query": "MSFT",
       "search_terms": [
         "MSFT"
       ],
-      "count": 81,
+      "count": 82,
       "kind": "ticker"
     },
     {
@@ -81,7 +81,7 @@
       "search_terms": [
         "SNDK"
       ],
-      "count": 61,
+      "count": 62,
       "kind": "ticker"
     },
     {
@@ -89,6 +89,15 @@
       "query": "AMD",
       "search_terms": [
         "AMD"
+      ],
+      "count": 57,
+      "kind": "ticker"
+    },
+    {
+      "label": "META",
+      "query": "META",
+      "search_terms": [
+        "META"
       ],
       "count": 57,
       "kind": "ticker"
@@ -104,18 +113,9 @@
       ],
       "count": 56,
       "kind": "topic"
-    },
-    {
-      "label": "META",
-      "query": "META",
-      "search_terms": [
-        "META"
-      ],
-      "count": 55,
-      "kind": "ticker"
     }
   ],
-  "updated_at": "2026-12-18T23:59:58.326396+00:00",
+  "updated_at": "2026-12-19T03:31:59.278335+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -17378,6 +17378,202 @@
       "sentiment": "neutral",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-12-18T23:59:57.598316+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Prediction: This Is What a $1,000 Investment in Nvidia Stock Will Be Worth by 2030",
+      "link": "https://www.fool.com/investing/2026/12/18/prediction-this-is-what-a-usd1-000-investment-in-nvidia-stock-will-be-worth-by-2030/?.tsrc=rss",
+      "published": "Sat, 19 Dec 2026 02:06:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-19T03:31:57.394331+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "If You Had Invested $10,000 in Nvidia Stock 20 Years Ago, Here's How Much You'd Have Today",
+      "link": "https://www.fool.com/investing/2026/12/18/if-you-had-invested-usd10-000-in-nvidia-stock-20-years-ago-here-s-how-much-you-d-have-today/?.tsrc=rss",
+      "published": "Sat, 19 Dec 2026 00:53:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-19T03:31:57.394380+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Nvidia Stock’s Recovery Is an Uphill Battle",
+      "link": "https://finance.yahoo.com/m/f0ca9ce8-911a-3723-9cb0-06b52d9f23c4/nvidia-stock%E2%80%99s-recovery-is-an.html?.tsrc=rss",
+      "published": "Sat, 19 Dec 2026 00:49:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-19T03:31:57.394421+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Does AI Server Demand Change The Bull Case For Dell (DELL)?",
+      "link": "https://finance.yahoo.com/technology/ai/articles/does-ai-server-demand-change-002547920.html?.tsrc=rss",
+      "published": "Sat, 19 Dec 2026 00:25:47 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-19T03:31:57.394461+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Is Eli Lilly the Next Nvidia? CIO Says Weight-Loss Opportunity Is ‘Just Getting Started’ as Morgan Stanley Sees 35% Upside",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-next-nvidia-cio-230004663.html?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 23:00:04 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-19T03:31:57.394512+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "1 Major Red Flag for Apple Investors in 2027",
+      "link": "https://www.fool.com/investing/2026/12/18/1-major-red-flag-for-apple-investors-in-2027/?.tsrc=rss",
+      "published": "Sat, 19 Dec 2026 03:00:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-19T03:31:57.476902+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Tim Cook Calls It ‘A Proud Milestone’ as Apple Starts Assembling Mac Minis in Houston Under Its $600 Billion U.S. Commitment",
+      "link": "https://247wallst.com/investing/2026/12/18/tim-cook-calls-it-a-proud-milestone-as-apple-starts-assembling-mac-minis-in-houston-under-its-600-billion-u-s-commitment/?.tsrc=rss",
+      "published": "Sat, 19 Dec 2026 00:34:06 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-19T03:31:57.477004+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "US Stock Indices End Week Higher Amid Rebound In AI Trade— ANT, BB, MSFT, NKE In Focus",
+      "link": "https://stocktwits.com/news-articles/markets/equity/us-stock-indices-end-week-higher-amid-rebound-in-ai-trade-ant-bb-msft-nke-in-focus/cNdIQ0SRa5v?.tsrc=rss",
+      "published": "Sat, 19 Dec 2026 01:02:35 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-19T03:31:57.551984+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Alphabet (GOOGL) Is Being Sued By Four States Over Advanced AI Development",
+      "link": "https://finance.yahoo.com/technology/ai/articles/alphabet-googl-being-sued-four-011555996.html?.tsrc=rss",
+      "published": "Sat, 19 Dec 2026 01:15:55 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-19T03:31:57.636178+00:00"
+    },
+    {
+      "ticker": "META",
+      "title": "Court Rejects Meta’s Attempt to Dismiss Consumer Fraud Case",
+      "link": "https://finance.yahoo.com/media-advertising/articles/court-rejects-meta-attempt-dismiss-014100025.html?.tsrc=rss",
+      "published": "Sat, 19 Dec 2026 01:41:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-19T03:31:57.803377+00:00"
+    },
+    {
+      "ticker": "META",
+      "title": "Meta's AI ambitions circle back to advertising",
+      "link": "https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI?.tsrc=rss",
+      "published": "Sat, 19 Dec 2026 00:00:06 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-19T03:31:57.803408+00:00"
+    },
+    {
+      "ticker": "ORCL",
+      "title": "Oracle Stock Is Down Nearly 40% in 2026, but This Analyst Says It Is a Top Buy for the New Year",
+      "link": "https://www.barchart.com/story/news/9356140/oracle-stock-is-down-nearly-40-in-2026-but-this-analyst-says-it-is-a-top-buy-for-the-new-year?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 21:13:11 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-19T03:31:58.128758+00:00"
+    },
+    {
+      "ticker": "QCOM",
+      "title": "QCOM Stock Alert: How to Play Shares as Qualcomm Slashes 5% of Alphawave Jobs",
+      "link": "https://www.barchart.com/story/news/9354597/qcom-stock-alert-how-to-play-shares-as-qualcomm-slashes-5-of-alphawave-jobs?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 19:31:20 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-19T03:31:58.472823+00:00"
+    },
+    {
+      "ticker": "SNDK",
+      "title": "What Barchart Options Data Says Could Come Next for Sandisk Stock After Major 195% YTD Rally",
+      "link": "https://www.barchart.com/story/news/9355905/what-barchart-options-data-says-could-come-next-for-sandisk-stock-after-major-195-ytd-rally?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 20:58:31 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-19T03:31:59.250845+00:00"
     }
   ]
 }
