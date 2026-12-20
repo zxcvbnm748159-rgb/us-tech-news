@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
   "window_days": 7,
-  "source_count": 1244,
+  "source_count": 1251,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 165,
+      "count": 167,
       "kind": "ticker"
     },
     {
@@ -31,6 +31,15 @@
       "kind": "ticker"
     },
     {
+      "label": "TSLA",
+      "query": "TSLA",
+      "search_terms": [
+        "TSLA"
+      ],
+      "count": 88,
+      "kind": "ticker"
+    },
+    {
       "label": "AAPL",
       "query": "AAPL",
       "search_terms": [
@@ -40,12 +49,12 @@
       "kind": "ticker"
     },
     {
-      "label": "TSLA",
-      "query": "TSLA",
+      "label": "AMZN",
+      "query": "AMZN",
       "search_terms": [
-        "TSLA"
+        "AMZN"
       ],
-      "count": 87,
+      "count": 80,
       "kind": "ticker"
     },
     {
@@ -55,15 +64,6 @@
         "MSFT"
       ],
       "count": 80,
-      "kind": "ticker"
-    },
-    {
-      "label": "AMZN",
-      "query": "AMZN",
-      "search_terms": [
-        "AMZN"
-      ],
-      "count": 78,
       "kind": "ticker"
     },
     {
@@ -90,7 +90,7 @@
       "search_terms": [
         "META"
       ],
-      "count": 58,
+      "count": 59,
       "kind": "ticker"
     },
     {
@@ -102,7 +102,7 @@
         "accelerator",
         "semiconductor"
       ],
-      "count": 56,
+      "count": 57,
       "kind": "topic"
     },
     {
@@ -115,7 +115,7 @@
       "kind": "ticker"
     }
   ],
-  "updated_at": "2026-12-19T23:41:13.695908+00:00",
+  "updated_at": "2026-12-20T00:53:38.813164+00:00",
   "articles": [
     {
       "ticker": "GOOGL",
@@ -17532,6 +17532,104 @@
       "sentiment": "neutral",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-12-19T23:41:12.596883+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Tech’s perfect storm isn’t over: Why Yorkville is still betting on AI",
+      "link": "https://finance.yahoo.com/technology/ai/articles/tech-perfect-storm-isn-t-002500736.html?.tsrc=rss",
+      "published": "Sun, 20 Dec 2026 00:25:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-20T00:53:35.215350+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Semiconductor Stocks Are Historically Cheap. Here Are the Top 5 to Buy for 2027, According to Select Wall Street Analysts.",
+      "link": "https://www.fool.com/investing/2026/12/19/semiconductor-stocks-are-historically-cheap-here-are-the-top-5-to-buy-for-2027-according-to-select-wall-street-analysts/?.tsrc=rss",
+      "published": "Sat, 19 Dec 2026 23:50:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-20T00:53:35.215419+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Amazon loses NYC delivery fight, warns of potential $5 fee",
+      "link": "https://www.thestreet.com/employment/amazon-loses-nyc-delivery-fight-warns-of-potential-5-fee?.tsrc=rss",
+      "published": "Sun, 20 Dec 2026 00:37:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-20T00:53:35.900197+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Week in review: Lutnick testifies, NYC takes on Amazon and fresh economic data",
+      "link": "https://www.foxbusiness.com/economy/week-review-lutnick-testifies-nyc-takes-amazon-fresh-economic-data?.tsrc=rss",
+      "published": "Sat, 19 Dec 2026 21:35:30 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-20T00:53:35.900250+00:00"
+    },
+    {
+      "ticker": "META",
+      "title": "500 Million Reasons to Buy Meta Platforms Stock Today",
+      "link": "https://www.barchart.com/story/news/9365947/500-million-reasons-to-buy-meta-platforms-stock-today?.tsrc=rss",
+      "published": "Sat, 19 Dec 2026 18:30:04 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-20T00:53:36.047709+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Bought Tesla Stock for the SpaceX Merger? Here Are Your 3 Options Now.",
+      "link": "https://www.fool.com/investing/2026/12/19/bought-tesla-stock-for-the-spacex-merger-here-are-your-3-options-now/?.tsrc=rss",
+      "published": "Sat, 19 Dec 2026 23:35:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-20T00:53:36.210488+00:00"
+    },
+    {
+      "ticker": "INTC",
+      "title": "Intel Stock Has Rallied About 15% in 3 Days. Here's Where I Stand on It Now.",
+      "link": "https://www.fool.com/investing/2026/12/19/intel-stock-has-rallied-about-15-in-3-days-here-s-where-i-stand-on-it-now/?.tsrc=rss",
+      "published": "Sun, 20 Dec 2026 00:01:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-20T00:53:37.144416+00:00"
     }
   ]
 }
