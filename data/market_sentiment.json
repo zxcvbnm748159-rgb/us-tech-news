@@ -1,14 +1,14 @@
 {
   "date": "2026-12-20",
-  "score": 77,
+  "score": 74,
   "label": "Bullish",
   "counts": {
-    "positive": 27,
-    "negative": 8,
-    "neutral": 38
+    "positive": 29,
+    "negative": 10,
+    "neutral": 42
   },
-  "total": 73,
-  "updated_at": "2026-12-20T20:59:11.011840+00:00",
+  "total": 81,
+  "updated_at": "2026-12-20T23:32:43.552658+00:00",
   "articles": [
     {
       "link": "https://www.fool.com/investing/2026/12/20/should-you-buy-nvidia-stock-before-jensen-huang-s-next-keynote-here-s-the-price-where-i-d-load-up/?.tsrc=rss",
@@ -301,6 +301,38 @@
     {
       "link": "https://www.telegraph.co.uk/business/2026/12/20/microsoft-national-grid-at-odds-over-uk-data-centre-rules/?.tsrc=rss",
       "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-unveils-ai-chip-210703562.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://beincrypto.com/robert-kiyosaki-cryptic-x-post-decoded-crypto-exit/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.barchart.com/story/news/9371879/1-000-in-iren-stock-at-its-peak-is-now-worth-about-174-its-9-7-billion-microsoft-deal-explains-why-bulls-havent-given-up?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.tikr.com/blog/musk-all-signs-suggest-grok-4-9-will-be-strong-due-in-about-a-month-anthropic-should-watch-january?ref=yahoofinance&tlnk=yf-261220-jhr3xwjw&.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/m/1bf633b0-01d8-34d0-bb8b-ab2c3d19cc98/dow-jones-futures-rise-after.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.tikr.com/blog/musk-tesla-self-driving-is-incredible-joe-rogan-just-gave-fsd-the-ad-campaign-tesla-never-paid-for?ref=yahoofinance&tlnk=yf-261220-whx5rqcg&.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.barchart.com/story/news/9371755/tesla-stock-price-is-too-high-imo-elon-musk-wiped-14-billion-off-his-own-company-with-one-tweet-investors-who-ignored-him-are-up-647?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sndk-stock-falls-weak-231036946.html?.tsrc=rss",
+      "sentiment": "negative"
     }
   ]
 }
