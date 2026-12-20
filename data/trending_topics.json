@@ -1,7 +1,7 @@
 {
   "date": "2026-12-20",
   "window_days": 7,
-  "source_count": 1186,
+  "source_count": 1211,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 161,
+      "count": 166,
       "kind": "ticker"
     },
     {
@@ -18,7 +18,7 @@
       "search_terms": [
         "GOOGL"
       ],
-      "count": 102,
+      "count": 107,
       "kind": "ticker"
     },
     {
@@ -27,7 +27,7 @@
       "search_terms": [
         "ORCL"
       ],
-      "count": 85,
+      "count": 86,
       "kind": "ticker"
     },
     {
@@ -36,7 +36,7 @@
       "search_terms": [
         "AAPL"
       ],
-      "count": 82,
+      "count": 83,
       "kind": "ticker"
     },
     {
@@ -44,6 +44,15 @@
       "query": "TSLA",
       "search_terms": [
         "TSLA"
+      ],
+      "count": 81,
+      "kind": "ticker"
+    },
+    {
+      "label": "MSFT",
+      "query": "MSFT",
+      "search_terms": [
+        "MSFT"
       ],
       "count": 79,
       "kind": "ticker"
@@ -54,16 +63,7 @@
       "search_terms": [
         "AMZN"
       ],
-      "count": 76,
-      "kind": "ticker"
-    },
-    {
-      "label": "MSFT",
-      "query": "MSFT",
-      "search_terms": [
-        "MSFT"
-      ],
-      "count": 76,
+      "count": 78,
       "kind": "ticker"
     },
     {
@@ -81,16 +81,7 @@
       "search_terms": [
         "SNDK"
       ],
-      "count": 57,
-      "kind": "ticker"
-    },
-    {
-      "label": "META",
-      "query": "META",
-      "search_terms": [
-        "META"
-      ],
-      "count": 56,
+      "count": 58,
       "kind": "ticker"
     },
     {
@@ -102,8 +93,17 @@
         "accelerator",
         "semiconductor"
       ],
-      "count": 55,
+      "count": 56,
       "kind": "topic"
+    },
+    {
+      "label": "META",
+      "query": "META",
+      "search_terms": [
+        "META"
+      ],
+      "count": 56,
+      "kind": "ticker"
     },
     {
       "label": "AMD",
@@ -111,11 +111,11 @@
       "search_terms": [
         "AMD"
       ],
-      "count": 54,
+      "count": 55,
       "kind": "ticker"
     }
   ],
-  "updated_at": "2026-12-20T05:47:15.830339+00:00",
+  "updated_at": "2026-12-20T11:23:21.368738+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -16720,6 +16720,356 @@
       "sentiment": "neutral",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-12-20T05:47:12.900065+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Export controls are the new hottest issue in AI: What to watch this week",
+      "link": "https://finance.yahoo.com/markets/article/export-controls-are-the-new-hottest-issue-in-ai-what-to-watch-this-week-110000347.html?.tsrc=rss",
+      "published": "Sun, 20 Dec 2026 11:00:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-20T11:23:18.438514+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Cathie Wood Just Sold Nvidia and Bought This Chip Stock. Should You Follow Her Lead?",
+      "link": "https://www.fool.com/investing/2026/12/20/cathie-wood-sold-nvidia-bought-chip-stock-amd-follow-her-lead/?.tsrc=rss",
+      "published": "Sun, 20 Dec 2026 11:05:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-20T11:23:18.438573+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Stanley Druckenmiller Hasn’t Returned to Nvidia Yet. But He Just Opened a Position in This High-Growth AI Big Spender.",
+      "link": "https://www.fool.com/investing/2026/12/20/stanley-druckenmiller-hasn-t-returned-to-nvidia-yet-but-he-just-opened-a-position-in-this-high-growth-ai-big-spender/?.tsrc=rss",
+      "published": "Sun, 20 Dec 2026 11:05:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-20T11:23:18.438634+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Here's the Nvidia Stock Price I Expect When 2031 Ends",
+      "link": "https://www.fool.com/investing/2026/12/20/here-s-the-nvidia-stock-price-i-expect-when-2031-ends/?.tsrc=rss",
+      "published": "Sun, 20 Dec 2026 09:05:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-20T11:23:18.438666+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Democrats Take Control of Congress on Jan. 3. History Says Stocks Have Done This After Every Midterm Since 1950 — With 1 Catch.",
+      "link": "https://www.fool.com/investing/2026/12/20/democrats-take-control-of-congress-on-jan-3-history-says-stocks-have-done-this-after-every-midterm-since-1946-with-1-catch/?.tsrc=rss",
+      "published": "Sun, 20 Dec 2026 08:38:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-20T11:23:18.438720+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Own one of these iPhones? Claim your share of Apple's $250M",
+      "link": "https://www.usatoday.com/story/money/personal-finance/income/2026/12/20/apple-settlement-for-iphone-owners/93309785007/?.tsrc=rss",
+      "published": "Sun, 20 Dec 2026 11:04:26 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-20T11:23:18.583285+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "5 big analyst AI moves: Anthropic named top pick, Microsoft seen as a dip buy",
+      "link": "https://finance.yahoo.com/technology/ai/articles/5-big-analyst-ai-moves-093010923.html?.tsrc=rss",
+      "published": "Sun, 20 Dec 2026 09:30:10 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-20T11:23:18.714606+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Opinion: AI Will Be “30, 40% of IT Budgets,” per Dan Ives. Microsoft Collects; Salesforce Has to Fight",
+      "link": "https://www.tikr.com/blog/opinion-ai-will-be-30-40-of-it-budgets-per-dan-ives-microsoft-collects-salesforce-has-to-fight?ref=yahoofinance&tlnk=yf-261220-r465m5vv&.tsrc=rss",
+      "published": "Sun, 20 Dec 2026 08:09:25 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-20T11:23:18.714699+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Microsoft and National Grid at odds over UK data centre rules",
+      "link": "https://uk.finance.yahoo.com/news/microsoft-national-grid-odds-over-063000940.html?.tsrc=rss",
+      "published": "Sun, 20 Dec 2026 06:30:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-20T11:23:18.714736+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Berkshire Hathaway Owns Alphabet. Here's Why Warren Buffett's Successor Might Buy More.",
+      "link": "https://www.fool.com/investing/2026/12/20/berkshire-hathaway-owns-alphabet-heres-why-warren-buffetts-successor-might-buy-more/?.tsrc=rss",
+      "published": "Sun, 20 Dec 2026 10:48:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-20T11:23:18.819571+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "YouTube Is Alphabet's Most Overlooked Business",
+      "link": "https://www.fool.com/investing/2026/12/20/youtube-is-alphabet-s-most-overlooked-business/?.tsrc=rss",
+      "published": "Sun, 20 Dec 2026 09:20:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-20T11:23:18.819637+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Anthropic Spends 76% of Its Compute on Training, Google Just 40%, per Morgan Stanley. That’s Great News for Alphabet",
+      "link": "https://www.tikr.com/blog/anthropic-spends-76-of-its-compute-on-training-google-just-40-per-morgan-stanley-thats-great-news-for-alphabet?ref=yahoofinance&tlnk=yf-261220-8cp94h7r&.tsrc=rss",
+      "published": "Sun, 20 Dec 2026 08:03:17 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-20T11:23:18.819722+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Anthropic Joins the Nasdaq-100 Monday After “So Much Front-Running.” Tesla’s 2020 Index Debut Is the Warning",
+      "link": "https://www.tikr.com/blog/anthropic-joins-the-nasdaq-100-monday-after-so-much-front-running-teslas-2020-index-debut-is-the-warning?ref=yahoofinance&tlnk=yf-261220-x5gx685f&.tsrc=rss",
+      "published": "Sun, 20 Dec 2026 08:01:06 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-20T11:23:18.819793+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Roaring Kitty Posts “Long $TSLA.” Tesla’s Robotaxi Safety Record Now Has to Back Him Up",
+      "link": "https://www.tikr.com/blog/roaring-kitty-posts-long-tsla-teslas-robotaxi-safety-record-now-has-to-back-him-up?ref=yahoofinance&tlnk=yf-261220-x58g53pg&.tsrc=rss",
+      "published": "Sun, 20 Dec 2026 07:55:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-20T11:23:18.819865+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "SpaceX Tried to Buy Tesla and Failed. Jeff Bezos Has a Better Idea for Amazon and Blue Origin.",
+      "link": "https://www.fool.com/investing/2026/12/20/spacex-buy-tesla-failed-jeff-bezos-better-idea-amazon-blue-origin/?.tsrc=rss",
+      "published": "Sun, 20 Dec 2026 10:25:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-20T11:23:18.929349+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "2 No-Brainer E-Commerce Stocks to Buy Hand Over Fist Before 2027",
+      "link": "https://www.fool.com/investing/2026/12/20/2-no-brainer-e-commerce-stocks-to-buy-hand-over-fist-before-2027/?.tsrc=rss",
+      "published": "Sun, 20 Dec 2026 09:00:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-20T11:23:18.929416+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Tesla’s Robotaxi Lead Could Go the Way of EVs: “Now Everyone Offers One,” Warns Gary Black",
+      "link": "https://www.tikr.com/blog/teslas-robotaxi-lead-could-go-the-way-of-evs-now-everyone-offers-one-warns-gary-black?ref=yahoofinance&tlnk=yf-261220-hjh7hpr9&.tsrc=rss",
+      "published": "Sun, 20 Dec 2026 07:59:09 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-20T11:23:19.186632+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Prediction: Where SpaceX Stock Goes After the Tesla Merger Decision",
+      "link": "https://www.fool.com/investing/2026/12/20/prediction-where-spacex-stock-goes-after-the-tesla-merger-decision/?.tsrc=rss",
+      "published": "Sun, 20 Dec 2026 05:50:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-20T11:23:19.186677+00:00"
+    },
+    {
+      "ticker": "AMD",
+      "title": "Nvidia, AMD, Arm Are Betting Big On This $200 Billion AI Chip Opportunity, Says Beth Kindig: ‘Wall Street Is Panicking’",
+      "link": "https://stocktwits.com/news-articles/markets/equity/nvidia-amd-arm-betting-big-200-billion-ai-chip-opportunity-beth-kindig/cNdBHEnRadW?.tsrc=rss",
+      "published": "Sun, 20 Dec 2026 08:16:03 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-20T11:23:19.318194+00:00"
+    },
+    {
+      "ticker": "ORCL",
+      "title": "Oracle Is Down 33% in a Year. What Will It Take to Get ORCL Stock Back to $175?",
+      "link": "https://www.tikr.com/blog/oracle-is-down-33-in-a-year-what-will-it-take-to-get-orcl-stock-back-to-175?ref=yahoofinance&tlnk=yf-261220-hr7wmv3q&.tsrc=rss",
+      "published": "Sun, 20 Dec 2026 08:50:43 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-20T11:23:19.585326+00:00"
+    },
+    {
+      "ticker": "PLTR",
+      "title": "Prediction: Palantir Stock Will Be Worth This Much by Year-End 2027",
+      "link": "https://www.fool.com/investing/2026/12/20/prediction-palantir-stock-will-be-worth-this-much-by-year-end-2027/?.tsrc=rss",
+      "published": "Sun, 20 Dec 2026 06:20:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-20T11:23:20.276487+00:00"
+    },
+    {
+      "ticker": "SMCI",
+      "title": "Super Micro Soars 21% in a Week Even as Lutnick Says Smuggled Chips Likely Went Through Packagers “Like Dell or Super Micro”",
+      "link": "https://www.tikr.com/blog/super-micro-soars-21-in-a-week-even-as-lutnick-says-smuggled-chips-likely-went-through-packagers-like-dell-or-super-micro?ref=yahoofinance&tlnk=yf-261220-rq7grrpg&.tsrc=rss",
+      "published": "Sun, 20 Dec 2026 05:20:05 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-20T11:23:20.388102+00:00"
+    },
+    {
+      "ticker": "IBM",
+      "title": "IBM Stock Is Up About 21% in a Month. Here's My Take on It Now.",
+      "link": "https://www.fool.com/investing/2026/12/20/ibm-stock-is-up-about-21-in-a-month-here-s-my-take-on-it-now/?.tsrc=rss",
+      "published": "Sun, 20 Dec 2026 06:58:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-20T11:23:20.527879+00:00"
+    },
+    {
+      "ticker": "IBM",
+      "title": "IBM vs. ServiceNow: What Revenue Trends Tell Investors About These Tech Stocks",
+      "link": "https://www.fool.com/coverage/charts/2026/12/20/ibm-vs-servicenow-what-revenue-trends-tell-investors-about-these-tech-stocks/?.tsrc=rss",
+      "published": "Sun, 20 Dec 2026 05:50:53 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-20T11:23:20.527932+00:00"
+    },
+    {
+      "ticker": "SNDK",
+      "title": "If You'd Invested $10,000 in Sandisk Stock on Jan. 1, Here's How Much You'd Have Today",
+      "link": "https://www.fool.com/investing/2026/12/20/if-you-d-invested-usd10-000-in-sandisk-stock-on-jan-1-here-s-how-much-you-d-have-today/?.tsrc=rss",
+      "published": "Sun, 20 Dec 2026 10:39:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-20T11:23:21.329546+00:00"
     }
   ]
 }
