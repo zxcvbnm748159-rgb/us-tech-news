@@ -1,7 +1,7 @@
 {
   "date": "2026-12-20",
   "window_days": 7,
-  "source_count": 1254,
+  "source_count": 1256,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 177,
+      "count": 178,
       "kind": "ticker"
     },
     {
@@ -54,7 +54,7 @@
       "search_terms": [
         "MSFT"
       ],
-      "count": 80,
+      "count": 81,
       "kind": "ticker"
     },
     {
@@ -115,7 +115,7 @@
       "kind": "ticker"
     }
   ],
-  "updated_at": "2026-12-20T20:12:45.577000+00:00",
+  "updated_at": "2026-12-20T20:59:11.042517+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -17672,6 +17672,34 @@
       "sentiment": "neutral",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-12-20T20:12:44.664608+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Unresolved questions orbit Kazakhstan’s Data Center Valley megaproject",
+      "link": "http://www.intellinews.com/unresolved-questions-orbit-kazakhstans-data-center-valley-megaproject/?.tsrc=rss",
+      "published": "Sun, 20 Dec 2026 20:21:15 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-20T20:59:08.885846+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Microsoft and National Grid at odds over UK data centre rules",
+      "link": "https://www.telegraph.co.uk/business/2026/12/20/microsoft-national-grid-at-odds-over-uk-data-centre-rules/?.tsrc=rss",
+      "published": "Sun, 20 Dec 2026 06:30:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-20T20:59:09.083036+00:00"
     }
   ]
 }

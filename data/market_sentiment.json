@@ -5,10 +5,10 @@
   "counts": {
     "positive": 27,
     "negative": 8,
-    "neutral": 36
+    "neutral": 38
   },
-  "total": 71,
-  "updated_at": "2026-12-20T20:12:45.540300+00:00",
+  "total": 73,
+  "updated_at": "2026-12-20T20:59:11.011840+00:00",
   "articles": [
     {
       "link": "https://www.fool.com/investing/2026/12/20/should-you-buy-nvidia-stock-before-jensen-huang-s-next-keynote-here-s-the-price-where-i-d-load-up/?.tsrc=rss",
@@ -292,6 +292,14 @@
     },
     {
       "link": "https://247wallst.com/investing/2026/12/20/ibm-vs-cisco-one-pays-the-bigger-dividend-the-other-has-grown-it-69-in-10-years/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "http://www.intellinews.com/unresolved-questions-orbit-kazakhstans-data-center-valley-megaproject/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.telegraph.co.uk/business/2026/12/20/microsoft-national-grid-at-odds-over-uk-data-centre-rules/?.tsrc=rss",
       "sentiment": "neutral"
     }
   ]
