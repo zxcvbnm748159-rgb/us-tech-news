@@ -1,14 +1,14 @@
 {
   "date": "2026-12-20",
-  "score": 78,
+  "score": 76,
   "label": "Bullish",
   "counts": {
-    "positive": 21,
-    "negative": 6,
-    "neutral": 28
+    "positive": 22,
+    "negative": 7,
+    "neutral": 29
   },
-  "total": 55,
-  "updated_at": "2026-12-20T16:15:54.532080+00:00",
+  "total": 58,
+  "updated_at": "2026-12-20T16:39:50.447399+00:00",
   "articles": [
     {
       "link": "https://www.fool.com/investing/2026/12/20/should-you-buy-nvidia-stock-before-jensen-huang-s-next-keynote-here-s-the-price-where-i-d-load-up/?.tsrc=rss",
@@ -228,6 +228,18 @@
     },
     {
       "link": "https://www.tikr.com/blog/sandisk-is-up-211-this-year-while-western-digital-is-only-up-112-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261220-452x4x65&.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.tikr.com/blog/opinion-what-youtube-did-to-netflix-meta-may-do-to-youtube-per-scott-galloway-thats-a-big-risk-for-alphabet?ref=yahoofinance&tlnk=yf-261220-qjc95gvh&.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://finance.yahoo.com/m/1a31ddf8-d8f8-3670-823e-87a9444bb75e/berkshire-hathaway%E2%80%99s-delta.html?.tsrc=rss",
       "sentiment": "positive"
     }
   ]

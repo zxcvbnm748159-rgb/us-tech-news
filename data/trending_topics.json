@@ -1,7 +1,7 @@
 {
   "date": "2026-12-20",
   "window_days": 7,
-  "source_count": 1238,
+  "source_count": 1241,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 172,
+      "count": 173,
       "kind": "ticker"
     },
     {
@@ -18,7 +18,7 @@
       "search_terms": [
         "GOOGL"
       ],
-      "count": 111,
+      "count": 113,
       "kind": "ticker"
     },
     {
@@ -115,7 +115,7 @@
       "kind": "ticker"
     }
   ],
-  "updated_at": "2026-12-20T16:15:54.558786+00:00",
+  "updated_at": "2026-12-20T16:39:50.474042+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -17448,6 +17448,48 @@
       "sentiment": "positive",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-12-20T16:15:54.531772+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Senate passes chip export control legislation, sends package to House",
+      "link": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html?.tsrc=rss",
+      "published": "Sun, 20 Dec 2026 16:22:20 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-20T16:39:47.541590+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Opinion: “What YouTube Did to Netflix, Meta May Do to YouTube,” per Scott Galloway. That’s a Big Risk for Alphabet",
+      "link": "https://www.tikr.com/blog/opinion-what-youtube-did-to-netflix-meta-may-do-to-youtube-per-scott-galloway-thats-a-big-risk-for-alphabet?ref=yahoofinance&tlnk=yf-261220-qjc95gvh&.tsrc=rss",
+      "published": "Sun, 20 Dec 2026 15:50:21 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-20T16:39:47.801376+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Berkshire Hathaway’s Delta Air Lines Stake Now Tops 10%",
+      "link": "https://finance.yahoo.com/m/1a31ddf8-d8f8-3670-823e-87a9444bb75e/berkshire-hathaway%E2%80%99s-delta.html?.tsrc=rss",
+      "published": "Sun, 20 Dec 2026 15:29:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-20T16:39:47.801427+00:00"
     }
   ]
 }
