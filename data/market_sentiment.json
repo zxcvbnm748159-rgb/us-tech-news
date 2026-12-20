@@ -1,14 +1,14 @@
 {
   "date": "2026-12-19",
-  "score": 56,
+  "score": 59,
   "label": "Mixed",
   "counts": {
-    "positive": 24,
+    "positive": 27,
     "negative": 19,
-    "neutral": 58
+    "neutral": 63
   },
-  "total": 101,
-  "updated_at": "2026-12-20T00:53:38.791692+00:00",
+  "total": 109,
+  "updated_at": "2026-12-20T03:13:57.679330+00:00",
   "articles": [
     {
       "link": "https://247wallst.com/investing/2026/12/19/sp-500-on-track-for-grim-milestone-last-seen-in-1941-98-years-of-market-history-says-heres-what-happens-next/?.tsrc=rss",
@@ -413,6 +413,38 @@
     {
       "link": "https://www.fool.com/investing/2026/12/19/intel-stock-has-rallied-about-15-in-3-days-here-s-where-i-stand-on-it-now/?.tsrc=rss",
       "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/19/nvidia-stock-is-at-141-can-it-get-back-to-240-in-2027/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.thestreet.com/investing/stocks/wells-fargo-resets-nvidia-stock-price-target?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.thestreet.com/investing/stocks/broadcom-ceo-sends-a-strong-warning-to-nvidia-investors?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://nypost.com/2026/12/19/business/trump-admins-clumsy-nvidia-moves-are-more-crony-than-capitalism/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/blind-jim-cramer-remembers-dinner-013004598.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://247wallst.com/investing/2026/12/19/amazon-could-be-the-catalyst-vistra-stock-needs/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.barchart.com/story/news/9366530/netflix-stock-has-fallen-45-and-trades-cheap-but-heres-why-caution-is-warranted?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/19/here-s-what-1000-invested-in-sandisk-could-be-worth-by-the-end-of-2027/?.tsrc=rss",
+      "sentiment": "positive"
     }
   ]
 }

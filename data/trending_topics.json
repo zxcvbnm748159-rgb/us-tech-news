@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
   "window_days": 7,
-  "source_count": 1251,
+  "source_count": 1259,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 167,
+      "count": 172,
       "kind": "ticker"
     },
     {
@@ -54,7 +54,7 @@
       "search_terms": [
         "AMZN"
       ],
-      "count": 80,
+      "count": 81,
       "kind": "ticker"
     },
     {
@@ -81,7 +81,7 @@
       "search_terms": [
         "SNDK"
       ],
-      "count": 62,
+      "count": 63,
       "kind": "ticker"
     },
     {
@@ -115,7 +115,7 @@
       "kind": "ticker"
     }
   ],
-  "updated_at": "2026-12-20T00:53:38.813164+00:00",
+  "updated_at": "2026-12-20T03:13:57.706235+00:00",
   "articles": [
     {
       "ticker": "GOOGL",
@@ -17630,6 +17630,118 @@
       "sentiment": "neutral",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-12-20T00:53:37.144416+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Nvidia Stock Is at $141. Can It Get Back to $240 in 2027?",
+      "link": "https://www.fool.com/investing/2026/12/19/nvidia-stock-is-at-141-can-it-get-back-to-240-in-2027/?.tsrc=rss",
+      "published": "Sun, 20 Dec 2026 02:50:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-20T03:13:55.035581+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Wells Fargo resets Nvidia stock price target",
+      "link": "https://www.thestreet.com/investing/stocks/wells-fargo-resets-nvidia-stock-price-target?.tsrc=rss",
+      "published": "Sun, 20 Dec 2026 02:47:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-20T03:13:55.035618+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Broadcom CEO sends a strong warning to Nvidia investors",
+      "link": "https://www.thestreet.com/investing/stocks/broadcom-ceo-sends-a-strong-warning-to-nvidia-investors?.tsrc=rss",
+      "published": "Sun, 20 Dec 2026 02:03:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-20T03:13:55.035683+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Trump admin’s clumsy Nvidia moves are more crony than capitalism — and have crippled its stock price",
+      "link": "https://nypost.com/2026/12/19/business/trump-admins-clumsy-nvidia-moves-are-more-crony-than-capitalism/?.tsrc=rss",
+      "published": "Sun, 20 Dec 2026 01:39:17 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-20T03:13:55.035713+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "‘I Was Blind’: Jim Cramer Remembers a Dinner Incident With Nvidia CEO Jensen Huang and Advice to ‘Distance Yourself’",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/blind-jim-cramer-remembers-dinner-013004598.html?.tsrc=rss",
+      "published": "Sun, 20 Dec 2026 01:30:04 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-20T03:13:55.035745+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Amazon Could Be the Catalyst Vistra Stock Needs",
+      "link": "https://247wallst.com/investing/2026/12/19/amazon-could-be-the-catalyst-vistra-stock-needs/?.tsrc=rss",
+      "published": "Sun, 20 Dec 2026 01:16:26 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-20T03:13:55.517474+00:00"
+    },
+    {
+      "ticker": "NFLX",
+      "title": "Netflix Stock Has Fallen 45% and Trades Cheap, But Here’s Why Caution Is Warranted",
+      "link": "https://www.barchart.com/story/news/9366530/netflix-stock-has-fallen-45-and-trades-cheap-but-heres-why-caution-is-warranted?.tsrc=rss",
+      "published": "Sat, 19 Dec 2026 20:30:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-20T03:13:56.329260+00:00"
+    },
+    {
+      "ticker": "SNDK",
+      "title": "Here's What $1,000 Invested in Sandisk Could Be Worth by the End of 2027",
+      "link": "https://www.fool.com/investing/2026/12/19/here-s-what-1000-invested-in-sandisk-could-be-worth-by-the-end-of-2027/?.tsrc=rss",
+      "published": "Sun, 20 Dec 2026 02:20:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-20T03:13:57.678968+00:00"
     }
   ]
 }
