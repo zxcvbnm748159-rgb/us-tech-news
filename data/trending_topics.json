@@ -1,7 +1,7 @@
 {
   "date": "2026-12-21",
   "window_days": 7,
-  "source_count": 1167,
+  "source_count": 1168,
   "topics": [
     {
       "label": "NVDA",
@@ -72,7 +72,7 @@
       "search_terms": [
         "AVGO"
       ],
-      "count": 56,
+      "count": 57,
       "kind": "ticker"
     },
     {
@@ -115,7 +115,7 @@
       "kind": "ticker"
     }
   ],
-  "updated_at": "2026-12-21T09:39:20.273327+00:00",
+  "updated_at": "2026-12-21T09:58:47.454754+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -16454,6 +16454,20 @@
       "sentiment": "neutral",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-12-21T09:39:19.547232+00:00"
+    },
+    {
+      "ticker": "AVGO",
+      "title": "ORCL, AMZN Stocks In Focus As Lenders Reportedly Impose Terms On OpenAI — Broadcom Agrees To Backstop Jalapeno Chip Deployment",
+      "link": "https://stocktwits.com/news-articles/markets/equity/orcl-amzn-stocks-in-focus-as-lenders-reportedly-impose-terms-on-open-ai-broadcom-agrees-to-backstop-jalapeno-chip-deployment/cNdQ2gERa3k?.tsrc=rss",
+      "published": "Mon, 21 Dec 2026 09:33:52 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-21T09:58:46.323440+00:00"
     }
   ]
 }
