@@ -1,7 +1,7 @@
 {
   "date": "2026-12-21",
   "window_days": 7,
-  "source_count": 1318,
+  "source_count": 1324,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 193,
+      "count": 195,
       "kind": "ticker"
     },
     {
@@ -18,7 +18,7 @@
       "search_terms": [
         "GOOGL"
       ],
-      "count": 122,
+      "count": 123,
       "kind": "ticker"
     },
     {
@@ -27,7 +27,16 @@
       "search_terms": [
         "AAPL"
       ],
-      "count": 94,
+      "count": 95,
+      "kind": "ticker"
+    },
+    {
+      "label": "MSFT",
+      "query": "MSFT",
+      "search_terms": [
+        "MSFT"
+      ],
+      "count": 92,
       "kind": "ticker"
     },
     {
@@ -49,15 +58,6 @@
       "kind": "ticker"
     },
     {
-      "label": "MSFT",
-      "query": "MSFT",
-      "search_terms": [
-        "MSFT"
-      ],
-      "count": 91,
-      "kind": "ticker"
-    },
-    {
       "label": "AMZN",
       "query": "AMZN",
       "search_terms": [
@@ -76,15 +76,6 @@
       "kind": "ticker"
     },
     {
-      "label": "AVGO",
-      "query": "AVGO",
-      "search_terms": [
-        "AVGO"
-      ],
-      "count": 62,
-      "kind": "ticker"
-    },
-    {
       "label": "AI Chip",
       "query": "AI Chip",
       "search_terms": [
@@ -93,8 +84,17 @@
         "accelerator",
         "semiconductor"
       ],
-      "count": 61,
+      "count": 62,
       "kind": "topic"
+    },
+    {
+      "label": "AVGO",
+      "query": "AVGO",
+      "search_terms": [
+        "AVGO"
+      ],
+      "count": 62,
+      "kind": "ticker"
     },
     {
       "label": "META",
@@ -115,7 +115,7 @@
       "kind": "ticker"
     }
   ],
-  "updated_at": "2026-12-22T01:41:34.795233+00:00",
+  "updated_at": "2026-12-22T02:31:14.586726+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -18568,6 +18568,90 @@
       "sentiment": "neutral",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-12-22T01:41:34.707427+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Broadcom To Lead The Next Big Wave Of AI Chips After Nvidia, Says Morningstar — Here Are 4 Other Stock Picks For 2027",
+      "link": "https://stocktwits.com/news-articles/markets/equity/2027-stocks-to-watch-avgo-lhx-clx-lpla-dvn-morningstar/cNdWCu6RaEo?.tsrc=rss",
+      "published": "Tue, 22 Dec 2026 02:15:43 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T02:31:10.615919+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Here's What I'm Doing to Prepare for the Next Bear Market",
+      "link": "https://www.fool.com/investing/2026/12/21/here-s-what-i-m-doing-to-prepare-for-the-next-bear-market/?.tsrc=rss",
+      "published": "Tue, 22 Dec 2026 01:43:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T02:31:10.615963+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Buffett Named Vanguard for His 90/10 Plan. 2 iShares ETFs Do It for $180 a Year on $500,000",
+      "link": "https://247wallst.com/investing/etf/2026/12/21/buffett-named-vanguard-for-his-90-10-plan-2-ishares-etfs-do-it-for-180-a-year-on-500000/?.tsrc=rss",
+      "published": "Tue, 22 Dec 2026 02:03:57 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T02:31:10.784615+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "How Investors Are Reacting To Microsoft (MSFT) AI Cyber Threat Warning",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-microsoft-msft-ai-020910685.html?.tsrc=rss",
+      "published": "Tue, 22 Dec 2026 02:09:10 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T02:31:10.978118+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Is Alphabet Stock a Buy After Google's Gemini Tied Claude Opus on an AI Test at About a Third of the Cost?",
+      "link": "https://www.fool.com/investing/2026/12/21/is-alphabet-stock-a-buy-after-google-s-gemini-tied-claude-opus-on-an-ai-test-at-about-a-third-of-the-cost/?.tsrc=rss",
+      "published": "Tue, 22 Dec 2026 01:43:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T02:31:11.185673+00:00"
+    },
+    {
+      "ticker": "PLTR",
+      "title": "Palantir Stock Is Roaring. Here’s How High It Can Go in 2027.",
+      "link": "https://www.barchart.com/story/news/9384145/palantir-stock-is-roaring-heres-how-high-it-can-go-in-2027?.tsrc=rss",
+      "published": "Mon, 21 Dec 2026 19:45:32 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T02:31:13.024055+00:00"
     }
   ]
 }

@@ -1,14 +1,14 @@
 {
   "date": "2026-12-21",
-  "score": 69,
+  "score": 68,
   "label": "Bullish",
   "counts": {
     "positive": 53,
-    "negative": 24,
-    "neutral": 89
+    "negative": 25,
+    "neutral": 94
   },
-  "total": 166,
-  "updated_at": "2026-12-22T01:41:34.708015+00:00",
+  "total": 172,
+  "updated_at": "2026-12-22T02:31:14.554829+00:00",
   "articles": [
     {
       "link": "https://www.fool.com/investing/2026/12/21/stock-market-is-doing-something-that-hasnt-been-witnessed-in-85-years-history-says-big-move-is-imminent/?.tsrc=rss",
@@ -672,6 +672,30 @@
     },
     {
       "link": "https://www.fool.com/investing/2026/12/21/why-sandisk-stock-is-still-going-down/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://stocktwits.com/news-articles/markets/equity/2027-stocks-to-watch-avgo-lhx-clx-lpla-dvn-morningstar/cNdWCu6RaEo?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/21/here-s-what-i-m-doing-to-prepare-for-the-next-bear-market/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://247wallst.com/investing/etf/2026/12/21/buffett-named-vanguard-for-his-90-10-plan-2-ishares-etfs-do-it-for-180-a-year-on-500000/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-microsoft-msft-ai-020910685.html?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/21/is-alphabet-stock-a-buy-after-google-s-gemini-tied-claude-opus-on-an-ai-test-at-about-a-third-of-the-cost/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.barchart.com/story/news/9384145/palantir-stock-is-roaring-heres-how-high-it-can-go-in-2027?.tsrc=rss",
       "sentiment": "neutral"
     }
   ]
