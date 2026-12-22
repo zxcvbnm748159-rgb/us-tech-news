@@ -1,7 +1,7 @@
 {
   "date": "2026-12-21",
   "window_days": 7,
-  "source_count": 1279,
+  "source_count": 1318,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 188,
+      "count": 193,
       "kind": "ticker"
     },
     {
@@ -18,7 +18,7 @@
       "search_terms": [
         "GOOGL"
       ],
-      "count": 117,
+      "count": 122,
       "kind": "ticker"
     },
     {
@@ -27,7 +27,7 @@
       "search_terms": [
         "AAPL"
       ],
-      "count": 90,
+      "count": 94,
       "kind": "ticker"
     },
     {
@@ -36,7 +36,7 @@
       "search_terms": [
         "ORCL"
       ],
-      "count": 89,
+      "count": 92,
       "kind": "ticker"
     },
     {
@@ -45,7 +45,7 @@
       "search_terms": [
         "TSLA"
       ],
-      "count": 89,
+      "count": 92,
       "kind": "ticker"
     },
     {
@@ -54,7 +54,7 @@
       "search_terms": [
         "MSFT"
       ],
-      "count": 86,
+      "count": 91,
       "kind": "ticker"
     },
     {
@@ -63,7 +63,16 @@
       "search_terms": [
         "AMZN"
       ],
-      "count": 82,
+      "count": 85,
+      "kind": "ticker"
+    },
+    {
+      "label": "SNDK",
+      "query": "SNDK",
+      "search_terms": [
+        "SNDK"
+      ],
+      "count": 63,
       "kind": "ticker"
     },
     {
@@ -76,15 +85,6 @@
       "kind": "ticker"
     },
     {
-      "label": "SNDK",
-      "query": "SNDK",
-      "search_terms": [
-        "SNDK"
-      ],
-      "count": 61,
-      "kind": "ticker"
-    },
-    {
       "label": "AI Chip",
       "query": "AI Chip",
       "search_terms": [
@@ -93,7 +93,7 @@
         "accelerator",
         "semiconductor"
       ],
-      "count": 60,
+      "count": 61,
       "kind": "topic"
     },
     {
@@ -102,7 +102,7 @@
       "search_terms": [
         "META"
       ],
-      "count": 56,
+      "count": 58,
       "kind": "ticker"
     },
     {
@@ -111,11 +111,11 @@
       "search_terms": [
         "AMD"
       ],
-      "count": 53,
+      "count": 54,
       "kind": "ticker"
     }
   ],
-  "updated_at": "2026-12-21T20:41:45.417198+00:00",
+  "updated_at": "2026-12-22T01:41:34.795233+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -18022,6 +18022,552 @@
       "sentiment": "positive",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-12-21T20:41:45.376959+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Nvidia faces uncertain future as Senate targets AI exports",
+      "link": "https://www.thestreet.com/investing/nvidia-senate-ai-chip-exports?.tsrc=rss",
+      "published": "Tue, 22 Dec 2026 01:37:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T01:41:31.579934+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Could Archer Aviation Near $3 Turn $1,000 Into $100,000 by 2036?",
+      "link": "https://www.fool.com/investing/2026/12/21/could-archer-aviation-near-usd3-turn-usd1-000-into-usd100-000-by-2036/?.tsrc=rss",
+      "published": "Tue, 22 Dec 2026 01:20:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T01:41:31.579982+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "The Biggest Risk to Nvidia Stock in 2027 Isn't AI Demand. It's Jensen Huang.",
+      "link": "https://www.fool.com/investing/2026/12/21/the-biggest-risk-to-nvidia-stock-in-2027-isn-t-ai-demand-it-s-jensen-huang/?.tsrc=rss",
+      "published": "Tue, 22 Dec 2026 00:50:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T01:41:31.580062+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "The detail missing from data-center builder's $45B pause",
+      "link": "https://www.thestreet.com/investing/nscale-missing-detail-anthropic-monarch-ai-data-center-pause?.tsrc=rss",
+      "published": "Tue, 22 Dec 2026 00:34:59 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T01:41:31.580098+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "S&P 500 Jumps For Fourth Session Amid A Resurgence In AI Rally — NVDA, ANT, DKNG, AMZN, UBER In Focus",
+      "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-jumps-for-fourth-session-amid-a-resurgence-in-ai-rally-nvda-ant-dkng-amzn-uber-in-focus/cNdWDooRaEV?.tsrc=rss",
+      "published": "Tue, 22 Dec 2026 00:17:46 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T01:41:31.580139+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "With Services Growth Slowing, Apple Is Capping Free Siri AI Usage to Push iCloud+ Upgrades. Will It Pay Off?",
+      "link": "https://www.fool.com/investing/2026/12/21/with-services-growth-slowing-apple-is-capping-free-siri-ai-usage-to-push-icloud-upgrades-will-it-pay-off/?.tsrc=rss",
+      "published": "Mon, 21 Dec 2026 23:20:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T01:41:31.747432+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "From $1,000 to More Than $12,000 in a Decade: Apple’s Run Continues, With Shares Up More Than 20% in 2026",
+      "link": "https://247wallst.com/investing/2026/12/21/from-1000-to-more-than-12000-in-a-decade-apples-run-continues-with-shares-up-more-than-20-in-2026/?.tsrc=rss",
+      "published": "Mon, 21 Dec 2026 21:51:48 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T01:41:31.747510+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Cybersecurity firm warns iPhone users to act now to avoid hacks",
+      "link": "https://www.thestreet.com/crypto/markets/cybersecurity-firm-warns-iphone-users-to-act-now-to-avoid-hacks?.tsrc=rss",
+      "published": "Mon, 21 Dec 2026 21:37:36 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T01:41:31.747564+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Apple CEO John Ternus Just Made an $8.5 Billion Deal With Micron. Is Apple Stock a Buy in December?",
+      "link": "https://www.fool.com/investing/2026/12/21/apple-ceo-john-ternus-made-usd8-billion-deal-micron-apple-stock-buy-december/?.tsrc=rss",
+      "published": "Mon, 21 Dec 2026 20:50:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T01:41:31.747601+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "‘We Should Not Have Transition of Value From One Generation to the Next,’ Says Microsoft AI CEO Mustafa Suleyman, Who Just Called for a Massive Inheritance Tax Increase. A 68-Year-Old Widow With $2 Million Owes No Federal Estate Tax Today",
+      "link": "https://247wallst.com/investing/2026/12/21/we-should-not-have-transition-of-value-from-one-generation-to-the-next-says-microsoft-ai-ceo-mustafa-suleyman-who-just-called-for-a-massive-inheritance-tax-increase-a-68-year-old-widow-with-2/?.tsrc=rss",
+      "published": "Tue, 22 Dec 2026 01:17:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T01:41:31.888366+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "3 Cybersecurity Stocks Investors Are Watching As AI Threats Put Verification In Focus",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/3-cybersecurity-stocks-investors-watching-010932218.html?.tsrc=rss",
+      "published": "Tue, 22 Dec 2026 01:09:32 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T01:41:31.888427+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "The SpaceX/Tesla Merger Is Off (For Now) and Microsoft Wants More AI Safety",
+      "link": "https://www.fool.com/investing/2026/12/21/the-spacex-tesla-merger-is-off-for-now-and-microsoft-wants-more-ai-safety/?.tsrc=rss",
+      "published": "Tue, 22 Dec 2026 00:05:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T01:41:31.888476+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-ceo-blasts-ai-labs-215548637.html?.tsrc=rss",
+      "published": "Mon, 21 Dec 2026 21:55:48 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T01:41:31.888536+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Cloudflare Soars 6% as Microsoft CEO Warns AI Cyber Costs Could Be a “Permanent Tax”",
+      "link": "https://www.tikr.com/blog/cloudflare-soars-6-as-microsoft-ceo-warns-ai-cyber-costs-could-be-a-permanent-tax?ref=yahoofinance&tlnk=yf-261221-4q2f7fh3&.tsrc=rss",
+      "published": "Mon, 21 Dec 2026 21:50:35 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T01:41:31.888593+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Primoris Services (PRIM) Stock Looks Reasonable Despite A 44% Cash Flow Gap",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/primoris-services-prim-stock-looks-001303704.html?.tsrc=rss",
+      "published": "Tue, 22 Dec 2026 00:13:03 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T01:41:32.027733+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Stock Market Today, Dec. 21: Google Parent Alphabet Rises on Praise for Gemini Helium AI Model",
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-google-parent-alphabet-rises-on-praise-for-gemini-helium-ai-model/?.tsrc=rss",
+      "published": "Mon, 21 Dec 2026 22:20:15 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T01:41:32.027822+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model",
+      "link": "https://finance.yahoo.com/technology/article/anthropic-launches-claude-opus-56-and-sonnet-56-on-the-same-day-openai-debuts-new-model-214847850.html?.tsrc=rss",
+      "published": "Mon, 21 Dec 2026 21:48:47 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T01:41:32.027857+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Why Berkshire is betting on Delta’s premium-airline model",
+      "link": "https://finance.yahoo.com/video/why-berkshire-is-betting-on-deltas-premium-airline-model-213512624.html?.tsrc=rss",
+      "published": "Mon, 21 Dec 2026 21:35:12 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T01:41:32.027883+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Gene Munster Is Now 'Cautiously Optimistic' About Google After Move to Restrict Muse and Grok",
+      "link": "https://finance.yahoo.com/technology/ai/articles/gene-munster-now-cautiously-optimistic-213004556.html?.tsrc=rss",
+      "published": "Mon, 21 Dec 2026 21:30:04 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T01:41:32.027955+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Amazon's nuclear deal lights up Vistra and X-Energy stocks",
+      "link": "https://finance.yahoo.com/markets/stocks/article/amazons-nuclear-deal-lights-up-vistra-and-x-energy-stocks-211624283.html?.tsrc=rss",
+      "published": "Mon, 21 Dec 2026 21:16:24 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T01:41:32.144878+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "3 Nuclear Energy Stocks for AI Data Center Power",
+      "link": "https://finance.yahoo.com/energy/articles/3-nuclear-energy-stocks-ai-001440348.html?.tsrc=rss",
+      "published": "Tue, 22 Dec 2026 00:14:40 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T01:41:32.144931+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Opinion: “Rates Are Not the Wall. Time Is the Wall.” Amazon and Meta Need Their AI to Pay Off Sooner",
+      "link": "https://www.tikr.com/blog/opinion-rates-are-not-the-wall-time-is-the-wall-amazon-and-meta-need-their-ai-to-pay-off-sooner?ref=yahoofinance&tlnk=yf-261221-c4r6pvg9&.tsrc=rss",
+      "published": "Mon, 21 Dec 2026 21:36:14 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T01:41:32.145019+00:00"
+    },
+    {
+      "ticker": "META",
+      "title": "Amazon opens up to outside AI shopping agents — as long as they leave out rivals",
+      "link": "https://finance.yahoo.com/technology/article/amazon-opens-up-to-outside-ai-shopping-agents--as-long-as-they-leave-out-rivals-225305949.html?.tsrc=rss",
+      "published": "Mon, 21 Dec 2026 17:48:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T01:41:32.329427+00:00"
+    },
+    {
+      "ticker": "META",
+      "title": "Scott Galloway Says Data Center Crackdown Could Favor Microsoft, Meta Over OpenAI, Anthropic",
+      "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64361938/data-center-curbs-microsoft-meta?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+      "published": "Mon, 21 Dec 2026 21:30:08 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T01:41:32.329492+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "See The Metropolitan, the redevelopment of Metrocenter",
+      "link": "https://www.azcentral.com/videos/money/real-estate/2026/12/21/see-the-metropolitan-the-redevelopment-of-metrocenter/93338726007/?.tsrc=rss",
+      "published": "Mon, 21 Dec 2026 23:59:12 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T01:41:32.467261+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "$500 a Month in Tesla Stock Starting in January: Here's What It Could Grow to in 10 Years",
+      "link": "https://www.fool.com/investing/2026/12/21/500-a-month-in-tesla-stock-starting-in-january-heres-what-it-could-grow-to-in-10-years/?.tsrc=rss",
+      "published": "Mon, 21 Dec 2026 21:05:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T01:41:32.467309+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "UBER Stock Faces Concerns Over ‘Terminal Value’ As Waymo, Tesla Roll Out Robotaxis Faster; Analyst Slashes Price Target",
+      "link": "https://stocktwits.com/news-articles/markets/equity/uber-stock-faces-concerns-over-terminal-value-as-waymo-tesla-roll-out-robotaxis-faster-analyst-slashes-price-target/cNdQmMQRaES?.tsrc=rss",
+      "published": "Mon, 21 Dec 2026 21:03:57 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T01:41:32.467388+00:00"
+    },
+    {
+      "ticker": "AMD",
+      "title": "AMD Gained $63 Billion on a Headline, But Its Plan For 2027 Is the Real Reason to Buy.",
+      "link": "https://www.barchart.com/story/news/9382619/amd-gained-63-billion-on-a-headline-but-its-plan-for-2027-is-the-real-reason-to-buy?.tsrc=rss",
+      "published": "Mon, 21 Dec 2026 17:26:03 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T01:41:32.589560+00:00"
+    },
+    {
+      "ticker": "ORCL",
+      "title": "Oracle Commodity Announces Amendment to Outstanding Warrants",
+      "link": "https://finance.yahoo.com/markets/options/articles/oracle-commodity-announces-amendment-outstanding-001700659.html?.tsrc=rss",
+      "published": "Tue, 22 Dec 2026 00:17:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T01:41:32.852586+00:00"
+    },
+    {
+      "ticker": "ORCL",
+      "title": "Some Oracle executives want to shrink workforce below 100,000, report says",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/oracle-executives-want-shrink-workforce-204227724.html?.tsrc=rss",
+      "published": "Mon, 21 Dec 2026 20:42:27 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T01:41:32.852647+00:00"
+    },
+    {
+      "ticker": "ORCL",
+      "title": "Oracle's Off-Book Promises Equal 6.9 Years Of Cash",
+      "link": "https://www.trefis.com/stock/orcl/articles/636904/oracle-s-322-billion-promise-7-years-of-cash-off-the-books/2026-12-21?.tsrc=rss",
+      "published": "Mon, 21 Dec 2026 20:40:16 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T01:41:32.852682+00:00"
+    },
+    {
+      "ticker": "NFLX",
+      "title": "How World Cup Rights Will Impact Netflix (NFLX) Investors",
+      "link": "https://finance.yahoo.com/media-advertising/articles/world-cup-rights-impact-netflix-010933899.html?.tsrc=rss",
+      "published": "Tue, 22 Dec 2026 01:09:33 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T01:41:33.138294+00:00"
+    },
+    {
+      "ticker": "INTC",
+      "title": "3 Intel ETFs That Hold It Very Differently",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/3-intel-etfs-hold-very-211050784.html?.tsrc=rss",
+      "published": "Mon, 21 Dec 2026 21:10:50 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T01:41:33.279096+00:00"
+    },
+    {
+      "ticker": "PLTR",
+      "title": "Cathie Wood Is Selling Palantir. Is the AI Stock Still a Buy for 2027?",
+      "link": "https://www.fool.com/investing/2026/12/21/cathie-wood-selling-palantir-is-ai-stock-still-buy-2027/?.tsrc=rss",
+      "published": "Mon, 21 Dec 2026 21:50:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T01:41:33.551365+00:00"
+    },
+    {
+      "ticker": "PLTR",
+      "title": "Anthropic vs. Palantir: Which Valuation Is Harder to Justify?",
+      "link": "https://www.fool.com/investing/2026/12/21/anthropic-vs-palantir-which-valuation-is-harder-to-justify/?.tsrc=rss",
+      "published": "Mon, 21 Dec 2026 21:25:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T01:41:33.551398+00:00"
+    },
+    {
+      "ticker": "ADBE",
+      "title": "Is Adobe (ADBE) Trading At A Discount As It Expands AI Commerce Tools?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/adobe-adbe-trading-discount-expands-010921988.html?.tsrc=rss",
+      "published": "Tue, 22 Dec 2026 01:09:21 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T01:41:33.958966+00:00"
+    },
+    {
+      "ticker": "TSM",
+      "title": "Samsung and TSMC Just Shared Great News for This Top Semiconductor Stock",
+      "link": "https://www.fool.com/investing/2026/12/21/samsung-and-tsmc-just-shared-great-news-for-this-top-semiconductor-stock/?.tsrc=rss",
+      "published": "Tue, 22 Dec 2026 00:20:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T01:41:34.126025+00:00"
+    },
+    {
+      "ticker": "SNDK",
+      "title": "Sandisk (SNDK) Stock Could Be Undervalued On Current Earnings",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sndk-stock-could-undervalued-231754466.html?.tsrc=rss",
+      "published": "Mon, 21 Dec 2026 23:17:54 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T01:41:34.707395+00:00"
+    },
+    {
+      "ticker": "SNDK",
+      "title": "Why Sandisk Stock Is Still Going Down",
+      "link": "https://www.fool.com/investing/2026/12/21/why-sandisk-stock-is-still-going-down/?.tsrc=rss",
+      "published": "Mon, 21 Dec 2026 21:44:23 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T01:41:34.707427+00:00"
     }
   ]
 }
