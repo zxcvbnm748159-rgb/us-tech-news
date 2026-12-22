@@ -1,14 +1,14 @@
 {
   "date": "2026-12-22",
-  "score": 72,
+  "score": 75,
   "label": "Bullish",
   "counts": {
-    "positive": 28,
-    "negative": 11,
-    "neutral": 54
+    "positive": 50,
+    "negative": 17,
+    "neutral": 85
   },
-  "total": 93,
-  "updated_at": "2026-12-22T15:30:15.264677+00:00",
+  "total": 152,
+  "updated_at": "2026-12-22T18:38:18.227317+00:00",
   "articles": [
     {
       "link": "https://stocktwits.com/news-articles/markets/equity/mu-nvda-amd-beth-kindig-next-gen-ai-memory-worsen-dram-shortage/cNdhIOaRa4B?.tsrc=rss",
@@ -380,6 +380,242 @@
     },
     {
       "link": "https://finance.yahoo.com/markets/stocks/articles/5-tech-stocks-flash-momentum-124253820.html?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/article/mohamed-el-erian-has-a-warning-for-jensen-huang-as-the-nvidia-ceo-returns-to-the-spotlight-182704642.html?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-were-going-to-build-one-of-the-largest-recurring-revenue-businesses-in-the-world-175234871.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/video/why-the-tech-sell-off-may-be-nothing-more-than-profit-taking-175133327.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.thestreet.com/investing/jensen-huang-ends-nvidia-holiday-email-with-3-blunt-words?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-sells-8-5-180242365.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-iphone-wearables-mac-175729340.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://247wallst.com/investing/2026/12/22/apple-has-left-nvidia-behind-in-2026-is-the-ai-king-losing-its-crown/?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://247wallst.com/investing/2026/12/22/apples-next-big-move-could-catch-wall-street-off-guard/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://247wallst.com/investing/2026/12/22/10000-in-apple-stock-vs-10000-in-spotify-which-could-be-worth-more-by-2030/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.tikr.com/blog/a-93-billion-hedge-fund-bought-these-3-stocks-last-quarter?ref=yahoofinance&tlnk=yf-261222-8x2gwfv6&.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/small-business/articles/acora-one-launches-four-ai-171900313.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-corporation-msft-outperformed-accelerated-171825575.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/managed-ai-soc-operations-services-171600633.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-sharp-surge-validates-164541743.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/video/could-ai-spending-peak-earlier-than-investors-expect-by-2028-181627965.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://247wallst.com/investing/2026/12/22/in-2026-elon-musk-made-more-than-anyone-in-the-world/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/bofa-trails-rivals-82-york-180418036.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/article/ai-investors-are-getting-way-too-comfortable-with-a-spending-boom-that-could-go-wrong-175227642.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.tikr.com/blog/ai-lab-revenue-accelerated-significantly-in-december-per-gavin-baker-thats-great-news-for-nvidia?ref=yahoofinance&tlnk=yf-261222-xcpvpjcw&.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/article/majority-of-investors-see-an-ai-capex-cliff-by-2028-barclays-survey-shows-164858289.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.esgdive.com/news/amazon-vistra-x-energy-agreement-ppa-new-nuclear-development-beaver-valley-pa/886592/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://stocktwits.com/news-articles/markets/equity/amzn-cost-wmt-tgt-in-focus-us-holiday-sales-clock-strongest-year-since-2022-mastercard-data-shows/cNdhVWsRaII?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/22/jpmorgan-just-revealed-its-top-stock-picks-for-2027-here-are-my-3-favorites/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/meta-meta-draws-india-antitrust-170923281.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://247wallst.com/investing/2026/12/22/billionaire-daniel-loebs-third-point-sold-all-20-million-warner-bros-discovery-shares-and-opened-a-475-million-meta-stake/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.trefis.com/stock/nvda/articles/636954/big-tech-signed-1-trillion-of-rent-if-ai-slows-nvidia-gets-cut-first/2026-12-21?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-sees-2027-twist-171050744.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/articles/robotaxi-market-forecast-grow-0-162200860.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/3-ev-stocks-2027-competition-153000675.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://stocktwits.com/news-articles/markets/equity/tesla-eu-registrations-soar-in-november-but-piper-sandler-cuts-q4-delivery-forecast-on-china-weakness/cNdhjMWRaIb?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://www.tikr.com/blog/amd-sinks-8-as-chip-export-bill-clears-house-331-0-most-sweeping-export-control-legislation-in-history?ref=yahoofinance&tlnk=yf-261222-34v5qgcp&.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-amd-slide-congress-tightens-174533321.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64382467/openai-amd-nvidia-software-moat?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://247wallst.com/investing/2026/12/22/cathie-woods-ark-has-been-adding-amd-while-cutting-nvidia-today-amd-is-dropping-7-even-as-mizuho-raises-its-price-target/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://stocktwits.com/news-articles/markets/equity/amd-stock-draws-higher-target-from-mizuho-on-ai-server-strength-while-lrcx-smci-see-sharp-price-cuts/cNdhmgxRaI2?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.tikr.com/blog/tech-earnings-are-projected-to-be-up-about-58-versus-34-for-the-sp-500-nvidia-has-to-carry-it?ref=yahoofinance&tlnk=yf-261222-8996wh45&.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/22/this-ai-stock-will-beat-nvidia-in-2027-hint-it-s-not-alphabet-or-broadcom/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://247wallst.com/investing/2026/12/22/the-next-big-wave-of-ai-chips-says-morningstars-dave-sekera-about-broadcom-the-stock-just-fell-4-as-china-chip-curbs-hit-semiconductors/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.trefis.com/stock/avgo/articles/637631/is-broadcom-stock-s-winning-streak-skill-or-luck/2026-12-22?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/openai-faces-growing-pressure-ahead-175610063.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/articles/scg-acquires-kimberlite-partners-scale-160300241.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/22/salesforce-is-down-by-36-in-5-years-this-is-getting-ridiculous/?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://www.thestreet.com/investing/salesforce-ceo-benioff-saaspocalypse-returns?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/22/3-questions-netflix-must-answer-on-jan-21/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.trefis.com/stock/intc/articles/637475/intel-or-nvidia-for-the-ai-build-out/2026-12-22?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/top-midday-stories-intel-reportedly-170326000.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://247wallst.com/investing/2026/12/22/qualcomms-next-growth-story-could-have-very-little-to-do-with-smartphones/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.trefis.com/stock/qcom/articles/637554/why-you-should-think-about-qualcomm-stock-differently-now/2026-12-22?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.trefis.com/stock/pltr/articles/637499/what-just-happened-to-pltr-stock/2026-12-22?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.tikr.com/blog/michael-burry-the-ai-bubble-has-popped-hes-shorting-palantir-again-and-circling-anthropic?ref=yahoofinance&tlnk=yf-261222-99vgc3hf&.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.tikr.com/blog/super-micro-falls-2-on-most-comprehensive-chip-export-curbs?ref=yahoofinance&tlnk=yf-261222-xj76p36x&.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/dells-ai-momentum-accelerates-hpe-150600488.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.trefis.com/stock/ibm/articles/637483/what-must-be-true-to-buy-ibm-stock-now/2026-12-22?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/international-business-machines-ibm-fully-170918753.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/articles/system-integration-market-forecast-grow-154200065.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://wwd.com/business-news/retail/mastercard-adobe-issue-positive-holiday-sales-reports-1239509443/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.tikr.com/blog/sandisk-sinks-7-on-chip-export-bill-mast-calls-it-the-most-comprehensive-package?ref=yahoofinance&tlnk=yf-261222-3p2gvhpc&.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/articles/sandisks-qlc-ramp-strengthen-data-154000087.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.tikr.com/blog/micron-says-near-term-nand-demand-took-a-bigger-hit-than-dram-thats-bad-news-for-sandisk?ref=yahoofinance&tlnk=yf-261222-qjx3w6f9&.tsrc=rss",
       "sentiment": "negative"
     }
   ]
