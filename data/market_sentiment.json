@@ -1,14 +1,14 @@
 {
   "date": "2026-12-22",
-  "score": 50,
-  "label": "Mixed",
+  "score": 70,
+  "label": "Bullish",
   "counts": {
-    "positive": 2,
-    "negative": 2,
-    "neutral": 6
+    "positive": 7,
+    "negative": 3,
+    "neutral": 13
   },
-  "total": 10,
-  "updated_at": "2026-12-22T07:57:08.014289+00:00",
+  "total": 23,
+  "updated_at": "2026-12-22T09:45:38.455546+00:00",
   "articles": [
     {
       "link": "https://stocktwits.com/news-articles/markets/equity/mu-nvda-amd-beth-kindig-next-gen-ai-memory-worsen-dram-shortage/cNdhIOaRa4B?.tsrc=rss",
@@ -49,6 +49,58 @@
     {
       "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-super-061300788.html?.tsrc=rss",
       "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-intel-secures-major-092857615.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/articles/european-chip-stocks-slide-u-092730837.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://stocktwits.com/news-articles/markets/equity/intc-nvda-stocks-in-focus-nvidia-china-setback-opens-20-billion-door-for-intel/cNdh9X2Ra4g?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/22/signs-nvidia-sell-off-overdone-and-1-sign-it-isnt/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/22/should-you-buy-the-best-performing-magnificent-seven-stock-of-2026/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/22/is-microsoft-stock-a-buy-after-its-best-4-day-run-since-august/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/tokenease-launches-unified-ai-api-083300977.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.tikr.com/blog/doordash-just-gained-15-in-a-month-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261222-g22v6hcr&.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.tikr.com/blog/satya-nadella-echoes-jamie-dimon-paying-ai-labs-for-cyber-defense-is-buying-a-fire-extinguisher-from-the-arsonists?ref=yahoofinance&tlnk=yf-261222-cc4fxpc2&.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/22/better-buy-for-2027-amazon-vs-costco/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.retail-insight-network.com/news/amazon-instinct-launch-ai-shopping-recommendations/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/22/micron-just-delivered-incredible-news-for-amd-and-intel-stock-investors-for-2027/?.tsrc=rss",
+      "sentiment": "neutral"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
   "window_days": 7,
-  "source_count": 1162,
+  "source_count": 1175,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 187,
+      "count": 192,
       "kind": "ticker"
     },
     {
@@ -18,7 +18,7 @@
       "search_terms": [
         "GOOGL"
       ],
-      "count": 115,
+      "count": 118,
       "kind": "ticker"
     },
     {
@@ -26,6 +26,15 @@
       "query": "AAPL",
       "search_terms": [
         "AAPL"
+      ],
+      "count": 82,
+      "kind": "ticker"
+    },
+    {
+      "label": "MSFT",
+      "query": "MSFT",
+      "search_terms": [
+        "MSFT"
       ],
       "count": 81,
       "kind": "ticker"
@@ -37,15 +46,6 @@
         "ORCL"
       ],
       "count": 81,
-      "kind": "ticker"
-    },
-    {
-      "label": "MSFT",
-      "query": "MSFT",
-      "search_terms": [
-        "MSFT"
-      ],
-      "count": 80,
       "kind": "ticker"
     },
     {
@@ -63,7 +63,7 @@
       "search_terms": [
         "AMZN"
       ],
-      "count": 72,
+      "count": 74,
       "kind": "ticker"
     },
     {
@@ -99,20 +99,23 @@
       "search_terms": [
         "AMD"
       ],
-      "count": 47,
+      "count": 48,
       "kind": "ticker"
     },
     {
-      "label": "TSM",
-      "query": "TSM",
+      "label": "AI Chip",
+      "query": "AI Chip",
       "search_terms": [
-        "TSM"
+        "AI chip",
+        "GPU",
+        "accelerator",
+        "semiconductor"
       ],
       "count": 44,
-      "kind": "ticker"
+      "kind": "topic"
     }
   ],
-  "updated_at": "2026-12-22T07:57:08.052200+00:00",
+  "updated_at": "2026-12-22T09:45:38.494197+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -16381,6 +16384,188 @@
       "sentiment": "positive",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-12-22T07:57:07.864248+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Stock market today: Dow futures rise, S&P 500 and Nasdaq slip as chip stock rally pauses",
+      "link": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html?.tsrc=rss",
+      "published": "Tue, 22 Dec 2026 09:04:06 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T09:45:35.847195+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Market Chatter: Intel Secures Major China AI Chip Commitments From Tech Giants",
+      "link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-intel-secures-major-092857615.html?.tsrc=rss",
+      "published": "Tue, 22 Dec 2026 09:28:57 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T09:45:35.847342+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "European chip stocks slide after U.S. House passes sweeping export-control bill",
+      "link": "https://finance.yahoo.com/technology/articles/european-chip-stocks-slide-u-092730837.html?.tsrc=rss",
+      "published": "Tue, 22 Dec 2026 09:27:30 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T09:45:35.847383+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "INTC, NVDA Stocks In Focus: Nvidia’s China Setback Reportedly Opens A $20B Door For Intel",
+      "link": "https://stocktwits.com/news-articles/markets/equity/intc-nvda-stocks-in-focus-nvidia-china-setback-opens-20-billion-door-for-intel/cNdh9X2Ra4g?.tsrc=rss",
+      "published": "Tue, 22 Dec 2026 09:27:25 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T09:45:35.847429+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "3 Signs Nvidia's Sell-Off Is Overdone, and 1 Sign It Isn't",
+      "link": "https://www.fool.com/investing/2026/12/22/signs-nvidia-sell-off-overdone-and-1-sign-it-isnt/?.tsrc=rss",
+      "published": "Tue, 22 Dec 2026 09:15:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T09:45:35.847462+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Should You Buy the Best-Performing Magnificent Seven Stock of 2026?",
+      "link": "https://www.fool.com/investing/2026/12/22/should-you-buy-the-best-performing-magnificent-seven-stock-of-2026/?.tsrc=rss",
+      "published": "Tue, 22 Dec 2026 08:05:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T09:45:35.955637+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Is Microsoft Stock a Buy After Its Best 4-Day Run Since August?",
+      "link": "https://www.fool.com/investing/2026/12/22/is-microsoft-stock-a-buy-after-its-best-4-day-run-since-august/?.tsrc=rss",
+      "published": "Tue, 22 Dec 2026 08:28:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T09:45:36.061368+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "TokenEase Launches Unified AI API Platform With No Top-Up Fees and Pay-As-You-Go Access to Leading AI Models",
+      "link": "https://finance.yahoo.com/technology/ai/articles/tokenease-launches-unified-ai-api-083300977.html?.tsrc=rss",
+      "published": "Tue, 22 Dec 2026 08:33:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T09:45:36.175289+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "DoorDash Just Gained 15% in a Month: Take Profits, or Buy More?",
+      "link": "https://www.tikr.com/blog/doordash-just-gained-15-in-a-month-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261222-g22v6hcr&.tsrc=rss",
+      "published": "Tue, 22 Dec 2026 06:23:26 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T09:45:36.175374+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Satya Nadella Echoes Jamie Dimon: Paying AI Labs for Cyber Defense Is “Buying a Fire Extinguisher From the Arsonists”",
+      "link": "https://www.tikr.com/blog/satya-nadella-echoes-jamie-dimon-paying-ai-labs-for-cyber-defense-is-buying-a-fire-extinguisher-from-the-arsonists?ref=yahoofinance&tlnk=yf-261222-cc4fxpc2&.tsrc=rss",
+      "published": "Tue, 22 Dec 2026 05:15:19 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T09:45:36.175478+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Better Buy for 2027: Amazon vs Costco",
+      "link": "https://www.fool.com/investing/2026/12/22/better-buy-for-2027-amazon-vs-costco/?.tsrc=rss",
+      "published": "Tue, 22 Dec 2026 09:30:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T09:45:36.349158+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Amazon and Instinct launch AI shopping recommendations in the US",
+      "link": "https://www.retail-insight-network.com/news/amazon-instinct-launch-ai-shopping-recommendations/?.tsrc=rss",
+      "published": "Tue, 22 Dec 2026 09:13:19 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T09:45:36.349205+00:00"
+    },
+    {
+      "ticker": "AMD",
+      "title": "Micron Just Delivered Incredible News for AMD and Intel Stock Investors for 2027",
+      "link": "https://www.fool.com/investing/2026/12/22/micron-just-delivered-incredible-news-for-amd-and-intel-stock-investors-for-2027/?.tsrc=rss",
+      "published": "Tue, 22 Dec 2026 09:26:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-22T09:45:36.719924+00:00"
     }
   ]
 }
