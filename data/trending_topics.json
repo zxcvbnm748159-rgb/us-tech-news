@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
   "window_days": 7,
-  "source_count": 1300,
+  "source_count": 1330,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 200,
+      "count": 205,
       "kind": "ticker"
     },
     {
@@ -18,7 +18,7 @@
       "search_terms": [
         "GOOGL"
       ],
-      "count": 125,
+      "count": 129,
       "kind": "ticker"
     },
     {
@@ -27,7 +27,7 @@
       "search_terms": [
         "TSLA"
       ],
-      "count": 94,
+      "count": 97,
       "kind": "ticker"
     },
     {
@@ -36,7 +36,7 @@
       "search_terms": [
         "AMZN"
       ],
-      "count": 90,
+      "count": 93,
       "kind": "ticker"
     },
     {
@@ -45,7 +45,7 @@
       "search_terms": [
         "AAPL"
       ],
-      "count": 86,
+      "count": 87,
       "kind": "ticker"
     },
     {
@@ -54,7 +54,7 @@
       "search_terms": [
         "MSFT"
       ],
-      "count": 84,
+      "count": 85,
       "kind": "ticker"
     },
     {
@@ -63,7 +63,7 @@
       "search_terms": [
         "ORCL"
       ],
-      "count": 82,
+      "count": 83,
       "kind": "ticker"
     },
     {
@@ -72,7 +72,7 @@
       "search_terms": [
         "SNDK"
       ],
-      "count": 62,
+      "count": 63,
       "kind": "ticker"
     },
     {
@@ -81,16 +81,7 @@
       "search_terms": [
         "AMD"
       ],
-      "count": 61,
-      "kind": "ticker"
-    },
-    {
-      "label": "AVGO",
-      "query": "AVGO",
-      "search_terms": [
-        "AVGO"
-      ],
-      "count": 59,
+      "count": 62,
       "kind": "ticker"
     },
     {
@@ -99,7 +90,16 @@
       "search_terms": [
         "META"
       ],
-      "count": 59,
+      "count": 62,
+      "kind": "ticker"
+    },
+    {
+      "label": "AVGO",
+      "query": "AVGO",
+      "search_terms": [
+        "AVGO"
+      ],
+      "count": 61,
       "kind": "ticker"
     },
     {
@@ -115,7 +115,7 @@
       "kind": "topic"
     }
   ],
-  "updated_at": "2026-12-23T18:33:27.250010+00:00",
+  "updated_at": "2026-12-23T20:18:55.603282+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -18316,6 +18316,426 @@
       "sentiment": "positive",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-12-23T18:33:27.221401+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "First quarter red flags, cheap stocks winning out, Jensen Huang apology tour",
+      "link": "https://finance.yahoo.com/video/first-quarter-red-flags-cheap-stocks-winning-out-jensen-huang-apology-tour-184429340.html?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 18:44:29 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-23T20:18:52.741703+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Forget Nvidia: Welltower, the Stock That Rents to Grandma, Just Closed at Another Record",
+      "link": "https://247wallst.com/investing/2026/12/23/forget-nvidia-welltower-the-stock-that-rents-to-grandma-just-closed-at-another-record/?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 20:02:37 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-23T20:18:52.741762+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Oppenheimer Warns Chip Investors Are Overlooking Big Risk",
+      "link": "https://finance.yahoo.com/technology/articles/oppenheimer-warns-chip-investors-overlooking-195812044.html?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 19:58:12 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-23T20:18:52.741840+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Jensen Huang Will Start 2027 Back in Charge of Nvidia. Here's the 1 Industrial Stock I'd Buy Before the Year Begins.",
+      "link": "https://www.fool.com/investing/2026/12/23/jensen-huang-will-start-2027-back-in-charge-of-nvidia-heres-the-1-industrial-stock-id-buy-before-the-year-begins/?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 19:50:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-23T20:18:52.741892+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Better AI Stock: Nvidia vs. Anthropic",
+      "link": "https://www.fool.com/investing/2026/12/23/better-ai-stock-nvidia-vs-anthropic/?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 19:45:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-23T20:18:52.741919+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Here’s What Fueled Apple’s (AAPL) Outperformance in Q3",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/fueled-apple-aapl-outperformance-q3-183100989.html?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 18:31:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-23T20:18:52.864266+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "EXCLUSIVE: Microsoft-Backed Chip CEO Says US Is ‘Hamstringing’ Itself on AI Data Centers in Race With China",
+      "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64416466/us-china-ai-data-centers?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 19:00:11 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-23T20:18:52.990600+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Has Netflix outgrown its winning formula?",
+      "link": "https://finance.yahoo.com/video/has-netflix-outgrown-its-winning-formula-192923233.html?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 19:29:23 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-23T20:18:53.109745+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Google Tackles a Hidden Threat to Its AI Ambitions",
+      "link": "https://finance.yahoo.com/technology/ai/articles/google-tackles-hidden-threat-ai-191104322.html?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 19:11:04 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-23T20:18:53.109831+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "California Deals Alphabet's Waymo an Unexpected Blow",
+      "link": "https://finance.yahoo.com/technology/ai/articles/california-deals-alphabets-waymo-unexpected-185549342.html?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 18:55:49 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-23T20:18:53.109864+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Sector Update: Consumer Stocks Advance in Afternoon Trading",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-advance-afternoon-184528858.html?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 18:45:28 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-23T20:18:53.109892+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "The Next Big Stock Market Winner May Not Be Who You Think",
+      "link": "https://247wallst.com/investing/2026/12/23/the-next-big-stock-market-winner-may-not-be-who-you-think/?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 17:04:10 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-23T20:18:53.238274+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Is AI A Bubble? Ask Microsoft, Alphabet, Meta, Amazon",
+      "link": "https://www.trefis.com/stock/msft/articles/637962/is-ai-a-bubble-ask-microsoft-alphabet-meta-amazon/2026-12-23?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 16:50:08 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-23T20:18:53.238336+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Is A 60/40 Portfolio Still Right For Retirees?",
+      "link": "https://www.trefis.com/stock/aor/articles/638137/is-a-60-40-portfolio-still-right-for-retirees/2026-12-23?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 19:50:07 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-23T20:18:53.238367+00:00"
+    },
+    {
+      "ticker": "META",
+      "title": "Morgan Stanley ties Meta stock’s 2027 test to an AT&T bond gap",
+      "link": "https://www.thestreet.com/investing/stocks/morgan-stanley-meta-stock-2027-test-att-bond-gap?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 19:33:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-23T20:18:53.366464+00:00"
+    },
+    {
+      "ticker": "META",
+      "title": "Sector Update: Tech Stocks Mixed Wednesday Afternoon",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-mixed-wednesday-183524612.html?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 18:35:24 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-23T20:18:53.366499+00:00"
+    },
+    {
+      "ticker": "META",
+      "title": "Why Alphabet And Meta’s Cash Matters In AI Spending",
+      "link": "https://finance.yahoo.com/video/why-alphabet-meta-cash-matters-183409360.html?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 18:34:09 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-23T20:18:53.366560+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Cybercab Arrives On Its Own: Tesla Begins Personal Deliveries Of Steering-Wheel-Less Vehicle In Austin",
+      "link": "https://stocktwits.com/news-articles/markets/equity/cybercab-arrives-on-its-own-tesla-begins-personal-deliveries-of-steering-wheel-less-vehicle-in-austin/cNdKv7eRae6?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 18:39:33 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-23T20:18:53.500103+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Elon Musk’s Tesla delivers first Cybercab to private customer, hitting major milestone despite probe",
+      "link": "https://nypost.com/2026/12/23/business/elon-musks-tesla-delivers-first-cybercab-to-private-customer-in-major-milestone/?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 18:36:12 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-23T20:18:53.500151+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Musk Claims a 2 Million-Car Pace. Tesla Built 1.76 Million Over Four Quarters",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/musk-claims-2-million-car-183002281.html?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 18:30:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-23T20:18:53.500186+00:00"
+    },
+    {
+      "ticker": "AMD",
+      "title": "ASML Reportedly Lobbying Congress To Soften MATCH Act Enforcement After Chip Bill Passes",
+      "link": "https://stocktwits.com/news-articles/markets/equity/asml-reportedly-lobbying-congress-to-soften-match-act-enforcement-after-chip-bill-passes/cNdKv7SRa7G?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 18:39:51 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-23T20:18:53.656678+00:00"
+    },
+    {
+      "ticker": "AVGO",
+      "title": "Morgan Stanley sends strong signal to Broadcom stock investors",
+      "link": "https://www.thestreet.com/investing/stocks/morgan-stanley-top-semiconductor-pick-broadcom-stock-investors-jalapeno?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 19:47:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-23T20:18:53.783250+00:00"
+    },
+    {
+      "ticker": "AVGO",
+      "title": "Nvidia, Broadcom, and Micron Are Each Down Big From Their Highs. Here's the One I'd Buy for 2027.",
+      "link": "https://www.fool.com/investing/2026/12/23/nvidia-broadcom-and-micron-are-each-down-big-from-their-highs-here-s-the-one-i-d-buy-for-2027/?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 19:03:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-23T20:18:53.783300+00:00"
+    },
+    {
+      "ticker": "ORCL",
+      "title": "Jim Cramer sends blunt warning to Oracle stock bears",
+      "link": "https://www.thestreet.com/investing/stocks/jim-cramer-blunt-warning-oracle-stock-bears?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 20:13:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-23T20:18:53.901622+00:00"
+    },
+    {
+      "ticker": "NFLX",
+      "title": "Netflix Eyes Bigger Share of $99 Billion Merchandise Market",
+      "link": "https://finance.yahoo.com/media-advertising/articles/netflix-eyes-bigger-share-99-184618216.html?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 18:46:18 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-23T20:18:54.144511+00:00"
+    },
+    {
+      "ticker": "NFLX",
+      "title": "Prediction: Netflix Could Be the Next Big Stock Market Winner in 2027",
+      "link": "https://247wallst.com/investing/2026/12/23/prediction-netflix-could-be-the-next-big-stock-market-winner-in-2027/?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 18:33:43 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-23T20:18:54.144574+00:00"
+    },
+    {
+      "ticker": "INTC",
+      "title": "Is Too Much Of Your Money In Intel Stock?",
+      "link": "https://www.trefis.com/stock/intc/articles/638152/is-too-much-of-your-money-in-intel-stock/2026-12-23?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 20:00:06 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-23T20:18:54.264724+00:00"
+    },
+    {
+      "ticker": "PLTR",
+      "title": "Palantir Stock Nears a Record High. Its Next Earnings Report Could Be Crucial",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-stock-nears-record-high-183454993.html?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 18:34:54 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-23T20:18:54.518558+00:00"
+    },
+    {
+      "ticker": "SMCI",
+      "title": "Super Micro Computer Has Surged 29% in a Week, Including 5% Today. What Will It Take to Get SMCI Stock Back to $43?",
+      "link": "https://247wallst.com/investing/2026/12/23/super-micro-computer-has-surged-29-in-a-week-including-5-today-what-will-it-take-to-get-smci-stock-back-to-43/?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 19:57:13 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-23T20:18:54.638480+00:00"
+    },
+    {
+      "ticker": "SNDK",
+      "title": "Micron, SanDisk, and SK hynix Are Rebounding in Pre-Market After Export-Bill Sell-Off — Here’s Why",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/micron-sandisk-sk-hynix-rebounding-185410378.html?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 18:54:10 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-23T20:18:55.560491+00:00"
     }
   ]
 }
