@@ -1,14 +1,14 @@
 {
   "date": "2026-12-23",
-  "score": 70,
+  "score": 73,
   "label": "Bullish",
   "counts": {
-    "positive": 7,
-    "negative": 3,
-    "neutral": 9
+    "positive": 30,
+    "negative": 11,
+    "neutral": 40
   },
-  "total": 19,
-  "updated_at": "2026-12-23T09:27:39.295087+00:00",
+  "total": 81,
+  "updated_at": "2026-12-23T14:51:58.792070+00:00",
   "articles": [
     {
       "link": "https://stocktwits.com/news-articles/markets/equity/dan-ives-jensen-huang-wrong-nvidia-succession-battle-spill-into-2027/cNdKOFeRaIH?.tsrc=rss",
@@ -84,6 +84,254 @@
     },
     {
       "link": "https://www.fool.com/investing/2026/12/23/is-palantir-stock-a-buy-as-it-nears-a-record-high/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/video/the-us-china-battle-for-ai-dominance---beyond-the-chips-141329088.html?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/magnificent-7-stock-offers-most-143608249.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.proactiveinvestors.com/companies/news/1104041/spacex-reportedly-plans-250-billion-nvidia-chip-purchase-in-2027-1104041.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://247wallst.com/investing/2026/12/23/for-our-shareholders-its-gonna-turn-out-fantastic-says-jensen-huang-nvda-has-jumped-13-in-a-week-but-is-still-down-27-this-year/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.tikr.com/blog/forget-nvidia-anthropic-has-more-to-lose-from-sps-credit-rating-cut?ref=yahoofinance&tlnk=yf-261223-932wj4m6&.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://www.trefis.com/stock/aapl/articles/637925/what-could-send-apple-stock-higher/2026-12-23?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.proactiveinvestors.com/companies/news/1104032/apple-s-iphone-sales-and-ai-prospects-keep-yorkville-at-400-1104032.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/driving-bullish-outlook-apple-heading-131014784.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/23/ranking-the-best-magnificent-seven-stocks-to-buy-for-2027-here-s-my-no-2/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.tikr.com/blog/token-prices-are-going-to-go-way-up-says-ibms-ceo-that-would-rescue-microsoft-and-amazons-ai-payback?ref=yahoofinance&tlnk=yf-261223-4j9498m7&.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-ceo-warns-ai-advances-123000642.html?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://www.tikr.com/blog/microsofts-copilot-seat-growth-slowed-to-about-15-last-quarter-it-has-halted-per-dan-nathan-can-ai-payback-survive?ref=yahoofinance&tlnk=yf-261223-rw5v7crm&.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.tikr.com/blog/two-thirds-of-companies-build-ai-agents-but-only-10-percent-have-deployed-widely-sterner-says-microsoft-can-sell?ref=yahoofinance&tlnk=yf-261223-vvwjmcjg&.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/heavy-ai-capex-squeeze-amazons-132600120.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/broadcom-upgraded-ultragenyx-downgraded-wall-133157671.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/23/ranking-the-best-magnificent-seven-stocks-to-buy-for-2027-here-s-my-no-1/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/citi-bets-ai-driven-growth-140152352.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/healthcare/articles/cosmos-health-granted-amazon-u-142500076.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://247wallst.com/investing/2026/12/23/after-selling-amazon-stock-this-congressman-bought-anthropic-and-spacex/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/amazon-vs-walmart-holiday-margins-133915496.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.tikr.com/blog/peter-thiel-seth-klarman-and-another-famous-investor-each-have-14-or-more-of-their-stock-portfolios-in-amazon?ref=yahoofinance&tlnk=yf-261223-rj239359&.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/article/google-meta-and-tesla-are-market-leaders-again-and-dan-niles-says-investors-may-have-to-chase-the-rally-093000177.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.tikr.com/blog/meta-is-near-its-high-keybanc-sees-another-22?ref=yahoofinance&tlnk=yf-261223-fjr67c3m&.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.tikr.com/blog/metas-muse-is-rate-limited-literally-on-cost-to-serve-cheaper-chips-would-speed-metas-payoff?ref=yahoofinance&tlnk=yf-261223-42pv2jrh&.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://www.tikr.com/blog/meta-just-gained-11-in-a-week-as-ai-stocks-bounced-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261223-7qgm6c24&.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://247wallst.com/investing/2026/12/23/dan-ives-raises-his-spacex-stock-price-target-to-250-and-still-expects-a-tesla-merger-in-2027/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64399707/tesla-q4-deliveries-500000?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/bad-news-tesla-stock-investors-125902091.html?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/panmnesia-collaborates-amd-advance-cxl-140000427.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.trefis.com/stock/amd/articles/638089/why-is-amd-stock-falling/2026-12-23?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/ai-chip-stocks-shed-half-123526555.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/articles/nvidia-amd-lead-chip-stocks-111041472.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.tikr.com/blog/amd-slides-again-as-congress-passes-chip-export-curbs-mizuho-still-sees-30-upside?ref=yahoofinance&tlnk=yf-261223-gmrvrrgm&.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://247wallst.com/investing/2026/12/23/broadcom-vs-intel-at-what-multiple-does-the-ai-hardware-trade-flip/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://247wallst.com/investing/2026/12/23/forget-nvidia-this-stock-could-surprise-investors-in-2027/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/erste-upgrades-broadcom-spacex-inditex-120750584.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-sends-strong-signal-112045160.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.tikr.com/blog/three-semis-drive-about-40-of-earnings-growth-next-year-per-bryn-talkington-micron-nvidia-and-broadcom-cant-slip?ref=yahoofinance&tlnk=yf-261223-pg692282&.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/healthcare/articles/global-pharma-4-0-market-143800449.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64400529/trendforce-oracle-ai-server-forecast?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/oracle-targets-30-billion-cash-112021070.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.tikr.com/blog/jim-cramer-oracle-needs-no-new-financing-through-fiscal-2030-its-bond-bears-have-a-problem?ref=yahoofinance&tlnk=yf-261223-cmpm2276&.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://www.tikr.com/blog/the-houses-gpu-rental-curbs-are-bad-news-for-oracle-heres-the-number-that-matters?ref=yahoofinance&tlnk=yf-261223-fj6759x3&.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/disney-vs-netflix-streaming-stock-133800309.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://247wallst.com/investing/2026/12/23/intels-58-slide-vs-rocket-labs-3-57b-backlog-heres-which-turnaround-breaks-first-in-2027/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://247wallst.com/investing/2026/12/23/intel-is-down-22-from-highs-why-2027-changes-the-math/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://247wallst.com/investing/2026/12/23/buy-intel-at-57-3-tranche-plan-from-53-to-75-after-a-60-slide/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.tikr.com/blog/softbank-has-64-of-its-13f-stock-portfolio-in-intel-intel-stock-has-dropped-51-since-sept-30?ref=yahoofinance&tlnk=yf-261223-vfjwm3rj&.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-dumps-nearly-8-134107496.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.tikr.com/blog/palantir-soars-16-in-a-week-as-jpmorgan-picks-it-for-2027-michael-burry-calls-its-valuation-laughable-whos-right?ref=yahoofinance&tlnk=yf-261223-gxw986mp&.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/23/1-monster-artificial-intelligence-ai-stock-to-buy-hand-over-fist-before-it-soars-21-according-to-dan-ives/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://stocktwits.com/news-articles/markets/equity/stock-futures-mixed-ahead-of-key-inflation-data-nvda-pltr-ant-csco-in-focus/cNdKle0Raef?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://stocktwits.com/news-articles/markets/equity/pltr-stock-nears-record-high-palantir-s-european-ai-ambitions-reportedly-face-a-trust-test/cNdKKKBRaee?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.trefis.com/stock/smci/articles/637900/is-super-micro-computer-stock-a-buy-right-now/2026-12-23?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://247wallst.com/investing/2026/12/23/taiwan-semiconductor-is-down-25-over-3-months-heres-why-this-wall-street-team-predicts-190-gains-from-here/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/articles/ondas-secures-approximately-60-million-133000923.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://stocktwits.com/news-articles/markets/equity/drone-stocks-in-2026-how-ondas-redwire-and-aerovironment-stacked-up-against-defense/cNdK1ecRae9?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://247wallst.com/investing/2026/12/23/sandisks-contracts-nearly-match-its-market-cap-as-sndk-stock-is-down-70/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.trefis.com/stock/sndk/articles/638075/why-is-sandisk-stock-falling/2026-12-23?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://247wallst.com/investing/2026/12/23/id-still-rather-own-micron-says-jim-cramer-mu-stock-has-soared-168-this-year-and-its-ai-memory-is-already-sold-out-for-2027/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://247wallst.com/investing/2026/12/23/two-memory-cycles-one-verdict-owning-micron-or-sandisk-into-q2-2027/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/micron-vs-sandisk-memory-stock-130700953.html?.tsrc=rss",
       "sentiment": "neutral"
     }
   ]
