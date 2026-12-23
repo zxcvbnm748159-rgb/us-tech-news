@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
   "window_days": 7,
-  "source_count": 1161,
+  "source_count": 1175,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 186,
+      "count": 190,
       "kind": "ticker"
     },
     {
@@ -18,7 +18,7 @@
       "search_terms": [
         "GOOGL"
       ],
-      "count": 117,
+      "count": 119,
       "kind": "ticker"
     },
     {
@@ -27,7 +27,7 @@
       "search_terms": [
         "TSLA"
       ],
-      "count": 84,
+      "count": 86,
       "kind": "ticker"
     },
     {
@@ -36,7 +36,7 @@
       "search_terms": [
         "AMZN"
       ],
-      "count": 81,
+      "count": 82,
       "kind": "ticker"
     },
     {
@@ -85,6 +85,18 @@
       "kind": "ticker"
     },
     {
+      "label": "AI Chip",
+      "query": "AI Chip",
+      "search_terms": [
+        "AI chip",
+        "GPU",
+        "accelerator",
+        "semiconductor"
+      ],
+      "count": 51,
+      "kind": "topic"
+    },
+    {
       "label": "META",
       "query": "META",
       "search_terms": [
@@ -101,21 +113,9 @@
       ],
       "count": 50,
       "kind": "ticker"
-    },
-    {
-      "label": "AI Chip",
-      "query": "AI Chip",
-      "search_terms": [
-        "AI chip",
-        "GPU",
-        "accelerator",
-        "semiconductor"
-      ],
-      "count": 49,
-      "kind": "topic"
     }
   ],
-  "updated_at": "2026-12-23T07:11:44.102299+00:00",
+  "updated_at": "2026-12-23T09:27:39.328166+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -16370,6 +16370,202 @@
       "sentiment": "neutral",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-12-23T07:11:44.071112+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Nvidia’s Jensen Huang Just Pledged to Do This in the New Year. Here’s What It Could Mean for the Stock Price.",
+      "link": "https://www.fool.com/investing/2026/12/23/nvidia-s-jensen-huang-just-pledged-to-do-this-in-the-new-year-here-s-what-it-could-mean-for-the-stock-price/?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 09:10:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-23T09:27:35.531629+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Mohamed El-Erian Warns Dip Buyers Heading Into 2027 — Says Investors Can’t Count On Trump Or The Fed",
+      "link": "https://stocktwits.com/news-articles/markets/equity/mohamed-el-erian-dip-buyers-2027-investors-cant-count-on-trump-or-fed/cNdKLgARaeP?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 08:07:36 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-23T09:27:35.531712+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Baird Leaves NVDA, MU Off 2027 Top Picks, Keeps GFS, STX, Says Report — Nvidia Chips In Iranian Drones Spark Debate",
+      "link": "https://stocktwits.com/news-articles/markets/equity/baird-leaves-nvda-mu-off-2027-top-picks-keeps-gfs-stx-says-report-nvidia-chips-in-iranian-drones-spark-debate/cNdKWofRaec?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 07:42:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-23T09:27:35.531810+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Nvidia Co-Designed a 72-GPU Server for SpaceX Satellites. Here’s What That Means for the Chipmaker's Investors.",
+      "link": "https://www.fool.com/investing/2026/12/23/nvidia-co-designed-a-72-gpu-server-for-spacex-satellites-here-s-what-that-means-for-the-chipmaker-s-investors/?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 07:40:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-23T09:27:35.531848+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Phrasly Relaunches Human Auto Typer Chrome Extension with AI Humanizer and AI Detector",
+      "link": "https://finance.yahoo.com/technology/ai/articles/phrasly-relaunches-human-auto-typer-075000039.html?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 07:50:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-23T09:27:36.027736+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Anthropic and OpenAI “Don’t Have the Balance Sheets to Withstand a Price War,” per Steve Eisman. That’s Great News for Alphabet",
+      "link": "https://www.tikr.com/blog/anthropic-and-openai-dont-have-the-balance-sheets-to-withstand-a-price-war-per-steve-eisman-thats-great-news-for-alphabet?ref=yahoofinance&tlnk=yf-261223-2gj6h2wf&.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 04:52:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-23T09:27:36.027832+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "X Energy (XE) Could Be 35% Undervalued Following Amazon And Vistra Beaver Valley Plan",
+      "link": "https://finance.yahoo.com/energy/articles/x-energy-xe-could-35-080739083.html?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 08:07:39 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-23T09:27:36.191788+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "The Zacks Analyst Blog Highlights Tesla, J&J XPeng and Li Auto",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-tesla-072600547.html?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 07:26:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-23T09:27:36.529191+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Piper Sandler Raises Its Tesla Target to $490. Is It Still Too Low?",
+      "link": "https://www.tikr.com/blog/piper-sandler-raises-its-tesla-target-to-490-is-it-still-too-low?ref=yahoofinance&tlnk=yf-261223-xp2wjffm&.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 04:37:39 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-23T09:27:36.529263+00:00"
+    },
+    {
+      "ticker": "CRM",
+      "title": "CRM Stock Heads For Worst Year Since 2022 But Exec Sees ‘Once-In-A-Lifetime’ Opportunity In Defense",
+      "link": "https://stocktwits.com/news-articles/markets/equity/crm-stock-salesforce-ai-boom-lifetime-opportunity-defense-sovereign-ai-military-logistics/cNdKX09RaIz?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 06:56:41 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-23T09:27:37.245611+00:00"
+    },
+    {
+      "ticker": "NFLX",
+      "title": "Netflix Stock Has Lost About a Third of Its Value in 2026. Here's Where I Think It Finishes 2027.",
+      "link": "https://www.fool.com/investing/2026/12/23/netflix-stock-has-lost-about-a-third-of-its-value-in-2026-here-s-where-i-think-it-finishes-2027/?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 09:07:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-23T09:27:37.410210+00:00"
+    },
+    {
+      "ticker": "INTC",
+      "title": "Prosus shares rise after Tencent jumps on report of Intel AI chip commitments",
+      "link": "https://finance.yahoo.com/technology/ai/articles/prosus-shares-rise-tencent-jumps-090817123.html?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 09:08:17 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-23T09:27:37.579106+00:00"
+    },
+    {
+      "ticker": "PLTR",
+      "title": "The Zacks Analyst Blog Highlights JPMorgan, Palantir, Caterpillar, Kingsway and ImmuCell",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-jpmorgan-073900321.html?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 07:39:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-23T09:27:37.915637+00:00"
+    },
+    {
+      "ticker": "PLTR",
+      "title": "Is Palantir Stock a Buy as It Nears a Record High?",
+      "link": "https://www.fool.com/investing/2026/12/23/is-palantir-stock-a-buy-as-it-nears-a-record-high/?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 07:05:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-23T09:27:37.915676+00:00"
     }
   ]
 }
