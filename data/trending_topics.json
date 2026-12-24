@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
   "window_days": 7,
-  "source_count": 1259,
+  "source_count": 1279,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 189,
+      "count": 194,
       "kind": "ticker"
     },
     {
@@ -18,7 +18,7 @@
       "search_terms": [
         "GOOGL"
       ],
-      "count": 117,
+      "count": 119,
       "kind": "ticker"
     },
     {
@@ -36,7 +36,7 @@
       "search_terms": [
         "AMZN"
       ],
-      "count": 92,
+      "count": 93,
       "kind": "ticker"
     },
     {
@@ -45,7 +45,7 @@
       "search_terms": [
         "AAPL"
       ],
-      "count": 83,
+      "count": 84,
       "kind": "ticker"
     },
     {
@@ -63,16 +63,7 @@
       "search_terms": [
         "ORCL"
       ],
-      "count": 68,
-      "kind": "ticker"
-    },
-    {
-      "label": "SNDK",
-      "query": "SNDK",
-      "search_terms": [
-        "SNDK"
-      ],
-      "count": 64,
+      "count": 70,
       "kind": "ticker"
     },
     {
@@ -84,8 +75,17 @@
         "accelerator",
         "semiconductor"
       ],
-      "count": 62,
+      "count": 65,
       "kind": "topic"
+    },
+    {
+      "label": "SNDK",
+      "query": "SNDK",
+      "search_terms": [
+        "SNDK"
+      ],
+      "count": 64,
+      "kind": "ticker"
     },
     {
       "label": "AVGO",
@@ -93,7 +93,7 @@
       "search_terms": [
         "AVGO"
       ],
-      "count": 60,
+      "count": 61,
       "kind": "ticker"
     },
     {
@@ -115,7 +115,7 @@
       "kind": "ticker"
     }
   ],
-  "updated_at": "2026-12-24T18:11:29.671438+00:00",
+  "updated_at": "2026-12-24T20:05:07.209573+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -17742,6 +17742,286 @@
       "sentiment": "negative",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-12-24T18:11:29.630596+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Investors shouldn't obsess over CEOs. Look at Nvidia and American Express.",
+      "link": "https://finance.yahoo.com/video/investors-shouldnt-obsess-over-ceos-look-at-nvidia-and-american-express-183727717.html?.tsrc=rss",
+      "published": "Thu, 24 Dec 2026 18:37:27 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-24T20:05:05.226979+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Will Nvidia be able to hold on to its growth narrative in 2027?",
+      "link": "https://finance.yahoo.com/video/will-nvidia-be-able-to-hold-on-to-its-growth-narrative-in-2027-183540930.html?.tsrc=rss",
+      "published": "Thu, 24 Dec 2026 18:35:40 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-24T20:05:05.227049+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Trump says he'll sign sweeping AI chips export bill: Report",
+      "link": "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html?.tsrc=rss",
+      "published": "Thu, 24 Dec 2026 18:33:42 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-24T20:05:05.227077+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Trump says he will sign the chip export bill. Will that reveal more Nvidias?",
+      "link": "https://finance.yahoo.com/video/trump-says-he-will-sign-the-chip-export-bill-will-that-reveal-more-nvidias-182918658.html?.tsrc=rss",
+      "published": "Thu, 24 Dec 2026 18:29:18 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-24T20:05:05.227101+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Warren Buffett Wanted 90% of His Wife's Inheritance in an S&P 500 Index Fund. Here's Why.",
+      "link": "https://www.fool.com/investing/2026/12/24/warren-buffett-wanted-90-of-his-wifes-inheritance-in-an-s-and-p-500-index-fund-heres-why/?.tsrc=rss",
+      "published": "Thu, 24 Dec 2026 19:35:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-24T20:05:05.227131+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Apple reclaims title as most valuable company, re-approaches $5T",
+      "link": "https://finance.yahoo.com/video/apple-reclaims-title-as-most-valuable-company-re-approaches-5t-182443138.html?.tsrc=rss",
+      "published": "Thu, 24 Dec 2026 18:24:43 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-24T20:05:05.309664+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Palantir Stock Hinges On Contracts, Not Sales Growth",
+      "link": "https://www.trefis.com/stock/pltr/articles/638434/palantir-stock-hinges-on-contracts-not-sales-growth/2026-12-24?.tsrc=rss",
+      "published": "Thu, 24 Dec 2026 19:45:15 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-24T20:05:05.470520+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now",
+      "link": "https://www.fool.com/investing/2026/12/24/not-nvidia-alphabet-why-micron-cheapest-artificial-intelligence-ai-chip-stock-right-now/?.tsrc=rss",
+      "published": "Thu, 24 Dec 2026 19:05:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-24T20:05:05.470583+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "If You Invest $1,000 in Amazon Stock Right Now, Here's What It Could Be Worth in 2036.",
+      "link": "https://www.fool.com/investing/2026/12/24/if-you-invest-usd1-000-in-amazon-stock-right-now-here-s-what-it-could-be-worth-in-2036/?.tsrc=rss",
+      "published": "Thu, 24 Dec 2026 18:39:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-24T20:05:05.548511+00:00"
+    },
+    {
+      "ticker": "AVGO",
+      "title": "Michael Burry Is Loading Up on Broadcom, “a Natural Winner as Nvidia’s Reign Fades.” Is He Right?",
+      "link": "https://www.tikr.com/blog/michael-burry-is-loading-up-on-broadcom-a-natural-winner-as-nvidias-reign-fades-is-he-right?ref=yahoofinance&tlnk=yf-261224-5cvvcmg7&.tsrc=rss",
+      "published": "Thu, 24 Dec 2026 17:20:14 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-24T20:05:05.879818+00:00"
+    },
+    {
+      "ticker": "ORCL",
+      "title": "Oracle Stock Rises With $638 Billion in Contracts. When Does the Cash Arrive?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/oracle-stock-rises-638-billion-191745607.html?.tsrc=rss",
+      "published": "Thu, 24 Dec 2026 19:17:45 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-24T20:05:05.966088+00:00"
+    },
+    {
+      "ticker": "ORCL",
+      "title": "Will Oracle Stock Recover After Losing Half Its Value?",
+      "link": "https://www.trefis.com/stock/orcl/articles/638423/will-oracle-stock-recover-after-losing-half-its-value/2026-12-24?.tsrc=rss",
+      "published": "Thu, 24 Dec 2026 18:05:04 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-24T20:05:05.966156+00:00"
+    },
+    {
+      "ticker": "CRM",
+      "title": "Blancato Reverses His Salesforce Pick Over Software Disruption Fears",
+      "link": "https://finance.yahoo.com/video/blancato-reverses-salesforce-pick-over-183814610.html?.tsrc=rss",
+      "published": "Thu, 24 Dec 2026 18:38:14 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-24T20:05:06.048744+00:00"
+    },
+    {
+      "ticker": "INTC",
+      "title": "Intel Has Up to $22 Billion in AI Chip Commitments. Can It Deliver?",
+      "link": "https://finance.yahoo.com/technology/ai/articles/intel-22-billion-ai-chip-191748293.html?.tsrc=rss",
+      "published": "Thu, 24 Dec 2026 19:17:48 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-24T20:05:06.270167+00:00"
+    },
+    {
+      "ticker": "PLTR",
+      "title": "Stanley Druckenmiller Dumped Palantir Stock Earlier in the Artificial Intelligence (AI) Revolution. Here's Why He Just Bought It Back.",
+      "link": "https://www.fool.com/investing/2026/12/24/stanley-druckenmiller-dumped-palantir-stock-earlier-in-the-artificial-intelligence-ai-revolution-here-s-why-he-just-bought-it-back/?.tsrc=rss",
+      "published": "Thu, 24 Dec 2026 18:20:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-24T20:05:06.459735+00:00"
+    },
+    {
+      "ticker": "PLTR",
+      "title": "JPMorgan Calls Palantir a Top 2027 Pick While Michael Burry Shorts It. My Take on Whether You Should Buy PLTR Stock Now",
+      "link": "https://www.barchart.com/story/news/9427015/jpmorgan-calls-palantir-a-top-2027-pick-while-michael-burry-shorts-it-my-take-on-whether-you-should-buy-pltr-stock-now?.tsrc=rss",
+      "published": "Thu, 24 Dec 2026 13:15:16 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-24T20:05:06.459816+00:00"
+    },
+    {
+      "ticker": "SMCI",
+      "title": "Forget Nvidia: Super Micro Has More Riding on SpaceX’s $250 Billion Chip Plan",
+      "link": "https://www.tikr.com/blog/forget-nvidia-super-micro-has-more-riding-on-spacexs-250-billion-chip-plan?ref=yahoofinance&tlnk=yf-261224-qjj4cm72&.tsrc=rss",
+      "published": "Thu, 24 Dec 2026 18:06:23 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-24T20:05:06.550652+00:00"
+    },
+    {
+      "ticker": "TSM",
+      "title": "Cathie Wood Buys $9 Million of TSMC Stock Ahead of a Big December",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-buys-9-million-191800242.html?.tsrc=rss",
+      "published": "Thu, 24 Dec 2026 19:18:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-24T20:05:06.824570+00:00"
+    },
+    {
+      "ticker": "TSM",
+      "title": "Taiwan Semiconductor Manufacturing (TSMC) Just Posted Another Monster Month of Sales. Here's What It Says About 2027.",
+      "link": "https://www.fool.com/investing/2026/12/24/taiwan-semiconductor-manufacturing-tsmc-just-posted-another-monster-month-of-sales-here-s-what-it-says-about-2027/?.tsrc=rss",
+      "published": "Thu, 24 Dec 2026 18:05:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-24T20:05:06.824615+00:00"
+    },
+    {
+      "ticker": "QUCY",
+      "title": "Excite Emerges From Stealth With a Bold Vision to Redefine AI and Quantum Technology",
+      "link": "https://finance.yahoo.com/technology/ai/articles/excite-emerges-stealth-bold-vision-193600826.html?.tsrc=rss",
+      "published": "Thu, 24 Dec 2026 19:36:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-24T20:05:07.000614+00:00"
     }
   ]
 }
