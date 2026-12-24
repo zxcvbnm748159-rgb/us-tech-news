@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
   "window_days": 7,
-  "source_count": 1132,
+  "source_count": 1146,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 174,
+      "count": 179,
       "kind": "ticker"
     },
     {
@@ -18,7 +18,7 @@
       "search_terms": [
         "GOOGL"
       ],
-      "count": 107,
+      "count": 109,
       "kind": "ticker"
     },
     {
@@ -45,7 +45,7 @@
       "search_terms": [
         "MSFT"
       ],
-      "count": 75,
+      "count": 76,
       "kind": "ticker"
     },
     {
@@ -54,7 +54,7 @@
       "search_terms": [
         "AAPL"
       ],
-      "count": 72,
+      "count": 73,
       "kind": "ticker"
     },
     {
@@ -84,7 +84,7 @@
         "accelerator",
         "semiconductor"
       ],
-      "count": 54,
+      "count": 55,
       "kind": "topic"
     },
     {
@@ -93,7 +93,7 @@
       "search_terms": [
         "META"
       ],
-      "count": 52,
+      "count": 53,
       "kind": "ticker"
     },
     {
@@ -102,7 +102,7 @@
       "search_terms": [
         "AMD"
       ],
-      "count": 51,
+      "count": 52,
       "kind": "ticker"
     },
     {
@@ -111,11 +111,11 @@
       "search_terms": [
         "AVGO"
       ],
-      "count": 50,
+      "count": 51,
       "kind": "ticker"
     }
   ],
-  "updated_at": "2026-12-24T06:43:09.913643+00:00",
+  "updated_at": "2026-12-24T09:44:58.315592+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -15964,6 +15964,202 @@
       "sentiment": "neutral",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-12-24T06:43:09.891149+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Nvidia’s Next Big Catalyst Has Arrived, Making the Stock a No-Brainer Buy Right Now",
+      "link": "https://www.fool.com/investing/2026/12/24/nvidia-s-next-big-catalyst-has-arrived-making-the-stock-a-no-brainer-buy-right-now/?.tsrc=rss",
+      "published": "Thu, 24 Dec 2026 09:26:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-24T09:44:56.476164+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "S&P 500 At 8,000 In Early 2027? Fund Manager Names NVDA, AVGO, AMZN Among Top Picks",
+      "link": "https://stocktwits.com/news-articles/markets/equity/sp500-8000-2027-outlook-dryden-pence-ai-stock-picks-nvda-avgo-amzn/cNdk8WLRa7x?.tsrc=rss",
+      "published": "Thu, 24 Dec 2026 09:17:50 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-24T09:44:56.476246+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Is the Stock Market Overvalued Heading Into 2027? Here's What the Data Suggests.",
+      "link": "https://www.fool.com/investing/2026/12/24/stock-market-overvalued-heading-in-2027-what-data-suggests/?.tsrc=rss",
+      "published": "Thu, 24 Dec 2026 09:15:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-24T09:44:56.476273+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Trump warns China chip curbs bill risks trade war",
+      "link": "http://www.intellinews.com/trump-warns-china-chip-curbs-bill-risks-trade-war/?.tsrc=rss",
+      "published": "Thu, 24 Dec 2026 08:51:23 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-24T09:44:56.476325+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "‘Excited To Join Them And Support 10 Times More Open Source AI’ — Hugging Face CEO Says Nvidia Buyout On Track",
+      "link": "https://stocktwits.com/news-articles/markets/equity/excited-to-join-them-and-support-10-times-more-open-source-ai-hugging-face-ceo-says-nvidia-buyout-on-track/cNdknZWRa7D?.tsrc=rss",
+      "published": "Thu, 24 Dec 2026 08:48:04 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-24T09:44:56.476394+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Former Wall Street Analyst's ONYX Develops Software to Simplify Social Media Content Creation for Businesses",
+      "link": "https://finance.yahoo.com/small-business/articles/former-wall-street-analysts-onyx-071700648.html?.tsrc=rss",
+      "published": "Thu, 24 Dec 2026 07:17:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-24T09:44:56.556382+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "OpenAI Resumes Use of Experimental AI Model That Created Virtual Wedding, Created Poetry",
+      "link": "https://finance.yahoo.com/technology/ai/articles/openai-resumes-experimental-ai-model-090424247.html?.tsrc=rss",
+      "published": "Thu, 24 Dec 2026 09:04:24 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-24T09:44:56.639028+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Anthropic’s Claude Opus 5.6 Takes First Place on the DualEntry Accounting AI Benchmark, Overtaking Google’s Gemini Models",
+      "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-claude-opus-5-6-091100971.html?.tsrc=rss",
+      "published": "Thu, 24 Dec 2026 09:11:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-24T09:44:56.718233+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "1 Number Tells Me Alphabet's Stock Has Never Been This Cheap Before. But There's a Catch.",
+      "link": "https://www.fool.com/investing/2026/12/24/1-number-tells-me-alphabets-stock-has-never-been-this-cheap-before-but-there-s-a-catch/?.tsrc=rss",
+      "published": "Thu, 24 Dec 2026 06:49:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-24T09:44:56.718290+00:00"
+    },
+    {
+      "ticker": "META",
+      "title": "'People Spy on One Another': Meta Faces Potential Ban on Smart Glasses in the Netherlands",
+      "link": "https://finance.yahoo.com/technology/ai/articles/people-spy-one-another-meta-062447325.html?.tsrc=rss",
+      "published": "Thu, 24 Dec 2026 06:24:47 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-24T09:44:56.881824+00:00"
+    },
+    {
+      "ticker": "AMD",
+      "title": "AMD Stock And 2 AI Chip Names Facing Tariff And Supply Pressure",
+      "link": "https://finance.yahoo.com/technology/ai/articles/amd-stock-2-ai-chip-081153627.html?.tsrc=rss",
+      "published": "Thu, 24 Dec 2026 08:11:53 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-24T09:44:57.033864+00:00"
+    },
+    {
+      "ticker": "AVGO",
+      "title": "Here's the Broadcom Stock Price I Expect in 2 Years",
+      "link": "https://www.fool.com/investing/2026/12/24/here-s-the-broadcom-stock-price-i-expect-in-2-years/?.tsrc=rss",
+      "published": "Thu, 24 Dec 2026 09:02:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-24T09:44:57.109911+00:00"
+    },
+    {
+      "ticker": "NFLX",
+      "title": "4 Reasons Netflix Could Be a Big Winner in 2027",
+      "link": "https://www.fool.com/investing/2026/12/24/4-reasons-netflix-could-be-a-big-winner-in-2027/?.tsrc=rss",
+      "published": "Thu, 24 Dec 2026 06:49:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-24T09:44:57.364151+00:00"
+    },
+    {
+      "ticker": "IBM",
+      "title": "IBM, PANW And Anthropic’s Enterprise Rivals: The 2027 Tech Trades This Strategist Is Watching",
+      "link": "https://stocktwits.com/news-articles/markets/equity/ibm-panw-and-anthropic--enterprise-rivals-2027-tech-trades-strategist-is-watching/cNdkmsCRa78?.tsrc=rss",
+      "published": "Thu, 24 Dec 2026 07:02:08 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-24T09:44:57.789942+00:00"
     }
   ]
 }
