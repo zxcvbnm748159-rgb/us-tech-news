@@ -1,14 +1,14 @@
 {
   "date": "2026-12-23",
-  "score": 73,
+  "score": 72,
   "label": "Bullish",
   "counts": {
     "positive": 78,
-    "negative": 29,
-    "neutral": 105
+    "negative": 30,
+    "neutral": 106
   },
-  "total": 212,
-  "updated_at": "2026-12-24T00:34:08.949108+00:00",
+  "total": 214,
+  "updated_at": "2026-12-24T01:03:22.342282+00:00",
   "articles": [
     {
       "link": "https://stocktwits.com/news-articles/markets/equity/dan-ives-jensen-huang-wrong-nvidia-succession-battle-spill-into-2027/cNdKOFeRaIH?.tsrc=rss",
@@ -857,6 +857,14 @@
     {
       "link": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sndk-gets-remarkable-194-213146359.html?.tsrc=rss",
       "sentiment": "positive"
+    },
+    {
+      "link": "https://beincrypto.com/nvidia-stock-taiwan-market-sell-off-2027/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://www.barchart.com/story/news/9417003/unusual-put-option-activity-in-microsoft-ahead-of-earnings-next-month-is-msft-too-cheap-here?.tsrc=rss",
+      "sentiment": "neutral"
     }
   ]
 }

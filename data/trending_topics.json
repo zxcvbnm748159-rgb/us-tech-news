@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
   "window_days": 7,
-  "source_count": 1368,
+  "source_count": 1370,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 210,
+      "count": 211,
       "kind": "ticker"
     },
     {
@@ -54,7 +54,7 @@
       "search_terms": [
         "MSFT"
       ],
-      "count": 87,
+      "count": 88,
       "kind": "ticker"
     },
     {
@@ -115,7 +115,7 @@
       "kind": "topic"
     }
   ],
-  "updated_at": "2026-12-24T00:34:08.992607+00:00",
+  "updated_at": "2026-12-24T01:03:22.364922+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -19268,6 +19268,34 @@
       "sentiment": "positive",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-12-24T00:34:08.948474+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Taiwan’s Worst December in 26 Years Could Signal Trouble for Nvidia",
+      "link": "https://beincrypto.com/nvidia-stock-taiwan-market-sell-off-2027/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "published": "Thu, 24 Dec 2026 00:31:33 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-24T01:03:20.475159+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Unusual Put Option Activity in Microsoft Ahead of Earnings Next Month - Is MSFT Too Cheap Here?",
+      "link": "https://www.barchart.com/story/news/9417003/unusual-put-option-activity-in-microsoft-ahead-of-earnings-next-month-is-msft-too-cheap-here?.tsrc=rss",
+      "published": "Wed, 23 Dec 2026 18:30:03 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-24T01:03:20.632940+00:00"
     }
   ]
 }
