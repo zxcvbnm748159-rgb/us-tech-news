@@ -1,7 +1,7 @@
 {
   "date": "2026-12-25",
   "window_days": 7,
-  "source_count": 1065,
+  "source_count": 1085,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 176,
+      "count": 181,
       "kind": "ticker"
     },
     {
@@ -18,7 +18,7 @@
       "search_terms": [
         "GOOGL"
       ],
-      "count": 104,
+      "count": 106,
       "kind": "ticker"
     },
     {
@@ -27,7 +27,7 @@
       "search_terms": [
         "TSLA"
       ],
-      "count": 83,
+      "count": 84,
       "kind": "ticker"
     },
     {
@@ -45,7 +45,7 @@
       "search_terms": [
         "AAPL"
       ],
-      "count": 68,
+      "count": 71,
       "kind": "ticker"
     },
     {
@@ -54,7 +54,7 @@
       "search_terms": [
         "MSFT"
       ],
-      "count": 66,
+      "count": 68,
       "kind": "ticker"
     },
     {
@@ -66,8 +66,26 @@
         "accelerator",
         "semiconductor"
       ],
-      "count": 58,
+      "count": 59,
       "kind": "topic"
+    },
+    {
+      "label": "ORCL",
+      "query": "ORCL",
+      "search_terms": [
+        "ORCL"
+      ],
+      "count": 53,
+      "kind": "ticker"
+    },
+    {
+      "label": "SNDK",
+      "query": "SNDK",
+      "search_terms": [
+        "SNDK"
+      ],
+      "count": 52,
+      "kind": "ticker"
     },
     {
       "label": "AVGO",
@@ -79,30 +97,12 @@
       "kind": "ticker"
     },
     {
-      "label": "ORCL",
-      "query": "ORCL",
-      "search_terms": [
-        "ORCL"
-      ],
-      "count": 51,
-      "kind": "ticker"
-    },
-    {
-      "label": "SNDK",
-      "query": "SNDK",
-      "search_terms": [
-        "SNDK"
-      ],
-      "count": 51,
-      "kind": "ticker"
-    },
-    {
       "label": "AMD",
       "query": "AMD",
       "search_terms": [
         "AMD"
       ],
-      "count": 48,
+      "count": 49,
       "kind": "ticker"
     },
     {
@@ -115,7 +115,7 @@
       "kind": "ticker"
     }
   ],
-  "updated_at": "2026-12-25T09:47:02.881156+00:00",
+  "updated_at": "2026-12-25T12:49:44.158419+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -15026,6 +15026,286 @@
       "sentiment": "neutral",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-12-25T09:47:01.524182+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "AMD vs. Nvidia: 1 Metric Shows the Better Buy for 2027",
+      "link": "https://www.fool.com/investing/2026/12/25/amd-vs-nvidia-1-metric-shows-the-better-buy-for-2027/?.tsrc=rss",
+      "published": "Fri, 25 Dec 2026 12:37:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-25T12:49:40.265440+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher",
+      "link": "https://www.fool.com/investing/2026/12/25/1-unstoppable-cryptocurrency-to-buy-before-it-soars-even-higher/?.tsrc=rss",
+      "published": "Fri, 25 Dec 2026 12:20:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-25T12:49:40.265500+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "“I’m Going to Sign It”: Trump Folds on the China Chip Bill He Said Was Crashing Chip Stocks",
+      "link": "https://247wallst.com/investing/2026/12/25/im-going-to-sign-it-trump-folds-on-the-china-chip-bill-he-said-was-crashing-chip-stocks/?.tsrc=rss",
+      "published": "Fri, 25 Dec 2026 12:17:15 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-25T12:49:40.265547+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Tech Tops 40% of the Market, Craig Johnson Says. That’s “Only Happened One Other Time.” Nvidia and Apple Should Worry",
+      "link": "https://www.tikr.com/blog/tech-tops-40-of-the-market-craig-johnson-says-thats-only-happened-one-other-time-nvidia-and-apple-should-worry?ref=yahoofinance&tlnk=yf-261225-4g248pfc&.tsrc=rss",
+      "published": "Fri, 25 Dec 2026 12:07:05 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-25T12:49:40.265625+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "AI Chips Today - Nvidia Shifts Payment Terms Amid Financial Scrutiny",
+      "link": "https://finance.yahoo.com/technology/ai/articles/ai-chips-today-nvidia-shifts-113715784.html?.tsrc=rss",
+      "published": "Fri, 25 Dec 2026 11:37:15 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-25T12:49:40.265658+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Apple Could “Become the Kings of Local AI,” Says Hugging Face’s CEO. That’s Why It Can Skip the Capex Race",
+      "link": "https://www.tikr.com/blog/apple-could-become-the-kings-of-local-ai-says-hugging-faces-ceo-thats-why-it-can-skip-the-capex-race?ref=yahoofinance&tlnk=yf-261225-mjhcp799&.tsrc=rss",
+      "published": "Fri, 25 Dec 2026 12:06:18 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-25T12:49:40.467709+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",
+      "link": "https://www.ibtimes.com/savings-account-outperformed-bitcoin-gold-nvidia-2026-3811217?.tsrc=rss",
+      "published": "Fri, 25 Dec 2026 11:11:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-25T12:49:40.467769+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Michael Burry Is Now Short Costco and Apple. Wall Street’s Safest Stocks Have a Valuation Problem",
+      "link": "https://www.tikr.com/blog/michael-burry-is-now-short-costco-and-apple-wall-streets-safest-stocks-have-a-valuation-problem?ref=yahoofinance&tlnk=yf-261225-gr9m6j97&.tsrc=rss",
+      "published": "Fri, 25 Dec 2026 10:02:50 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-25T12:49:40.467851+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Big Tech Nearly Doubled Its Capital Spending In 2026. Was The AI Gold Rush Worth It?",
+      "link": "https://www.ibtimes.com/big-tech-ai-spending-free-cash-flow-decline-3811203?.tsrc=rss",
+      "published": "Fri, 25 Dec 2026 12:32:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-25T12:49:40.613314+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Opinion: OpenAI May “Have to Accept the Valuation of $700 Billion” Instead of $1.25 Trillion. Microsoft’s Stake Shrinks With It",
+      "link": "https://www.tikr.com/blog/opinion-openai-may-have-to-accept-the-valuation-of-700-billion-instead-of-1-25-trillion-microsofts-stake-shrinks-with-it?ref=yahoofinance&tlnk=yf-261225-2p3q2vrc&.tsrc=rss",
+      "published": "Fri, 25 Dec 2026 12:18:28 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-25T12:49:40.613401+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "AI’s Build-Out Reaches “at Least 60% of the S&P 500,” per Steve Eisman. Index Holders Own the AI Trade Regardless",
+      "link": "https://www.tikr.com/blog/ais-build-out-reaches-at-least-60-of-the-sp-500-per-steve-eisman-index-holders-own-the-ai-trade-regardless?ref=yahoofinance&tlnk=yf-261225-wj398vc8&.tsrc=rss",
+      "published": "Fri, 25 Dec 2026 12:06:23 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-25T12:49:40.752177+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "SoundHound Went From $24 to $2.65 in Two Years. Is There Anything Left to Buy?",
+      "link": "https://247wallst.com/investing/2026/12/25/soundhound-went-from-24-to-2-65-in-two-years-is-there-anything-left-to-buy/?.tsrc=rss",
+      "published": "Fri, 25 Dec 2026 12:02:14 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-25T12:49:40.752235+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Tesla “Has Not Assumed Product Liability” for Privately Owned Cybercabs, per Jim Chanos. So Who Pays When One Crashes?",
+      "link": "https://www.tikr.com/blog/tesla-has-not-assumed-product-liability-for-privately-owned-cybercabs-per-jim-chanos-so-who-pays-when-one-crashes?ref=yahoofinance&tlnk=yf-261225-mww66473&.tsrc=rss",
+      "published": "Fri, 25 Dec 2026 09:55:06 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-25T12:49:41.266360+00:00"
+    },
+    {
+      "ticker": "AMD",
+      "title": "Opinion: 2027 Brings “a Supply Chain Squeeze Unlike Anything We’ve Seen Yet,” per Beth Kindig. Micron’s Pricing Power Gets Stronger",
+      "link": "https://www.tikr.com/blog/opinion-2027-brings-a-supply-chain-squeeze-unlike-anything-weve-seen-yet-per-beth-kindig-microns-pricing-power-gets-stronger?ref=yahoofinance&tlnk=yf-261225-x9mfrrvv&.tsrc=rss",
+      "published": "Fri, 25 Dec 2026 10:20:25 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-25T12:49:41.491201+00:00"
+    },
+    {
+      "ticker": "ORCL",
+      "title": "Elon Musk And Jeff Bezos Got $372 Billion Richer In 2026. That's About $727,000 Every Minute.",
+      "link": "https://www.ibtimes.com/musk-bezos-billionaire-wealth-gains-2026-3811222?.tsrc=rss",
+      "published": "Fri, 25 Dec 2026 12:13:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-25T12:49:41.859279+00:00"
+    },
+    {
+      "ticker": "ORCL",
+      "title": "Michael Burry: Oracle Did Something That “Could Be Catastrophically Stupid.” Its OpenAI-Heavy Backlog Is the Problem",
+      "link": "https://www.tikr.com/blog/michael-burry-oracle-did-something-that-could-be-catastrophically-stupid-its-openai-heavy-backlog-is-the-problem?ref=yahoofinance&tlnk=yf-261225-jwxf93c3&.tsrc=rss",
+      "published": "Fri, 25 Dec 2026 08:29:06 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-25T12:49:41.859358+00:00"
+    },
+    {
+      "ticker": "CRM",
+      "title": "Salesforce’s 15% One Month Drop Caps a Volatile Year: Guggenheim Predicts 90% Returns in 12 Months",
+      "link": "https://247wallst.com/investing/2026/12/25/salesforces-15-one-month-drop-caps-a-volatile-year-guggenheim-predicts-90-returns-in-12-months/?.tsrc=rss",
+      "published": "Fri, 25 Dec 2026 12:15:52 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-25T12:49:42.029570+00:00"
+    },
+    {
+      "ticker": "ONDS",
+      "title": "Boeing, RTX Rake Up Multi-Million-Dollar Contracts — But Ondas Is The Standout Pick This Week",
+      "link": "https://stocktwits.com/news-articles/markets/equity/boeing-rtx-rake-up-multi-million-dollar-contracts-but-ondas-is-the-standout-pick-this-week/cNdNCDPRaJ6?.tsrc=rss",
+      "published": "Fri, 25 Dec 2026 12:00:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-25T12:49:43.922692+00:00"
+    },
+    {
+      "ticker": "ONDS",
+      "title": "Ondas (ONDS) Stock Rockets Higher in a Christmas Rally",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/ondas-onds-stock-rockets-higher-114708413.html?.tsrc=rss",
+      "published": "Fri, 25 Dec 2026 11:47:08 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-25T12:49:43.922730+00:00"
+    },
+    {
+      "ticker": "SNDK",
+      "title": "Here's What I Think Sandisk Stock Will Be Worth When 2028 Ends",
+      "link": "https://www.fool.com/investing/2026/12/25/here-s-what-i-think-sandisk-stock-will-be-worth-when-2028-ends/?.tsrc=rss",
+      "published": "Fri, 25 Dec 2026 11:13:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-25T12:49:44.125802+00:00"
     }
   ]
 }
