@@ -4,11 +4,11 @@
   "label": "Bullish",
   "counts": {
     "positive": 71,
-    "negative": 27,
+    "negative": 28,
     "neutral": 75
   },
-  "total": 173,
-  "updated_at": "2026-12-25T00:09:30.502277+00:00",
+  "total": 174,
+  "updated_at": "2026-12-25T01:00:16.773793+00:00",
   "articles": [
     {
       "link": "https://www.fool.com/investing/2026/12/24/sp-500-growth-index-changed-its-rules-heres-what-means-for-millions-of-investors/?.tsrc=rss",
@@ -701,6 +701,10 @@
     {
       "link": "https://www.tikr.com/blog/ondas-soars-10-as-drone-stocks-rally-and-it-confirms-up-to-500-million-army-contract?ref=yahoofinance&tlnk=yf-261224-9gcp2wj9&.tsrc=rss",
       "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.thestreet.com/retail/amazon-walmart-netflix-face-15-minute-customer-service-deadline-ai-chatbot?.tsrc=rss",
+      "sentiment": "negative"
     }
   ]
 }
