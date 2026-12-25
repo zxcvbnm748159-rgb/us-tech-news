@@ -1,7 +1,7 @@
 {
   "date": "2026-12-25",
   "window_days": 7,
-  "source_count": 1052,
+  "source_count": 1065,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 171,
+      "count": 176,
       "kind": "ticker"
     },
     {
@@ -18,7 +18,7 @@
       "search_terms": [
         "GOOGL"
       ],
-      "count": 102,
+      "count": 104,
       "kind": "ticker"
     },
     {
@@ -45,7 +45,7 @@
       "search_terms": [
         "AAPL"
       ],
-      "count": 66,
+      "count": 68,
       "kind": "ticker"
     },
     {
@@ -54,7 +54,7 @@
       "search_terms": [
         "MSFT"
       ],
-      "count": 64,
+      "count": 66,
       "kind": "ticker"
     },
     {
@@ -68,6 +68,15 @@
       ],
       "count": 58,
       "kind": "topic"
+    },
+    {
+      "label": "AVGO",
+      "query": "AVGO",
+      "search_terms": [
+        "AVGO"
+      ],
+      "count": 51,
+      "kind": "ticker"
     },
     {
       "label": "ORCL",
@@ -85,15 +94,6 @@
         "SNDK"
       ],
       "count": 51,
-      "kind": "ticker"
-    },
-    {
-      "label": "AVGO",
-      "query": "AVGO",
-      "search_terms": [
-        "AVGO"
-      ],
-      "count": 50,
       "kind": "ticker"
     },
     {
@@ -115,7 +115,7 @@
       "kind": "ticker"
     }
   ],
-  "updated_at": "2026-12-25T05:51:58.583944+00:00",
+  "updated_at": "2026-12-25T09:47:02.881156+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -14844,6 +14844,188 @@
       "sentiment": "neutral",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-12-25T05:51:58.546073+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "1 \"Magnificent Seven\" Stock to Buy Ahead of 2027, and 1 to Sell",
+      "link": "https://www.fool.com/investing/2026/12/25/1-magnificent-seven-stock-buy-ahead-of-2027-1-to-sell/?.tsrc=rss",
+      "published": "Fri, 25 Dec 2026 09:30:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-25T09:46:59.404038+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Meet the Artificial Intelligence (AI) Stock That Could Double in 2027, According to Wall Street",
+      "link": "https://www.fool.com/investing/2026/12/25/meet-the-artificial-intelligence-ai-stock-that-could-double-in-2027-according-to-wall-street/?.tsrc=rss",
+      "published": "Fri, 25 Dec 2026 09:30:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-25T09:46:59.404107+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Donald Trump Just Told the Fed, \"There Is No Inflation,\" but Economists Have Linked 2 of the 3 Biggest Inflation Drivers to the President",
+      "link": "https://www.fool.com/investing/2026/12/25/donald-trump-told-fed-there-is-no-inflation-economists-link-2-of-3-biggest-inflation-drivers-to-president/?.tsrc=rss",
+      "published": "Fri, 25 Dec 2026 09:26:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-25T09:46:59.404190+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "NVIDIA Stock And 2 AI Infrastructure Picks For Data Center Growth",
+      "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-stock-2-ai-infrastructure-091130534.html?.tsrc=rss",
+      "published": "Fri, 25 Dec 2026 09:11:30 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-25T09:46:59.404224+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Should Export Curbs Require Action From Nvidia (NVDA) Investors?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/export-curbs-require-action-nvidia-091122771.html?.tsrc=rss",
+      "published": "Fri, 25 Dec 2026 09:11:22 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-25T09:46:59.404245+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "What Does Apple (AAPL) Regaining The Top Spot Mean For Its $6 Trillion Path?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/does-apple-aapl-regaining-top-211023150.html?.tsrc=rss",
+      "published": "Thu, 24 Dec 2026 21:10:23 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-25T09:46:59.556369+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Apple Stock Forecast: Top Analyst Calls AAPL the ‘Toll Collector on the AI Highway,’ Sees 17% Upside Ahead",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-forecast-top-analyst-200446047.html?.tsrc=rss",
+      "published": "Thu, 24 Dec 2026 20:04:46 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-25T09:46:59.556431+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "3 Ways a 78-Year-Old Can Cut the Risk in $800,000 of Microsoft Bought in 1996 Without Selling It and Handing the Kids a Tax Bill the Step-Up Would Have Erased",
+      "link": "https://247wallst.com/personal-finance/2026/12/25/3-ways-a-78-year-old-can-cut-the-risk-in-800000-of-microsoft-bought-in-1996-without-selling-it-and-handing-the-kids-a-tax-bill-the-step-up-would-have-erased/?.tsrc=rss",
+      "published": "Fri, 25 Dec 2026 09:12:17 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-25T09:46:59.682906+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Trump Moves to Curb White-Collar Job Offshoring, Puts Kroger, Microsoft Under Scrutiny",
+      "link": "https://finance.yahoo.com/economy/policy/articles/trump-moves-curb-white-collar-044240702.html?.tsrc=rss",
+      "published": "Fri, 25 Dec 2026 04:42:40 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-25T09:46:59.682938+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Bull of the Day: Marvell Technology (MRVL)",
+      "link": "https://finance.yahoo.com/technology/ai/articles/bull-day-marvell-technology-mrvl-080000047.html?.tsrc=rss",
+      "published": "Fri, 25 Dec 2026 08:00:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-25T09:46:59.832734+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Nvidia Will Release a “Flagship Larger 2 Trillion-ish” Model, Says an Nvidia Researcher. Now It Competes With Its Customers",
+      "link": "https://www.tikr.com/blog/nvidia-will-release-a-flagship-larger-2-trillion-ish-model-says-an-nvidia-researcher-now-it-competes-with-its-customers?ref=yahoofinance&tlnk=yf-261225-6f64m94c&.tsrc=rss",
+      "published": "Fri, 25 Dec 2026 07:34:40 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-25T09:46:59.832780+00:00"
+    },
+    {
+      "ticker": "AVGO",
+      "title": "Michael Burry Just Bought Broadcom Stock and Got Out of Nvidia. Here's What I Think About Broadcom.",
+      "link": "https://www.fool.com/investing/2026/12/25/michael-burry-just-bought-broadcom-stock-and-got-out-of-nvidia-here-s-what-i-think-about-broadcom/?.tsrc=rss",
+      "published": "Fri, 25 Dec 2026 06:31:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-25T09:47:00.573411+00:00"
+    },
+    {
+      "ticker": "PLTR",
+      "title": "Palantir (PLTR) Backs Customer Specific AI Models With Data Sovereignty",
+      "link": "https://finance.yahoo.com/technology/ai/articles/palantir-pltr-backs-customer-specific-070837429.html?.tsrc=rss",
+      "published": "Fri, 25 Dec 2026 07:08:37 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-25T09:47:01.524182+00:00"
     }
   ]
 }
