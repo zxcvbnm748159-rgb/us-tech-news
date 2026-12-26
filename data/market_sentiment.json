@@ -5,10 +5,10 @@
   "counts": {
     "positive": 2,
     "negative": 1,
-    "neutral": 3
+    "neutral": 6
   },
-  "total": 6,
-  "updated_at": "2026-12-26T09:19:27.625855+00:00",
+  "total": 9,
+  "updated_at": "2026-12-26T09:53:21.234490+00:00",
   "articles": [
     {
       "link": "https://www.fool.com/investing/2026/12/26/spacex-could-be-worth-this-much-if-its-nvidia-powered-space-data-centers-take-off/?.tsrc=rss",
@@ -32,6 +32,18 @@
     },
     {
       "link": "https://finance.yahoo.com/media-advertising/articles/amazon-stock-rewriting-digital-advertising-051035525.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/26/a-bursting-bubble-not-ai-threatens-to-crush-donald-trump-economy-and-bull-market-in-2027/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.tikr.com/blog/a-9-4-billion-fund-has-18-of-its-stock-portfolio-in-berkshire-hathaway-which-is-up-16-since-sept-30?ref=yahoofinance&tlnk=yf-261226-gc5x793m&.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.tikr.com/blog/anthropic-has-never-made-a-profit-with-some-asterisks-around-q2-and-is-worth-more-than-meta-buy-meta?ref=yahoofinance&tlnk=yf-261226-5hpqph9p&.tsrc=rss",
       "sentiment": "neutral"
     }
   ]
