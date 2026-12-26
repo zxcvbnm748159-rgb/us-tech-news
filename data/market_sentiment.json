@@ -1,14 +1,14 @@
 {
   "date": "2026-12-26",
-  "score": 69,
+  "score": 70,
   "label": "Bullish",
   "counts": {
-    "positive": 27,
+    "positive": 28,
     "negative": 12,
-    "neutral": 25
+    "neutral": 28
   },
-  "total": 64,
-  "updated_at": "2026-12-26T19:55:40.817718+00:00",
+  "total": 68,
+  "updated_at": "2026-12-26T21:17:12.933039+00:00",
   "articles": [
     {
       "link": "https://www.fool.com/investing/2026/12/26/spacex-could-be-worth-this-much-if-its-nvidia-powered-space-data-centers-take-off/?.tsrc=rss",
@@ -265,6 +265,22 @@
     {
       "link": "https://www.tikr.com/blog/sandisk-is-up-154-2-in-2026-but-70-below-its-high-88-9-billion-of-contracts-must-hold?ref=yahoofinance&tlnk=yf-261226-jhxgh3mc&.tsrc=rss",
       "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/26/michael-burry-sold-his-nvidia-stake-within-a-week-and-hes-building-a-new-in-this-ai-chip-stock-instead/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/26/taiwan-semiconductor-tsmc-makes-chips-for-nvidia-amd-apple-and-broadcom-here-s-why-that-s-a-superpower/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/pushing-mistake-hugging-face-ceo-190005863.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://uk.finance.yahoo.com/news/tesla-gears-uk-household-energy-120000094.html?.tsrc=rss",
+      "sentiment": "positive"
     }
   ]
 }
