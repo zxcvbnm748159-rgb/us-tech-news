@@ -1,14 +1,14 @@
 {
   "date": "2026-12-26",
-  "score": 62,
+  "score": 64,
   "label": "Bullish",
   "counts": {
-    "positive": 16,
+    "positive": 18,
     "negative": 10,
-    "neutral": 16
+    "neutral": 19
   },
-  "total": 42,
-  "updated_at": "2026-12-26T15:58:10.660785+00:00",
+  "total": 47,
+  "updated_at": "2026-12-26T17:13:58.826139+00:00",
   "articles": [
     {
       "link": "https://www.fool.com/investing/2026/12/26/spacex-could-be-worth-this-much-if-its-nvidia-powered-space-data-centers-take-off/?.tsrc=rss",
@@ -177,6 +177,26 @@
     {
       "link": "https://www.tikr.com/blog/forget-nvidia-super-micro-has-more-to-lose-from-singapores-megaspeed-charges?ref=yahoofinance&tlnk=yf-261226-r4rffw9x&.tsrc=rss",
       "sentiment": "negative"
+    },
+    {
+      "link": "https://www.thestreet.com/personalities/things-you-didnt-know-about-jensen-huang?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://247wallst.com/investing/2026/12/26/the-calculator-company-is-beating-every-magnificent-seven-stock-in-2026/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/26/meet-president-donald-trump-3-largest-stock-holdings/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://247wallst.com/investing/2026/12/26/linked-to-nvidias-top-job-arms-ceo-is-now-up-for-a-273-million-package/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/wipro-ai-metrics-distinguishing-activity-143417044.html?.tsrc=rss",
+      "sentiment": "neutral"
     }
   ]
 }
