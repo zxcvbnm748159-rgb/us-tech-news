@@ -1,7 +1,7 @@
 {
   "date": "2026-12-26",
   "window_days": 7,
-  "source_count": 1113,
+  "source_count": 1117,
   "topics": [
     {
       "label": "NVDA",
@@ -18,7 +18,7 @@
       "search_terms": [
         "GOOGL"
       ],
-      "count": 114,
+      "count": 115,
       "kind": "ticker"
     },
     {
@@ -27,7 +27,7 @@
       "search_terms": [
         "TSLA"
       ],
-      "count": 83,
+      "count": 84,
       "kind": "ticker"
     },
     {
@@ -115,7 +115,7 @@
       "kind": "ticker"
     }
   ],
-  "updated_at": "2026-12-26T21:17:12.960235+00:00",
+  "updated_at": "2026-12-26T23:14:27.039110+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -15698,6 +15698,62 @@
       "sentiment": "positive",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-12-26T21:17:11.539737+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Meet the Unstoppable Vanguard ETF With 56.9% of Its Portfolio Parked in the \"Magnificent Seven\" Stocks",
+      "link": "https://www.fool.com/investing/2026/12/26/meet-unstoppable-vanguard-etf-with-56-9-portfolio-parked-magnificent-seven-stocks/?.tsrc=rss",
+      "published": "Sat, 26 Dec 2026 22:35:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-26T23:14:24.392140+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Warren Buffett Said Elon Musk Was Dedicated to ‘Solving the Impossible’ but Never Bought Tesla Stock and Wound Up with a Sliver of SpaceX Anyway",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-said-elon-musk-213005706.html?.tsrc=rss",
+      "published": "Sat, 26 Dec 2026 21:30:05 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-26T23:14:24.785550+00:00"
+    },
+    {
+      "ticker": "CRM",
+      "title": "AI Is Both Salesforce’s Biggest Opportunity and Its Biggest Threat. Is CRM Stock a Buy?",
+      "link": "https://www.barchart.com/story/news/9443588/ai-is-both-salesforces-biggest-opportunity-and-its-biggest-threat-is-crm-stock-a-buy?.tsrc=rss",
+      "published": "Sat, 26 Dec 2026 17:00:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-26T23:14:25.330763+00:00"
+    },
+    {
+      "ticker": "PLTR",
+      "title": "Palantir CEO Alex Karp sends strong warning to wealthy Americans",
+      "link": "https://www.thestreet.com/technology/palantir-alex-karp-warning-to-wealthy-americans-who-benefits-from-ai-boom?.tsrc=rss",
+      "published": "Sat, 26 Dec 2026 23:07:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-26T23:14:25.851919+00:00"
     }
   ]
 }

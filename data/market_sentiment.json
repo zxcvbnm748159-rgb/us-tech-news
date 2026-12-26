@@ -1,14 +1,14 @@
 {
   "date": "2026-12-26",
-  "score": 70,
+  "score": 72,
   "label": "Bullish",
   "counts": {
-    "positive": 28,
+    "positive": 31,
     "negative": 12,
-    "neutral": 28
+    "neutral": 29
   },
-  "total": 68,
-  "updated_at": "2026-12-26T21:17:12.933039+00:00",
+  "total": 72,
+  "updated_at": "2026-12-26T23:14:27.001136+00:00",
   "articles": [
     {
       "link": "https://www.fool.com/investing/2026/12/26/spacex-could-be-worth-this-much-if-its-nvidia-powered-space-data-centers-take-off/?.tsrc=rss",
@@ -280,6 +280,22 @@
     },
     {
       "link": "https://uk.finance.yahoo.com/news/tesla-gears-uk-household-energy-120000094.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/26/meet-unstoppable-vanguard-etf-with-56-9-portfolio-parked-magnificent-seven-stocks/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-said-elon-musk-213005706.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.barchart.com/story/news/9443588/ai-is-both-salesforces-biggest-opportunity-and-its-biggest-threat-is-crm-stock-a-buy?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.thestreet.com/technology/palantir-alex-karp-warning-to-wealthy-americans-who-benefits-from-ai-boom?.tsrc=rss",
       "sentiment": "positive"
     }
   ]
