@@ -1,7 +1,7 @@
 {
   "date": "2026-12-27",
   "window_days": 7,
-  "source_count": 1081,
+  "source_count": 1102,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 185,
+      "count": 190,
       "kind": "ticker"
     },
     {
@@ -18,16 +18,7 @@
       "search_terms": [
         "GOOGL"
       ],
-      "count": 108,
-      "kind": "ticker"
-    },
-    {
-      "label": "TSLA",
-      "query": "TSLA",
-      "search_terms": [
-        "TSLA"
-      ],
-      "count": 78,
+      "count": 113,
       "kind": "ticker"
     },
     {
@@ -36,7 +27,16 @@
       "search_terms": [
         "AMZN"
       ],
-      "count": 76,
+      "count": 79,
+      "kind": "ticker"
+    },
+    {
+      "label": "TSLA",
+      "query": "TSLA",
+      "search_terms": [
+        "TSLA"
+      ],
+      "count": 79,
       "kind": "ticker"
     },
     {
@@ -45,7 +45,7 @@
       "search_terms": [
         "AAPL"
       ],
-      "count": 68,
+      "count": 70,
       "kind": "ticker"
     },
     {
@@ -66,7 +66,7 @@
         "accelerator",
         "semiconductor"
       ],
-      "count": 62,
+      "count": 63,
       "kind": "topic"
     },
     {
@@ -79,6 +79,15 @@
       "kind": "ticker"
     },
     {
+      "label": "META",
+      "query": "META",
+      "search_terms": [
+        "META"
+      ],
+      "count": 53,
+      "kind": "ticker"
+    },
+    {
       "label": "AMD",
       "query": "AMD",
       "search_terms": [
@@ -88,21 +97,12 @@
       "kind": "ticker"
     },
     {
-      "label": "META",
-      "query": "META",
-      "search_terms": [
-        "META"
-      ],
-      "count": 51,
-      "kind": "ticker"
-    },
-    {
       "label": "ORCL",
       "query": "ORCL",
       "search_terms": [
         "ORCL"
       ],
-      "count": 50,
+      "count": 51,
       "kind": "ticker"
     },
     {
@@ -115,7 +115,7 @@
       "kind": "ticker"
     }
   ],
-  "updated_at": "2026-12-27T16:26:28.626692+00:00",
+  "updated_at": "2026-12-27T19:22:21.584060+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -15250,6 +15250,300 @@
       "sentiment": "neutral",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-12-27T16:26:28.603456+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Shopify Stock Has Nearly Doubled From Its May Low. Here's My Price Estimate for the End of 2027.",
+      "link": "https://www.fool.com/investing/2026/12/27/shopify-stock-has-nearly-doubled-from-its-may-low-here-s-my-price-estimate-for-the-end-of-2027/?.tsrc=rss",
+      "published": "Sun, 27 Dec 2026 19:07:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-27T19:22:19.701143+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Nvidia Or Anthropic? Own Both, But Not Equally",
+      "link": "https://www.trefis.com/stock/nvda/articles/638691/nvidia-or-anthropic-own-both-but-not-equally/2026-12-27?.tsrc=rss",
+      "published": "Sun, 27 Dec 2026 18:50:05 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-27T19:22:19.701182+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "The Great Rotation Into Old-Economy Stocks Is a Myth",
+      "link": "https://www.fool.com/investing/2026/12/27/the-great-rotation-into-old-economy-stocks-is-a-myth/?.tsrc=rss",
+      "published": "Sun, 27 Dec 2026 18:50:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-27T19:22:19.701213+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Not Nvidia. Not Taiwan Semi. This Dutch Company Controls the Machines Behind Every AI Chip.",
+      "link": "https://www.fool.com/investing/2026/12/27/not-nvidia-not-taiwan-semi-this-dutch-company-controls-the-machines-behind-every-ai-chip/?.tsrc=rss",
+      "published": "Sun, 27 Dec 2026 17:50:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-27T19:22:19.701253+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Nvidia Stock Is Cheaper Than Walmart And 90 Giants",
+      "link": "https://www.trefis.com/stock/nvda/articles/638693/nvidia-stock-is-cheaper-than-walmart-and-90-giants/2026-12-27?.tsrc=rss",
+      "published": "Sun, 27 Dec 2026 17:40:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-27T19:22:19.701272+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Apple Is Up 27.5% in 2026. Its January Report Must Show the Memory Squeeze Is Peaking",
+      "link": "https://www.tikr.com/blog/apple-is-up-27-5-in-2026-its-january-report-must-show-the-memory-squeeze-is-peaking?ref=yahoofinance&tlnk=yf-261227-2f3gfjrr&.tsrc=rss",
+      "published": "Sun, 27 Dec 2026 16:51:08 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-27T19:22:19.798539+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Not Apple. Not Nvidia. This Could Be 2027’s Biggest Stock Winner",
+      "link": "https://247wallst.com/investing/2026/12/27/not-apple-not-nvidia-this-could-be-2027s-biggest-stock-winner/?.tsrc=rss",
+      "published": "Sun, 27 Dec 2026 16:33:12 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-27T19:22:19.798603+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "AI start-ups face collapse in funding crunch, British billionaire warns",
+      "link": "https://uk.finance.yahoo.com/news/ai-start-ups-face-collapse-173215141.html?.tsrc=rss",
+      "published": "Sun, 27 Dec 2026 17:32:15 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-27T19:22:19.962325+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Lenders Fear Anthropic “Negative YoY Revenues Growth,” X User Says. TeraWulf’s $19.29 Billion of Projected Rent Has One Tenant",
+      "link": "https://www.tikr.com/blog/lenders-fear-anthropic-negative-yoy-revenues-growth-x-user-says-terawulfs-19-29-billion-of-projected-rent-has-one-tenant?ref=yahoofinance&tlnk=yf-261227-26hjqq65&.tsrc=rss",
+      "published": "Sun, 27 Dec 2026 18:32:29 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-27T19:22:19.962385+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "2 Magnificent Stocks to Buy Hand Over Fist for 2027",
+      "link": "https://www.fool.com/investing/2026/12/27/2-magnificent-stocks-to-buy-hand-over-fist-for-2027/?.tsrc=rss",
+      "published": "Sun, 27 Dec 2026 17:35:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-27T19:22:19.962427+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Greg Abel’s First Year Running Berkshire Hathaway Has Turned $1,000 Into More Than $1,100, Well Ahead of the S&P 500",
+      "link": "https://247wallst.com/investing/2026/12/27/greg-abels-first-year-running-berkshire-hathaway-has-turned-1000-into-more-than-1100-well-ahead-of-the-sp-500/?.tsrc=rss",
+      "published": "Sun, 27 Dec 2026 17:34:58 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-27T19:22:19.962478+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "The Best \"Magnificent Seven\" Stocks to Buy With $1,000 Right Now",
+      "link": "https://www.fool.com/investing/2026/12/27/the-best-magnificent-seven-stocks-to-buy-with-1000-right-now/?.tsrc=rss",
+      "published": "Sun, 27 Dec 2026 17:20:03 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-27T19:22:19.962506+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Will Anthropic Stock Be Worth More Than Amazon?",
+      "link": "https://www.trefis.com/stock/amzn/articles/638681/will-anthropic-stock-be-worth-more-than-amazon/2026-12-27?.tsrc=rss",
+      "published": "Sun, 27 Dec 2026 16:50:03 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-27T19:22:20.038805+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027.",
+      "link": "https://www.fool.com/investing/2026/12/27/beyond-nvidia-and-amazon-3-ai-stocks-i-d-love-to-buy-in-2027/?.tsrc=rss",
+      "published": "Sun, 27 Dec 2026 16:38:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-27T19:22:20.038868+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Amazon Reportedly Wants a “Fair Fee” From Meta’s and OpenAI’s Shopping Agents. That Turns a Threat Into a Toll",
+      "link": "https://www.tikr.com/blog/amazon-reportedly-wants-a-fair-fee-from-metas-and-openais-shopping-agents-that-turns-a-threat-into-a-toll?ref=yahoofinance&tlnk=yf-261227-gxq9g9p9&.tsrc=rss",
+      "published": "Sun, 27 Dec 2026 16:09:50 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-27T19:22:20.038923+00:00"
+    },
+    {
+      "ticker": "META",
+      "title": "Pixelworks Signs TrueCut Licensing Deal With Meta",
+      "link": "https://www.fool.com/earnings/takeaways/2026/12/27/pixelworks-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
+      "published": "Sun, 27 Dec 2026 16:58:59 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-27T19:22:20.120310+00:00"
+    },
+    {
+      "ticker": "META",
+      "title": "Meta Is Up 13.3% in 2026 on Muse Hype. Evercore Sees $45 Billion a Year From It by 2030",
+      "link": "https://www.tikr.com/blog/meta-is-up-13-3-in-2026-on-muse-hype-evercore-sees-45-billion-a-year-from-it-by-2030?ref=yahoofinance&tlnk=yf-261227-8gpq4ch6&.tsrc=rss",
+      "published": "Sun, 27 Dec 2026 16:37:03 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-27T19:22:20.120353+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Tesla Sold Its First Cybercab for $29,990. Now January 2 Deliveries Have to Clear 477,000",
+      "link": "https://www.tikr.com/blog/tesla-sold-its-first-cybercab-for-29990-now-january-2-deliveries-have-to-clear-477000?ref=yahoofinance&tlnk=yf-261227-386gqwwf&.tsrc=rss",
+      "published": "Sun, 27 Dec 2026 17:20:31 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-27T19:22:20.203599+00:00"
+    },
+    {
+      "ticker": "ORCL",
+      "title": "AI debt insurance surges to record level",
+      "link": "https://finance.yahoo.com/markets/options/articles/ai-debt-insurance-surges-record-170000759.html?.tsrc=rss",
+      "published": "Sun, 27 Dec 2026 17:00:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-27T19:22:20.446413+00:00"
+    },
+    {
+      "ticker": "INTC",
+      "title": "Is It Better to Buy Intel Stock Before or After Its Next Earnings Report?",
+      "link": "https://www.fool.com/investing/2026/12/27/is-it-better-to-buy-intel-stock-before-or-after-its-next-earnings-report/?.tsrc=rss",
+      "published": "Sun, 27 Dec 2026 17:41:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-27T19:22:20.721174+00:00"
+    },
+    {
+      "ticker": "SNDK",
+      "title": "SanDisk Could Become One of the Biggest Winners of the Next Storage Boom",
+      "link": "https://247wallst.com/investing/2026/12/27/sandisk-could-become-one-of-the-biggest-winners-of-the-next-storage-boom/?.tsrc=rss",
+      "published": "Sun, 27 Dec 2026 17:33:36 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-27T19:22:21.559602+00:00"
     }
   ]
 }
