@@ -1,14 +1,14 @@
 {
   "date": "2026-12-26",
-  "score": 70,
+  "score": 71,
   "label": "Bullish",
   "counts": {
-    "positive": 32,
+    "positive": 34,
     "negative": 14,
-    "neutral": 31
+    "neutral": 32
   },
-  "total": 77,
-  "updated_at": "2026-12-27T02:35:04.215737+00:00",
+  "total": 80,
+  "updated_at": "2026-12-27T03:52:45.741446+00:00",
   "articles": [
     {
       "link": "https://www.fool.com/investing/2026/12/26/spacex-could-be-worth-this-much-if-its-nvidia-powered-space-data-centers-take-off/?.tsrc=rss",
@@ -317,6 +317,18 @@
     {
       "link": "https://www.fool.com/investing/2026/12/26/a-3-position-in-palantir-stock-4-years-ago-could-be-a-third-of-a-portfolio-today-here-s-how-much-i-d-keep/?.tsrc=rss",
       "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/26/cathie-wood-just-sold-nvidia-stock-and-bought-archer-aviation-should-investors-follow-suit-for-2027/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.barchart.com/story/news/9444237/s-p-global-just-lowered-nvidias-credit-rating-what-that-actually-means-for-nvda-stock?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://247wallst.com/investing/2026/12/26/jeff-bezos-paid-10000-for-his-amazon-founders-stock-mackenzie-scott-left-their-divorce-with-38-billion-of-it-untaxed-the-same-irs-rule-leaves-a-69-year-old-who-took-2000-shares-in-hers/?.tsrc=rss",
+      "sentiment": "positive"
     }
   ]
 }

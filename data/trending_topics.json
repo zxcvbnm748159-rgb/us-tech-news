@@ -1,7 +1,7 @@
 {
   "date": "2026-12-26",
   "window_days": 7,
-  "source_count": 1122,
+  "source_count": 1125,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 193,
+      "count": 195,
       "kind": "ticker"
     },
     {
@@ -36,7 +36,7 @@
       "search_terms": [
         "AMZN"
       ],
-      "count": 77,
+      "count": 78,
       "kind": "ticker"
     },
     {
@@ -115,7 +115,7 @@
       "kind": "ticker"
     }
   ],
-  "updated_at": "2026-12-27T02:35:04.240458+00:00",
+  "updated_at": "2026-12-27T03:52:45.766144+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -15824,6 +15824,48 @@
       "sentiment": "neutral",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-12-27T02:35:03.353039+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Cathie Wood Just Sold Nvidia Stock and Bought Archer Aviation. Should Investors Follow Suit for 2027?",
+      "link": "https://www.fool.com/investing/2026/12/26/cathie-wood-just-sold-nvidia-stock-and-bought-archer-aviation-should-investors-follow-suit-for-2027/?.tsrc=rss",
+      "published": "Sun, 27 Dec 2026 02:52:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-27T03:52:43.906122+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "S&P Global Just Lowered Nvidia’s Credit Rating. What That Actually Means for NVDA Stock",
+      "link": "https://www.barchart.com/story/news/9444237/s-p-global-just-lowered-nvidias-credit-rating-what-that-actually-means-for-nvda-stock?.tsrc=rss",
+      "published": "Sat, 26 Dec 2026 21:16:16 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-27T03:52:43.906229+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Jeff Bezos Paid $10,000 for His Amazon Founder’s Stock. MacKenzie Scott Left Their Divorce With $38 Billion of It, Untaxed. The Same IRS Rule Leaves a 69-Year-Old Who Took 2,000 Shares in Hers With a $100,000 Tax Bill",
+      "link": "https://247wallst.com/investing/2026/12/26/jeff-bezos-paid-10000-for-his-amazon-founders-stock-mackenzie-scott-left-their-divorce-with-38-billion-of-it-untaxed-the-same-irs-rule-leaves-a-69-year-old-who-took-2000-shares-in-hers/?.tsrc=rss",
+      "published": "Sun, 27 Dec 2026 02:47:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-27T03:52:44.224554+00:00"
     }
   ]
 }
