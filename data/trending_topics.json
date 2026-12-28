@@ -1,7 +1,7 @@
 {
   "date": "2026-12-27",
   "window_days": 7,
-  "source_count": 1112,
+  "source_count": 1125,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 193,
+      "count": 198,
       "kind": "ticker"
     },
     {
@@ -18,7 +18,16 @@
       "search_terms": [
         "GOOGL"
       ],
-      "count": 115,
+      "count": 119,
+      "kind": "ticker"
+    },
+    {
+      "label": "TSLA",
+      "query": "TSLA",
+      "search_terms": [
+        "TSLA"
+      ],
+      "count": 81,
       "kind": "ticker"
     },
     {
@@ -28,15 +37,6 @@
         "AMZN"
       ],
       "count": 80,
-      "kind": "ticker"
-    },
-    {
-      "label": "TSLA",
-      "query": "TSLA",
-      "search_terms": [
-        "TSLA"
-      ],
-      "count": 79,
       "kind": "ticker"
     },
     {
@@ -54,7 +54,7 @@
       "search_terms": [
         "MSFT"
       ],
-      "count": 65,
+      "count": 66,
       "kind": "ticker"
     },
     {
@@ -66,7 +66,7 @@
         "accelerator",
         "semiconductor"
       ],
-      "count": 63,
+      "count": 64,
       "kind": "topic"
     },
     {
@@ -115,7 +115,7 @@
       "kind": "ticker"
     }
   ],
-  "updated_at": "2026-12-27T20:51:12.876781+00:00",
+  "updated_at": "2026-12-28T00:25:16.372085+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -15684,6 +15684,188 @@
       "sentiment": "neutral",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-12-27T20:51:10.249680+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "One Nvidia Supplier Just Made a Move That Could Boost NVDA Stock in 2027",
+      "link": "https://beincrypto.com/nvidia-stock-2027-sk-hynix-memory/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "published": "Sun, 27 Dec 2026 23:30:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-28T00:25:13.456732+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "How a Chinese Attack on Taiwan Could Hit US Stocks as White House Sounds Alarm",
+      "link": "https://beincrypto.com/chinese-attack-taiwan-us-stocks/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "published": "Sun, 27 Dec 2026 21:45:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-28T00:25:13.456838+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Anthony Scaramucci Says US Government Could ‘Keep Pounding’ Nvidia’s Jensen Huang Until He Quits If China Chip Allegations Prove True",
+      "link": "https://finance.yahoo.com/technology/articles/anthony-scaramucci-says-us-government-213004653.html?.tsrc=rss",
+      "published": "Sun, 27 Dec 2026 21:30:04 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-28T00:25:13.456919+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "3 ETFs to Buy and Hold for the Next Decade, According to Vanguard Analysts",
+      "link": "https://www.fool.com/investing/2026/12/27/3-etfs-to-buy-and-hold-for-the-next-decade-according-to-vanguard-analysts/?.tsrc=rss",
+      "published": "Sun, 27 Dec 2026 21:21:03 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-28T00:25:13.456957+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "If You'd Invested $10,000 in Each of These 5 Space Stocks at the Start of 2026, Here's How Much You'd Have Today",
+      "link": "https://www.fool.com/investing/2026/12/27/if-youd-invested-10000-in-each-of-these-5-space-stocks-at-the-start-of-2026-heres-how-much-youd-have-today/?.tsrc=rss",
+      "published": "Sun, 27 Dec 2026 21:05:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-28T00:25:13.457003+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Steve Ballmer Paid a Record $2 Billion for the Clippers in 2014 and Said It ‘Doesn’t Look Like the Craziest Thing I’ve Ever Acquired.’ The NBA Just Sold a Las Vegas Team for $10.5 Billion. The Same $2 Billion in Microsoft Stock Would Be Worth $21 Billion",
+      "link": "https://247wallst.com/investing/2026/12/27/steve-ballmer-paid-a-record-2-billion-for-the-clippers-in-2014-and-said-it-doesnt-look-like-the-craziest-thing-ive-ever-acquired-the-nba-just-sold-a-las-vegas-team-for-10-5-billion-the-sam/?.tsrc=rss",
+      "published": "Sun, 27 Dec 2026 22:23:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-28T00:25:13.716322+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Google rolls out Gemini safeguards as AI encryption fears rattle Wall Street",
+      "link": "https://finance.yahoo.com/technology/ai/articles/google-rolls-gemini-safeguards-ai-230009879.html?.tsrc=rss",
+      "published": "Sun, 27 Dec 2026 23:00:09 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-28T00:25:13.824765+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "OpenAI “Can’t Really Compete With Meta and Google” in Agents or Ads, per Bradley Tusk. That’s Great News for Meta",
+      "link": "https://www.tikr.com/blog/openai-cant-really-compete-with-meta-and-google-in-agents-or-ads-per-bradley-tusk-thats-great-news-for-meta?ref=yahoofinance&tlnk=yf-261227-4j88527x&.tsrc=rss",
+      "published": "Sun, 27 Dec 2026 22:20:41 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-28T00:25:13.824858+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Musk: Grok 3.6T Is “About 20 Days to Completion.” SpaceX’s Frontier Test Lands in Mid-January",
+      "link": "https://www.tikr.com/blog/musk-grok-3-6t-is-about-20-days-to-completion-spacexs-frontier-test-lands-in-mid-january?ref=yahoofinance&tlnk=yf-261227-8g6mf9hp&.tsrc=rss",
+      "published": "Sun, 27 Dec 2026 22:20:36 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-28T00:25:13.824906+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Everyone Still Uses Zoom, but $1,000 Invested at Its 2020 Peak Is Worth Less Than $200",
+      "link": "https://247wallst.com/investing/2026/12/27/everyone-still-uses-zoom-but-1000-invested-at-its-2020-peak-is-worth-less-than-200/?.tsrc=rss",
+      "published": "Sun, 27 Dec 2026 22:14:57 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-28T00:25:13.824974+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Tesla Stock Has Started 3 Years in a Row With a Double-Digit Drop. History Says How the Year Usually Ends.",
+      "link": "https://www.fool.com/investing/2026/12/27/tesla-stock-has-started-3-years-in-a-row-with-a-double-digit-drop-history-says-how-the-year-usually-ends/?.tsrc=rss",
+      "published": "Sun, 27 Dec 2026 22:13:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-28T00:25:14.220991+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Musk: Model Y Is “the Best-Selling Car in the World.” Europe Now Agrees, and Q4 Deliveries Should Show It",
+      "link": "https://www.tikr.com/blog/musk-model-y-is-the-best-selling-car-in-the-world-europe-now-agrees-and-q4-deliveries-should-show-it?ref=yahoofinance&tlnk=yf-261227-fhc8p723&.tsrc=rss",
+      "published": "Sun, 27 Dec 2026 21:20:33 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-28T00:25:14.221100+00:00"
+    },
+    {
+      "ticker": "TSM",
+      "title": "Taiwan Semiconductor Stock Has Done the Same Thing Every January Since 2021. History Says What to Expect in 2027.",
+      "link": "https://www.fool.com/investing/2026/12/27/taiwan-semiconductor-stock-has-done-the-same-thing-every-january-since-2021-history-says-what-to-expect-in-2027/?.tsrc=rss",
+      "published": "Sun, 27 Dec 2026 23:54:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-28T00:25:15.837648+00:00"
     }
   ]
 }
