@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
   "window_days": 7,
-  "source_count": 1066,
+  "source_count": 1081,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 189,
+      "count": 194,
       "kind": "ticker"
     },
     {
@@ -18,7 +18,7 @@
       "search_terms": [
         "GOOGL"
       ],
-      "count": 108,
+      "count": 113,
       "kind": "ticker"
     },
     {
@@ -27,7 +27,7 @@
       "search_terms": [
         "TSLA"
       ],
-      "count": 73,
+      "count": 74,
       "kind": "ticker"
     },
     {
@@ -115,7 +115,7 @@
       "kind": "ticker"
     }
   ],
-  "updated_at": "2026-12-29T21:41:25.597588+00:00",
+  "updated_at": "2026-12-29T22:31:38.502907+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -15040,6 +15040,216 @@
       "sentiment": "neutral",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-12-29T21:41:25.560864+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Trump: “Almost All Chips Are Made in China (Taiwan!).” Here’s the Downside Scenario for TSMC and Nvidia",
+      "link": "https://www.tikr.com/blog/trump-almost-all-chips-are-made-in-china-taiwan-heres-the-downside-scenario-for-tsmc-and-nvidia?ref=yahoofinance&tlnk=yf-261229-ffpm33m9&.tsrc=rss",
+      "published": "Tue, 29 Dec 2026 21:48:40 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-29T22:31:36.605592+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Baidu (BIDU) Stock Slides Nearly 4% as Trump’s Chip Decision Puts AI Growth at Risk",
+      "link": "https://finance.yahoo.com/technology/ai/articles/baidu-bidu-stock-slides-nearly-214757290.html?.tsrc=rss",
+      "published": "Tue, 29 Dec 2026 21:47:57 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-29T22:31:36.605677+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Apollo Sees US AI Computing Power More Than Quintupling by 2028",
+      "link": "https://finance.yahoo.com/technology/ai/articles/apollo-sees-us-ai-computing-214047932.html?.tsrc=rss",
+      "published": "Tue, 29 Dec 2026 21:40:47 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-29T22:31:36.605707+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Mizuho Picks Bloom Energy Over Nvidia and Micron as Its Top Stock for 2027",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/mizuho-picks-bloom-energy-over-213900251.html?.tsrc=rss",
+      "published": "Tue, 29 Dec 2026 21:39:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-29T22:31:36.605764+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Nvidia Is “a True Show Me Story.” Its Low Multiple Won’t Lift Until Next Year’s Estimates Show Up in Earnings",
+      "link": "https://www.tikr.com/blog/nvidia-is-a-true-show-me-story-its-low-multiple-wont-lift-until-next-years-estimates-show-up-in-earnings?ref=yahoofinance&tlnk=yf-261229-5f2g6rhv&.tsrc=rss",
+      "published": "Tue, 29 Dec 2026 21:38:06 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-29T22:31:36.605837+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Google's Gemini breach: Can AI labs protect their most valuable asset?",
+      "link": "https://finance.yahoo.com/video/googles-gemini-breach-can-ai-labs-protect-their-most-valuable-asset-221431581.html?.tsrc=rss",
+      "published": "Tue, 29 Dec 2026 22:14:31 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-29T22:31:36.889705+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Update: US Equities Fall for Second Day as Alphabet Slides After Google Cyberattack",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equities-fall-second-day-215506467.html?.tsrc=rss",
+      "published": "Tue, 29 Dec 2026 21:55:06 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-29T22:31:36.889790+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "3 of My Favorite AI Stocks for 2027",
+      "link": "https://www.fool.com/investing/2026/12/29/3-of-my-favorite-ai-stocks-for-2027/?.tsrc=rss",
+      "published": "Tue, 29 Dec 2026 21:50:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-29T22:31:36.889830+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "How Google's Gemini hack is a 'double-edged sword' for AI adoption",
+      "link": "https://finance.yahoo.com/video/how-googles-gemini-hack-is-a-double-edged-sword-for-ai-adoption-213755466.html?.tsrc=rss",
+      "published": "Tue, 29 Dec 2026 21:37:55 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-29T22:31:36.889855+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Hacker Steals Google Gemini AI Code",
+      "link": "https://finance.yahoo.com/video/hacker-steals-google-gemini-ai-213320239.html?.tsrc=rss",
+      "published": "Tue, 29 Dec 2026 21:33:20 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-29T22:31:36.889878+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Cathie Wood Bet $5 Million on Herself at an Age When Most Americans Are Planning for Retirement",
+      "link": "https://247wallst.com/investing/2026/12/29/cathie-wood-bet-5-million-on-herself-at-an-age-when-most-americans-are-planning-for-retirement/?.tsrc=rss",
+      "published": "Tue, 29 Dec 2026 22:07:16 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-29T22:31:37.136970+00:00"
+    },
+    {
+      "ticker": "ORCL",
+      "title": "Oracle Commodity Closes Non-Brokered Private Placement for Gross Proceeds of $150,000",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/oracle-commodity-closes-non-brokered-221700626.html?.tsrc=rss",
+      "published": "Tue, 29 Dec 2026 22:17:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-29T22:31:37.365412+00:00"
+    },
+    {
+      "ticker": "ORCL",
+      "title": "Oracle Stock Halved, Yet Buying Now May Be Early",
+      "link": "https://www.trefis.com/stock/orcl/articles/639813/oracle-stock-halved-yet-buying-now-may-be-early/2026-12-29?.tsrc=rss",
+      "published": "Tue, 29 Dec 2026 21:58:34 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-29T22:31:37.365447+00:00"
+    },
+    {
+      "ticker": "NFLX",
+      "title": "Michael Burry Warns Netflix Could Make a Surprising Mistake",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-warns-netflix-could-214337605.html?.tsrc=rss",
+      "published": "Tue, 29 Dec 2026 21:43:37 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-29T22:31:37.520214+00:00"
+    },
+    {
+      "ticker": "IBM",
+      "title": "Banks Are Readying for “a Post-Quantum Future by July of 2027,” per Josh Brown. That’s Great News for IBM",
+      "link": "https://www.tikr.com/blog/banks-are-readying-for-a-post-quantum-future-by-july-of-2027-per-josh-brown-thats-great-news-for-ibm?ref=yahoofinance&tlnk=yf-261229-chqf8mg2&.tsrc=rss",
+      "published": "Tue, 29 Dec 2026 21:36:44 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-29T22:31:37.942842+00:00"
     }
   ]
 }
