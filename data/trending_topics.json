@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
   "window_days": 7,
-  "source_count": 885,
+  "source_count": 889,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 173,
+      "count": 174,
       "kind": "ticker"
     },
     {
@@ -18,7 +18,7 @@
       "search_terms": [
         "GOOGL"
       ],
-      "count": 96,
+      "count": 97,
       "kind": "ticker"
     },
     {
@@ -54,7 +54,7 @@
       "search_terms": [
         "MSFT"
       ],
-      "count": 52,
+      "count": 53,
       "kind": "ticker"
     },
     {
@@ -84,7 +84,7 @@
         "accelerator",
         "semiconductor"
       ],
-      "count": 43,
+      "count": 44,
       "kind": "topic"
     },
     {
@@ -111,11 +111,11 @@
       "search_terms": [
         "SNDK"
       ],
-      "count": 36,
+      "count": 37,
       "kind": "ticker"
     }
   ],
-  "updated_at": "2026-12-29T05:36:46.330419+00:00",
+  "updated_at": "2026-12-29T08:33:50.887136+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -12506,6 +12506,62 @@
       "sentiment": "neutral",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-12-29T05:36:46.305254+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Beth Kindig Sees Google Rivaling Nvidia In 2027 AI Chip Race — But Sees A Bigger Threat Putting Micron In Focus",
+      "link": "https://stocktwits.com/news-articles/markets/equity/beth-kindig-google-rivaling-nvidia-2027-ai-chip-race-bigger-threat-micron-focus/cNdw1b7Raay?.tsrc=rss",
+      "published": "Tue, 29 Dec 2026 05:29:16 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-29T08:33:48.099751+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Opinion: A Capex Slowdown “Actually Ironically Benefits the Spenders.” Microsoft and Meta Holders Could Come Out Ahead",
+      "link": "https://www.tikr.com/blog/opinion-a-capex-slowdown-actually-ironically-benefits-the-spenders-microsoft-and-meta-holders-could-come-out-ahead?ref=yahoofinance&tlnk=yf-261229-6528qqmx&.tsrc=rss",
+      "published": "Tue, 29 Dec 2026 07:36:57 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-29T08:33:48.343101+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Trump’s Power To Move Wall Street Is Fading, Says Analyst — Flags Bigger Threats To Markets In 2027",
+      "link": "https://stocktwits.com/news-articles/markets/equity/trump-power-move-wall-street-fading-analyst-bigger-threats-markets-2027/cNdwjF2RaOP?.tsrc=rss",
+      "published": "Tue, 29 Dec 2026 06:30:13 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-29T08:33:48.478406+00:00"
+    },
+    {
+      "ticker": "SNDK",
+      "title": "Got $5,000 to Invest? 1 Dirt Cheap Artificial Intelligence (AI) Memory Stock to Buy in 2027.",
+      "link": "https://www.fool.com/investing/2026/12/29/got-usd5-000-to-invest-1-dirt-cheap-artificial-intelligence-ai-memory-stock-to-buy-in-2027/?.tsrc=rss",
+      "published": "Tue, 29 Dec 2026 07:26:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-29T08:33:50.860080+00:00"
     }
   ]
 }

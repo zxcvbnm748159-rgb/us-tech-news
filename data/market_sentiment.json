@@ -1,14 +1,14 @@
 {
   "date": "2026-12-29",
-  "score": 100,
+  "score": 60,
   "label": "Bullish",
   "counts": {
-    "positive": 2,
-    "negative": 0,
-    "neutral": 1
+    "positive": 3,
+    "negative": 2,
+    "neutral": 2
   },
-  "total": 3,
-  "updated_at": "2026-12-29T05:36:46.305709+00:00",
+  "total": 7,
+  "updated_at": "2026-12-29T08:33:50.860388+00:00",
   "articles": [
     {
       "link": "https://www.fool.com/investing/2026/12/29/prediction-a-usd5-000-investment-in-nvidia-made-now-will-be-worth-this-much-by-the-end-of-2027-in-a-best-case-scenario/?.tsrc=rss",
@@ -20,6 +20,22 @@
     },
     {
       "link": "https://finance.yahoo.com/markets/stocks/articles/u-judge-closes-40-million-050806149.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://stocktwits.com/news-articles/markets/equity/beth-kindig-google-rivaling-nvidia-2027-ai-chip-race-bigger-threat-micron-focus/cNdw1b7Raay?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://www.tikr.com/blog/opinion-a-capex-slowdown-actually-ironically-benefits-the-spenders-microsoft-and-meta-holders-could-come-out-ahead?ref=yahoofinance&tlnk=yf-261229-6528qqmx&.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://stocktwits.com/news-articles/markets/equity/trump-power-move-wall-street-fading-analyst-bigger-threats-markets-2027/cNdwjF2RaOP?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/29/got-usd5-000-to-invest-1-dirt-cheap-artificial-intelligence-ai-memory-stock-to-buy-in-2027/?.tsrc=rss",
       "sentiment": "neutral"
     }
   ]
