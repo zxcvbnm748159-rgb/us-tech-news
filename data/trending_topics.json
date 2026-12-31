@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
   "window_days": 7,
-  "source_count": 1109,
+  "source_count": 1116,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 196,
+      "count": 199,
       "kind": "ticker"
     },
     {
@@ -18,7 +18,7 @@
       "search_terms": [
         "GOOGL"
       ],
-      "count": 127,
+      "count": 130,
       "kind": "ticker"
     },
     {
@@ -40,19 +40,19 @@
       "kind": "ticker"
     },
     {
-      "label": "AAPL",
-      "query": "AAPL",
-      "search_terms": [
-        "AAPL"
-      ],
-      "count": 71,
-      "kind": "ticker"
-    },
-    {
       "label": "MSFT",
       "query": "MSFT",
       "search_terms": [
         "MSFT"
+      ],
+      "count": 72,
+      "kind": "ticker"
+    },
+    {
+      "label": "AAPL",
+      "query": "AAPL",
+      "search_terms": [
+        "AAPL"
       ],
       "count": 71,
       "kind": "ticker"
@@ -115,7 +115,7 @@
       "kind": "ticker"
     }
   ],
-  "updated_at": "2026-12-31T01:34:29.239327+00:00",
+  "updated_at": "2026-12-31T03:40:54.137174+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -15642,6 +15642,104 @@
       "sentiment": "neutral",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-12-31T01:34:27.331609+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Is Nvidia the Best \"Magnificent Seven\" Stock to Buy Heading Into 2027?",
+      "link": "https://www.fool.com/investing/2026/12/30/is-nvidia-the-best-magnificent-seven-stock-to-buy-heading-into-2027/?.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 03:20:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T03:40:51.412015+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "SpaceX or Nvidia? Here's Which Stock Analysts Expect to Perform Better in 2027.",
+      "link": "https://www.fool.com/investing/2026/12/30/spacex-or-nvidia-here-s-which-stock-analysts-expect-to-perform-better-in-2027/?.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 02:33:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T03:40:51.412085+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Nvidia-linked stock hits 52-week high despite declining revenue",
+      "link": "https://www.thestreet.com/investing/stocks/rapid7-nvidia-linked-stock-hits-52-week-high-despite-declining-revenue?.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 01:37:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T03:40:51.412114+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Why AI hardware wins or loses before customers ever use it",
+      "link": "https://www.thestreet.com/technology/ai-hardware-chip-verification-validation-critical-before-customers-ever-use-it?.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 02:03:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T03:40:51.654251+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Bank of America sees $412 billion cybersecurity market as SentinelOne rallies",
+      "link": "https://www.thestreet.com/investing/bank-of-america-sees-412-billion-cybersecurity-market-as-sentinelone-rallies?.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 02:17:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T03:40:51.783172+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Why Akamai Technologies Stock Was a Winner on Wednesday",
+      "link": "https://www.fool.com/investing/2026/12/30/why-akamai-technologies-stock-was-a-winner-on-wednesday/?.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 01:46:28 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T03:40:51.783250+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Anthropic 'Avoided Being Compromised' This Week, Says CEO Dario Amodei: 'Making Security Its Top Priority in the New Year'",
+      "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-avoided-being-compromised-week-013511614.html?.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 01:35:11 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T03:40:51.783348+00:00"
     }
   ]
 }

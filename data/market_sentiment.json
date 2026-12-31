@@ -1,14 +1,14 @@
 {
   "date": "2026-12-30",
-  "score": 60,
+  "score": 62,
   "label": "Bullish",
   "counts": {
-    "positive": 62,
+    "positive": 67,
     "negative": 41,
-    "neutral": 119
+    "neutral": 121
   },
-  "total": 222,
-  "updated_at": "2026-12-31T01:34:29.207338+00:00",
+  "total": 229,
+  "updated_at": "2026-12-31T03:40:54.105143+00:00",
   "articles": [
     {
       "link": "https://www.fool.com/investing/2026/12/30/if-you-d-invested-usd5-000-in-vgt-10-years-ago-here-s-what-it-would-be-worth-today/?.tsrc=rss",
@@ -897,6 +897,34 @@
     {
       "link": "https://www.thestreet.com/personalities/little-known-facts-about-larry-ellison?.tsrc=rss",
       "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/30/is-nvidia-the-best-magnificent-seven-stock-to-buy-heading-into-2027/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/30/spacex-or-nvidia-here-s-which-stock-analysts-expect-to-perform-better-in-2027/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.thestreet.com/investing/stocks/rapid7-nvidia-linked-stock-hits-52-week-high-despite-declining-revenue?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.thestreet.com/technology/ai-hardware-chip-verification-validation-critical-before-customers-ever-use-it?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.thestreet.com/investing/bank-of-america-sees-412-billion-cybersecurity-market-as-sentinelone-rallies?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/30/why-akamai-technologies-stock-was-a-winner-on-wednesday/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-avoided-being-compromised-week-013511614.html?.tsrc=rss",
+      "sentiment": "positive"
     }
   ]
 }
