@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
   "window_days": 7,
-  "source_count": 1037,
+  "source_count": 1046,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 183,
+      "count": 187,
       "kind": "ticker"
     },
     {
@@ -18,7 +18,7 @@
       "search_terms": [
         "GOOGL"
       ],
-      "count": 124,
+      "count": 126,
       "kind": "ticker"
     },
     {
@@ -36,7 +36,7 @@
       "search_terms": [
         "TSLA"
       ],
-      "count": 69,
+      "count": 70,
       "kind": "ticker"
     },
     {
@@ -76,6 +76,15 @@
       "kind": "ticker"
     },
     {
+      "label": "META",
+      "query": "META",
+      "search_terms": [
+        "META"
+      ],
+      "count": 45,
+      "kind": "ticker"
+    },
+    {
       "label": "SNDK",
       "query": "SNDK",
       "search_terms": [
@@ -85,21 +94,12 @@
       "kind": "ticker"
     },
     {
-      "label": "META",
-      "query": "META",
-      "search_terms": [
-        "META"
-      ],
-      "count": 44,
-      "kind": "ticker"
-    },
-    {
       "label": "PLTR",
       "query": "PLTR",
       "search_terms": [
         "PLTR"
       ],
-      "count": 43,
+      "count": 44,
       "kind": "ticker"
     },
     {
@@ -112,7 +112,7 @@
       "kind": "ticker"
     }
   ],
-  "updated_at": "2026-12-31T19:00:13.403396+00:00",
+  "updated_at": "2026-12-31T19:23:56.979977+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -14631,6 +14631,132 @@
       "sentiment": "positive",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-12-31T19:00:13.369116+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "The Stock Market Repeats a Pattern Not Seen in 27 Years. History Says This Could Come Next.",
+      "link": "https://www.fool.com/investing/2026/12/31/the-stock-market-repeats-a-pattern-not-seen-in-27-years-history-says-this-could-come-next/?.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 19:07:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T19:23:54.223282+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Wall Street veteran warns Anthropic stock investors about Nvidia",
+      "link": "https://www.thestreet.com/investing/stocks/wall-street-veteran-warns-anthropic-stock-investors-about-nvidia?.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 19:03:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T19:23:54.223373+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Prediction: The 1 Energy Stock That SpaceX's AI Spending Will Make a Winner By 2030.",
+      "link": "https://www.fool.com/investing/2026/12/31/prediction-the-1-energy-stock-that-spacexs-ai-spending-will-make-a-winner-by-2030/?.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 18:55:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T19:23:54.223466+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Is Nvidia Still the Best AI Stock to Own?",
+      "link": "https://www.fool.com/investing/2026/12/31/is-nvidia-still-the-best-ai-stock-to-own/?.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 18:55:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T19:23:54.223514+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Datadog stock hit after a reported breach, as hackers come for the cybersecurity watchdogs",
+      "link": "https://finance.yahoo.com/markets/article/datadog-stock-hit-after-a-reported-breach-as-hackers-come-for-the-cybersecurity-watchdogs-190936936.html?.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 19:09:36 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T19:23:54.579762+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Big Tech’s $1.2 Trillion Spending Bill for 2027 Beats the Rest of the S&P 500 Put Together",
+      "link": "https://247wallst.com/investing/2026/12/31/big-techs-1-2-trillion-spending-bill-for-2027-beats-the-rest-of-the-sp-500-put-together/?.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 19:02:05 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T19:23:54.579822+00:00"
+    },
+    {
+      "ticker": "META",
+      "title": "Beyond AI Capex: RGA Points to Meta Platforms’ (META) Muse as Application Value Emerges",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/beyond-ai-capex-rga-points-150038444.html?.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 15:00:38 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T19:23:54.816503+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Tesla debuts Optimus V3 in action",
+      "link": "https://finance.yahoo.com/technology/article/tesla-debuts-optimus-v3-in-action-190518232.html?.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 19:05:18 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T19:23:54.952031+00:00"
+    },
+    {
+      "ticker": "PLTR",
+      "title": "Palantir Stock Just Hit a Record High. Here's the Big Software Stock I Think Has an Easier 2027 Ahead.",
+      "link": "https://www.fool.com/investing/2026/12/31/palantir-stock-just-hit-a-record-high-here-s-the-big-software-stock-i-think-has-an-easier-2027-ahead/?.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 19:07:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T19:23:55.977910+00:00"
     }
   ]
 }

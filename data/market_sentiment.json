@@ -1,14 +1,14 @@
 {
   "date": "2026-12-31",
-  "score": 63,
+  "score": 66,
   "label": "Bullish",
   "counts": {
-    "positive": 36,
+    "positive": 40,
     "negative": 21,
-    "neutral": 42
+    "neutral": 47
   },
-  "total": 99,
-  "updated_at": "2026-12-31T19:00:13.369859+00:00",
+  "total": 108,
+  "updated_at": "2026-12-31T19:23:56.945892+00:00",
   "articles": [
     {
       "link": "https://www.fool.com/investing/2026/12/31/where-will-nvidia-stock-be-in-2028/?.tsrc=rss",
@@ -404,6 +404,42 @@
     },
     {
       "link": "https://stocktwits.com/news-articles/markets/equity/sndk-vs-mu-san-disk-won-the-memory-sprint-in-2026-micron-has-almost-caught-up/cN3bE1NRagR?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/31/the-stock-market-repeats-a-pattern-not-seen-in-27-years-history-says-this-could-come-next/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.thestreet.com/investing/stocks/wall-street-veteran-warns-anthropic-stock-investors-about-nvidia?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/31/prediction-the-1-energy-stock-that-spacexs-ai-spending-will-make-a-winner-by-2030/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/31/is-nvidia-still-the-best-ai-stock-to-own/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/article/datadog-stock-hit-after-a-reported-breach-as-hackers-come-for-the-cybersecurity-watchdogs-190936936.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://247wallst.com/investing/2026/12/31/big-techs-1-2-trillion-spending-bill-for-2027-beats-the-rest-of-the-sp-500-put-together/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/beyond-ai-capex-rga-points-150038444.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/article/tesla-debuts-optimus-v3-in-action-190518232.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/31/palantir-stock-just-hit-a-record-high-here-s-the-big-software-stock-i-think-has-an-easier-2027-ahead/?.tsrc=rss",
       "sentiment": "positive"
     }
   ]
