@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
   "window_days": 7,
-  "source_count": 1089,
+  "source_count": 1109,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 193,
+      "count": 196,
       "kind": "ticker"
     },
     {
@@ -18,7 +18,16 @@
       "search_terms": [
         "GOOGL"
       ],
-      "count": 123,
+      "count": 127,
+      "kind": "ticker"
+    },
+    {
+      "label": "TSLA",
+      "query": "TSLA",
+      "search_terms": [
+        "TSLA"
+      ],
+      "count": 76,
       "kind": "ticker"
     },
     {
@@ -31,21 +40,12 @@
       "kind": "ticker"
     },
     {
-      "label": "TSLA",
-      "query": "TSLA",
-      "search_terms": [
-        "TSLA"
-      ],
-      "count": 72,
-      "kind": "ticker"
-    },
-    {
       "label": "AAPL",
       "query": "AAPL",
       "search_terms": [
         "AAPL"
       ],
-      "count": 69,
+      "count": 71,
       "kind": "ticker"
     },
     {
@@ -54,7 +54,7 @@
       "search_terms": [
         "MSFT"
       ],
-      "count": 68,
+      "count": 71,
       "kind": "ticker"
     },
     {
@@ -63,7 +63,7 @@
       "search_terms": [
         "AVGO"
       ],
-      "count": 59,
+      "count": 61,
       "kind": "ticker"
     },
     {
@@ -72,7 +72,7 @@
       "search_terms": [
         "AMD"
       ],
-      "count": 51,
+      "count": 52,
       "kind": "ticker"
     },
     {
@@ -111,11 +111,11 @@
       "search_terms": [
         "ORCL"
       ],
-      "count": 41,
+      "count": 42,
       "kind": "ticker"
     }
   ],
-  "updated_at": "2026-12-30T23:05:19.781207+00:00",
+  "updated_at": "2026-12-31T01:34:29.239327+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -15362,6 +15362,286 @@
       "sentiment": "neutral",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-12-30T23:05:19.264229+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "What Is Nvidia (NVDA) CEO Jensen Huang Set To Tell Congress On AI?",
+      "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-ceo-jensen-huang-010924170.html?.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 01:09:24 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T01:34:26.041740+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Elon Musk’s Nvidia post misses a big 2027 stock warning",
+      "link": "https://www.thestreet.com/investing/stocks/elon-musk-nvidia-post-misses-2027-stock-warning?.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 00:37:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T01:34:26.041852+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation —  ANT, UBER, INTC, NVDA, SPCX In Focus",
+      "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-for-third-session-amid-broader-tech-weakness-while-fed-minutes-reveal-lingering-inflation-ant-uber-intc-nvda-spcx-in-focus/cNdzimRRaXP?.tsrc=rss",
+      "published": "Wed, 30 Dec 2026 23:51:20 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T01:34:26.041981+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Jim Cramer Has Been Picking Stocks for Decades but Says Your First $10,000 Belongs in an Index Fund",
+      "link": "https://247wallst.com/investing/2026/12/30/jim-cramer-has-been-picking-stocks-for-decades-but-says-your-first-10000-belongs-in-an-index-fund/?.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 00:07:19 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T01:34:26.181154+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Report: Apple Accepts Stunning 30% Samsung Memory Price Hike",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/report-apple-accepts-stunning-30-231131001.html?.tsrc=rss",
+      "published": "Wed, 30 Dec 2026 23:11:31 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T01:34:26.181233+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "What Is Microsoft (MSFT) Signaling With Mustafa Suleyman’s 15 AI Predictions?",
+      "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-signaling-mustafa-suleyman-010955633.html?.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 01:09:55 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T01:34:26.316581+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Microsoft Stock Lagged in 2026. Is 2027 the Year It Catches Up?",
+      "link": "https://www.fool.com/investing/2026/12/30/microsoft-stock-lagged-in-2026-is-2027-the-year-it-catches-up/?.tsrc=rss",
+      "published": "Wed, 30 Dec 2026 23:20:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T01:34:26.316648+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Nvidia, Microsoft and Alphabet Just Got Major Vote of Confidence From Options Traders",
+      "link": "https://finance.yahoo.com/markets/options/articles/nvidia-microsoft-alphabet-just-got-231325292.html?.tsrc=rss",
+      "published": "Wed, 30 Dec 2026 23:13:25 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T01:34:26.316706+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Why Fervo Energy Stock At $17 Isn't A Bargain",
+      "link": "https://www.trefis.com/stock/frvo/articles/639911/why-fervo-energy-stock-at-17-isn-t-a-bargain/2026-12-30?.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 01:14:24 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T01:34:26.457274+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "LG ELECTRONICS TO UNVEIL LG ONSPIRE AT CES 2027, PUTTING AI AT THE HEART OF THE VEHICLE",
+      "link": "https://finance.yahoo.com/technology/ai/articles/lg-electronics-unveil-lg-onspire-010000475.html?.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 01:00:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T01:34:26.457344+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Why Rubrik Stock Crushed the Market on Wednesday",
+      "link": "https://www.fool.com/investing/2026/12/30/why-rubrik-stock-crushed-the-market-on-wednesday/?.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 00:37:05 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T01:34:26.457387+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Cisco Systems (CSCO) Sees Fresh Cybersecurity Demand From AI Security Concerns",
+      "link": "https://finance.yahoo.com/technology/ai/articles/cisco-systems-csco-sees-fresh-000931989.html?.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 00:09:31 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T01:34:26.457454+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Longtime Tesla Skeptic Says Years Of Underperformance Are Fueling His Newfound Bull Case",
+      "link": "https://stocktwits.com/news-articles/markets/equity/longtime-tesla-skeptic-says-years-of-underperformance-are-fueling-his-newfound-bull-case/cNdzikoRaX2?.tsrc=rss",
+      "published": "Wed, 30 Dec 2026 23:50:36 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T01:34:26.875447+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Bad Timing for Tesla: Its Door Handle Probe Now Covers 3.7 Million Vehicles Across 5 Models",
+      "link": "https://www.tikr.com/blog/bad-timing-for-tesla-its-door-handle-probe-now-covers-3-7-million-vehicles-across-5-models?ref=yahoofinance&tlnk=yf-261230-jcx6x7x9&.tsrc=rss",
+      "published": "Wed, 30 Dec 2026 23:36:28 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T01:34:26.875496+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "The Biggest Stock Market Losers of 2026 Could Be 2027's Winners. Here Are 3 to Watch.",
+      "link": "https://www.fool.com/investing/2026/12/30/the-biggest-stock-market-losers-of-2026-could-be-2027-s-winners-here-are-3-to-watch/?.tsrc=rss",
+      "published": "Wed, 30 Dec 2026 23:21:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T01:34:26.875574+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Cathie Wood's $3.3 Million Tesla Stock Sale Hides a Big Twist",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-woods-3-3-million-231249478.html?.tsrc=rss",
+      "published": "Wed, 30 Dec 2026 23:12:49 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T01:34:26.875616+00:00"
+    },
+    {
+      "ticker": "AMD",
+      "title": "OpenAI Reportedly Weighs ‘Full Vertical Integration’ As AI Reshapes Silicon and Data Centers",
+      "link": "https://stocktwits.com/news-articles/markets/equity/open-ai-reportedly-weighs-full-vertical-integration-as-ai-reshapes-silicon-and-data-centers/cNdzLKLRaXT?.tsrc=rss",
+      "published": "Wed, 30 Dec 2026 23:09:28 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T01:34:27.039824+00:00"
+    },
+    {
+      "ticker": "AVGO",
+      "title": "Broadcom vs. Dell Technologies: Which AI-Driven Stock Is a Better Buy for 2027?",
+      "link": "https://www.fool.com/coverage/better-buy/2026/12/30/broadcom-vs-dell-technologies-which-ai-driven-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 01:20:03 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T01:34:27.183446+00:00"
+    },
+    {
+      "ticker": "AVGO",
+      "title": "Should You Buy Broadcom Stock After It Reportedly Agreed to Lend Oracle Up to $15.7 Billion?",
+      "link": "https://www.fool.com/investing/2026/12/30/should-you-buy-broadcom-stock-after-it-reportedly-agreed-to-lend-oracle-up-to-usd15-7-billion/?.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 00:52:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T01:34:27.183514+00:00"
+    },
+    {
+      "ticker": "ORCL",
+      "title": "5 things you probably didn’t know about Oracle co-founder Larry Ellison",
+      "link": "https://www.thestreet.com/personalities/little-known-facts-about-larry-ellison?.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 00:37:42 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T01:34:27.331609+00:00"
     }
   ]
 }
