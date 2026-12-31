@@ -1,14 +1,14 @@
 {
   "date": "2026-12-31",
-  "score": 71,
-  "label": "Bullish",
+  "score": 56,
+  "label": "Mixed",
   "counts": {
-    "positive": 5,
-    "negative": 2,
-    "neutral": 4
+    "positive": 9,
+    "negative": 7,
+    "neutral": 11
   },
-  "total": 11,
-  "updated_at": "2026-12-31T10:03:19.957212+00:00",
+  "total": 27,
+  "updated_at": "2026-12-31T11:34:28.553928+00:00",
   "articles": [
     {
       "link": "https://www.fool.com/investing/2026/12/31/where-will-nvidia-stock-be-in-2028/?.tsrc=rss",
@@ -53,6 +53,70 @@
     {
       "link": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sndk-signaling-10-5-050928037.html?.tsrc=rss",
       "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/article/nvidia-lost-the-stock-market-crown-history-says-that-usually-ends-in-a-rebound-chart-of-the-day-110000278.html?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://247wallst.com/investing/2026/12/31/jim-cramer-has-a-4-word-investing-rule-that-helped-nvidia-investors-capture-an-800-rally/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.tikr.com/blog/big-tech-capex-nvidia-biggest-winner?ref=yahoofinance&tlnk=yf-261231-p2mxg7jh&.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/jensen-huangs-megaspeed-ties-draw-104915984.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/31/i-asked-ai-to-pick-7-stocks-for-2027-surprisingly-the-results-weren-t-half-bad/?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/article/6-predictions-for-2027-volatility-fed-woes-openai-booming-and-more-110000659.html?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://finance.yahoo.com/media-advertising/articles/google-meta-tiktok-lose-major-110418841.html?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-extend-rally-google-100739543.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/31/ai-was-supposed-to-shrink-google-search-instead-query-growth-hit-a-5-year-high/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/video/cost-living-problem-retail-solve-110000848.html?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://finance.yahoo.com/small-business/articles/mackenzie-scott-revealed-7-2-080400027.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.trefis.com/stock/tsla/articles/640640/can-tesla-stock-fall-40/2026-12-31?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/amd-stock-17-billion-ai-110634538.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/media-advertising/articles/michael-burry-warns-netflix-despite-111809727.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/dan-ives-sees-17-upside-111352313.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/investing/2026/12/31/palantir-vs-snowflake-which-is-the-better-ai-software-stock-to-own-for-2027/?.tsrc=rss",
+      "sentiment": "positive"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
   "window_days": 7,
-  "source_count": 948,
+  "source_count": 964,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 173,
+      "count": 178,
       "kind": "ticker"
     },
     {
@@ -18,7 +18,7 @@
       "search_terms": [
         "GOOGL"
       ],
-      "count": 116,
+      "count": 119,
       "kind": "ticker"
     },
     {
@@ -36,7 +36,7 @@
       "search_terms": [
         "TSLA"
       ],
-      "count": 64,
+      "count": 65,
       "kind": "ticker"
     },
     {
@@ -45,7 +45,7 @@
       "search_terms": [
         "AMZN"
       ],
-      "count": 60,
+      "count": 62,
       "kind": "ticker"
     },
     {
@@ -54,7 +54,7 @@
       "search_terms": [
         "AAPL"
       ],
-      "count": 55,
+      "count": 56,
       "kind": "ticker"
     },
     {
@@ -72,7 +72,7 @@
       "search_terms": [
         "AMD"
       ],
-      "count": 44,
+      "count": 45,
       "kind": "ticker"
     },
     {
@@ -108,11 +108,11 @@
       "search_terms": [
         "PLTR"
       ],
-      "count": 36,
+      "count": 38,
       "kind": "ticker"
     }
   ],
-  "updated_at": "2026-12-31T10:03:19.975743+00:00",
+  "updated_at": "2026-12-31T11:34:28.584819+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -13385,6 +13385,230 @@
       "sentiment": "negative",
       "sentiment_source": "headline_vader",
       "fetched_at": "2026-12-31T10:03:19.956631+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day",
+      "link": "https://finance.yahoo.com/markets/article/nvidia-lost-the-stock-market-crown-history-says-that-usually-ends-in-a-rebound-chart-of-the-day-110000278.html?.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 11:00:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T11:34:25.746272+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Jim Cramer Has a 4-Word Investing Rule That Helped Nvidia Investors Capture an 800% Rally",
+      "link": "https://247wallst.com/investing/2026/12/31/jim-cramer-has-a-4-word-investing-rule-that-helped-nvidia-investors-capture-an-800-rally/?.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 11:17:12 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T11:34:25.746333+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Big Tech’s Capex Consensus Climbed $800 Billion This Year to “About $1.9 Trillion,” per Goldman. So Who Collects the Most?",
+      "link": "https://www.tikr.com/blog/big-tech-capex-nvidia-biggest-winner?ref=yahoofinance&tlnk=yf-261231-p2mxg7jh&.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 11:11:59 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T11:34:25.746390+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Jensen Huang's Megaspeed Ties Draw Scrutiny Over $820 Million Deal",
+      "link": "https://finance.yahoo.com/technology/ai/articles/jensen-huangs-megaspeed-ties-draw-104915984.html?.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 10:49:15 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T11:34:25.746421+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "I Asked AI to Pick 7 Stocks for 2027. Surprisingly, the Results Weren’t Half Bad",
+      "link": "https://www.fool.com/investing/2026/12/31/i-asked-ai-to-pick-7-stocks-for-2027-surprisingly-the-results-weren-t-half-bad/?.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 10:31:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T11:34:25.746522+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "6 predictions for 2027: Volatility, Fed woes, OpenAI booming, and more",
+      "link": "https://finance.yahoo.com/technology/article/6-predictions-for-2027-volatility-fed-woes-openai-booming-and-more-110000659.html?.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 11:00:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T11:34:25.869974+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Google, Meta and TikTok Lose Major Legal Fight in California",
+      "link": "https://finance.yahoo.com/media-advertising/articles/google-meta-tiktok-lose-major-110418841.html?.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 11:04:18 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T11:34:26.117092+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Cybersecurity stocks extend rally as Google, Anthropic incidents spark alarm",
+      "link": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-extend-rally-google-100739543.html?.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 10:07:39 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T11:34:26.117182+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "AI Was Supposed to Shrink Google Search. Instead, Query Growth Hit a 5-Year High.",
+      "link": "https://www.fool.com/investing/2026/12/31/ai-was-supposed-to-shrink-google-search-instead-query-growth-hit-a-5-year-high/?.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 10:05:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T11:34:26.117247+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "The cost-of-living problem retail can solve: Fmr Walmart Intl CEO",
+      "link": "https://finance.yahoo.com/video/cost-living-problem-retail-solve-110000848.html?.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 11:00:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T11:34:26.235367+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "MacKenzie Scott revealed $7.2 billion in giving last December. This year she’s silent—so we did the math on her 2026 total",
+      "link": "https://finance.yahoo.com/small-business/articles/mackenzie-scott-revealed-7-2-080400027.html?.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 08:04:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T11:34:26.235460+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Can Tesla Stock Fall 40%?",
+      "link": "https://www.trefis.com/stock/tsla/articles/640640/can-tesla-stock-fall-40/2026-12-31?.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 11:00:20 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T11:34:26.481913+00:00"
+    },
+    {
+      "ticker": "AMD",
+      "title": "AMD Stock Has a $17 Billion AI Opportunity, but Export Controls Just Hit the Brakes",
+      "link": "https://finance.yahoo.com/technology/ai/articles/amd-stock-17-billion-ai-110634538.html?.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 11:06:34 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T11:34:26.606184+00:00"
+    },
+    {
+      "ticker": "NFLX",
+      "title": "Michael Burry Warns Netflix Despite Record 36 Million NFL Viewers",
+      "link": "https://finance.yahoo.com/media-advertising/articles/michael-burry-warns-netflix-despite-111809727.html?.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 11:18:09 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T11:34:27.099208+00:00"
+    },
+    {
+      "ticker": "PLTR",
+      "title": "Dan Ives Sees 17% Upside for Palantir Stock Heading Into 2027",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/dan-ives-sees-17-upside-111352313.html?.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 11:13:52 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T11:34:27.507184+00:00"
+    },
+    {
+      "ticker": "PLTR",
+      "title": "Palantir vs. Snowflake: Which Is the Better AI Software Stock to Own for 2027?",
+      "link": "https://www.fool.com/investing/2026/12/31/palantir-vs-snowflake-which-is-the-better-ai-software-stock-to-own-for-2027/?.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 10:05:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2026-12-31T11:34:27.507263+00:00"
     }
   ]
 }
