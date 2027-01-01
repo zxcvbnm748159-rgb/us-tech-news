@@ -1,14 +1,14 @@
 {
   "date": "2027-01-01",
-  "score": 80,
+  "score": 72,
   "label": "Bullish",
   "counts": {
-    "positive": 24,
-    "negative": 6,
-    "neutral": 20
+    "positive": 34,
+    "negative": 13,
+    "neutral": 30
   },
-  "total": 50,
-  "updated_at": "2027-01-01T15:24:53.558635+00:00",
+  "total": 77,
+  "updated_at": "2027-01-01T19:20:26.888465+00:00",
   "articles": [
     {
       "link": "https://finance.yahoo.com/economy/policy/articles/does-tesla-tsla-face-15-050859706.html?.tsrc=rss",
@@ -208,6 +208,114 @@
     },
     {
       "link": "https://www.fool.com/coverage/better-buy/2027/01/01/micron-vs-sandisk-which-stock-could-win-big-as-the-ai-memory-boom-faces-a-major-test-in-2027/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.fool.com/investing/2027/01/01/uranium-fell-from-136-a-pound-to-18-after-its-last-boom-heres-what-happened-to-cameco-shareholders/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/investing/2027/01/01/the-best-growth-stocks-to-buy-in-2027-with-usd1-000/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.tikr.com/blog/opinion-broadcom-micron-and-nvidia-should-do-very-well-next-year-per-bryn-talkington-the-markets-earnings-growth-lives-there?ref=yahoofinance&tlnk=yf-270101-64jr3rxq&.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.fool.com/investing/2027/01/01/3-quantum-computing-stocks-that-could-help-make-you-a-fortune/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.tikr.com/blog/ai-compute-is-really-a-race-of-two-nvidia-and-broadcom-per-gil-luria-so-where-does-that-leave-amd?ref=yahoofinance&tlnk=yf-270101-jqqv52pr&.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://247wallst.com/investing/2027/01/01/everyone-is-chasing-flashy-ai-while-apple-collects-a-toll-on-two-billion-devices-im-still-buying/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://247wallst.com/investing/2027/01/01/apple-stock-is-beating-the-sp-500-by-12-points-since-tim-cook-stepped-down/?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://starterstory.videonest.co/videos/1787633/6k-month-teaching-microsoft-excel-iX2hC3YLw3?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.fool.com/coverage/better-buy/2027/01/01/applovin-vs-reddit-a-look-at-which-growth-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://247wallst.com/investing/2027/01/01/billionaire-chris-hohn-has-4-9-billion-invested-in-these-2-railroad-stocks-more-than-his-entire-google-stake/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/alphabet-googl-facing-turning-point-180727637.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://247wallst.com/investing/2027/01/01/billionaire-bill-ackman-warns-of-a-massive-cybersecurity-threat-and-these-2-stocks-could-benefit/?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://www.fool.com/investing/2027/01/01/britains-warren-buffett-chris-hohn-holds-just-12-stocks-in-the-childrens-investment-fund-here-are-the-most-interesting-ones/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://247wallst.com/personal-finance/2027/01/01/delaware-decided-his-amazon-stock-was-abandoned-and-took-over-the-account-by-2015-the-shares-would-have-been-worth-about-100000-what-was-left-for-him-to-claim-was-about-8000/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.fool.com/investing/2027/01/01/i-m-picking-the-best-stock-in-every-sector-for-2027-here-s-my-top-communications-services-stock/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://beincrypto.com/why-tesla-stock-fell-despite-big-sales/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://www.thestreet.com/investing/tesla-2027-ai-spending-test?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/investing/2027/01/01/tesla-is-about-to-do-something-it-hasn-t-done-in-3-years-is-the-stock-a-buy/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.thestreet.com/technology/oracle-and-broadcom-line-up-15-7-billion-bet-on-openai?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://247wallst.com/investing/2027/01/01/the-chip-crash-spared-just-4-of-21-stocks-led-by-broadcom-and-nxp/?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/gtn-nflx-better-value-stock-154002669.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://247wallst.com/investing/2027/01/01/taiwan-semiconductors-ceo-dismissed-rival-fabs-with-there-are-no-shortcuts-why-i-cant-stop-buying/?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://www.tikr.com/blog/intel-is-down-61-from-its-june-high-what-will-it-take-to-get-back-to-140?ref=yahoofinance&tlnk=yf-270101-6wr6wjj7&.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://247wallst.com/investing/2027/01/01/intels-ceo-admitted-cutting-edge-chips-are-increasingly-expensive-which-is-why-i-cant-stop-buying-asml/?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-qcom-stay-cheap-cash-150732325.html?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://247wallst.com/investing/2027/01/01/prediction-smci-stock-could-have-another-breakout-year/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://247wallst.com/investing/2027/01/01/tsmcs-taiwan-shares-beat-its-u-s-shares-39-to-12-in-2026/?.tsrc=rss",
       "sentiment": "positive"
     }
   ]
