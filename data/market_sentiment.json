@@ -1,18 +1,42 @@
 {
   "date": "2027-01-01",
-  "score": 0,
-  "label": "Bearish",
+  "score": 80,
+  "label": "Bullish",
   "counts": {
-    "positive": 0,
+    "positive": 4,
     "negative": 1,
-    "neutral": 0
+    "neutral": 2
   },
-  "total": 1,
-  "updated_at": "2027-01-01T06:42:33.252773+00:00",
+  "total": 7,
+  "updated_at": "2027-01-01T10:34:32.029958+00:00",
   "articles": [
     {
       "link": "https://finance.yahoo.com/economy/policy/articles/does-tesla-tsla-face-15-050859706.html?.tsrc=rss",
       "sentiment": "negative"
+    },
+    {
+      "link": "https://www.fool.com/investing/2027/01/01/president-trump-sells-broadcom-stock-buy-ai-stock-soar-60/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/investing/2027/01/01/most-u-s-stocks-have-lost-to-treasury-bills-since-1926-here-s-whether-i-think-picking-25-of-them-beats-1-index-fund/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/investing/2027/01/01/my-top-5-stocks-to-buy-for-2027-include-only-1-tech-stock/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stock-other-cash-rich-081100703.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.fool.com/investing/2027/01/01/alphabet-took-verizon-s-place-in-the-dow-in-june-here-s-which-stock-i-like-better-for-2027/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.fool.com/investing/2027/01/01/i-m-picking-the-best-stock-in-every-sector-for-2027-here-s-my-top-technology-stock/?.tsrc=rss",
+      "sentiment": "positive"
     }
   ]
 }

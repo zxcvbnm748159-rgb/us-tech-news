@@ -1,7 +1,7 @@
 {
   "date": "2027-01-01",
   "window_days": 7,
-  "source_count": 990,
+  "source_count": 996,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 168,
+      "count": 170,
       "kind": "ticker"
     },
     {
@@ -18,7 +18,7 @@
       "search_terms": [
         "GOOGL"
       ],
-      "count": 118,
+      "count": 120,
       "kind": "ticker"
     },
     {
@@ -45,7 +45,7 @@
       "search_terms": [
         "MSFT"
       ],
-      "count": 64,
+      "count": 65,
       "kind": "ticker"
     },
     {
@@ -54,7 +54,7 @@
       "search_terms": [
         "AAPL"
       ],
-      "count": 58,
+      "count": 59,
       "kind": "ticker"
     },
     {
@@ -115,7 +115,7 @@
       "kind": "topic"
     }
   ],
-  "updated_at": "2027-01-01T06:42:33.271451+00:00",
+  "updated_at": "2027-01-01T10:34:32.051382+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -13976,6 +13976,90 @@
       "sentiment": "negative",
       "sentiment_source": "headline_vader",
       "fetched_at": "2027-01-01T06:42:29.979526+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "President Trump's Portfolio Sells Broadcom Stock and Buys an AI Stock That Could Soar More Than 60%",
+      "link": "https://www.fool.com/investing/2027/01/01/president-trump-sells-broadcom-stock-buy-ai-stock-soar-60/?.tsrc=rss",
+      "published": "Fri, 01 Jan 2027 10:17:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-01T10:34:30.192172+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Most U.S. Stocks Have Lost to Treasury Bills Since 1926. Here's Whether I Think Picking 25 of Them Beats 1 Index Fund.",
+      "link": "https://www.fool.com/investing/2027/01/01/most-u-s-stocks-have-lost-to-treasury-bills-since-1926-here-s-whether-i-think-picking-25-of-them-beats-1-index-fund/?.tsrc=rss",
+      "published": "Fri, 01 Jan 2027 08:27:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-01T10:34:30.192270+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "My Top 5 Stocks to Buy for 2027 Include Only 1 Tech Stock",
+      "link": "https://www.fool.com/investing/2027/01/01/my-top-5-stocks-to-buy-for-2027-include-only-1-tech-stock/?.tsrc=rss",
+      "published": "Fri, 01 Jan 2027 06:42:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-01T10:34:30.278694+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Microsoft Stock And Other Cash Rich Tech Names For Higher Rates",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stock-other-cash-rich-081100703.html?.tsrc=rss",
+      "published": "Fri, 01 Jan 2027 08:11:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-01T10:34:30.372585+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Alphabet Took Verizon's Place in the Dow in June. Here's Which Stock I Like Better for 2027.",
+      "link": "https://www.fool.com/investing/2027/01/01/alphabet-took-verizon-s-place-in-the-dow-in-june-here-s-which-stock-i-like-better-for-2027/?.tsrc=rss",
+      "published": "Fri, 01 Jan 2027 08:54:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-01T10:34:30.452782+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Technology Stock.",
+      "link": "https://www.fool.com/investing/2027/01/01/i-m-picking-the-best-stock-in-every-sector-for-2027-here-s-my-top-technology-stock/?.tsrc=rss",
+      "published": "Fri, 01 Jan 2027 08:35:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-01T10:34:30.452838+00:00"
     }
   ]
 }
