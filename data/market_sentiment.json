@@ -3,12 +3,12 @@
   "score": 80,
   "label": "Bullish",
   "counts": {
-    "positive": 4,
-    "negative": 1,
-    "neutral": 2
+    "positive": 24,
+    "negative": 6,
+    "neutral": 20
   },
-  "total": 7,
-  "updated_at": "2027-01-01T10:34:32.029958+00:00",
+  "total": 50,
+  "updated_at": "2027-01-01T15:24:53.558635+00:00",
   "articles": [
     {
       "link": "https://finance.yahoo.com/economy/policy/articles/does-tesla-tsla-face-15-050859706.html?.tsrc=rss",
@@ -36,6 +36,178 @@
     },
     {
       "link": "https://www.fool.com/investing/2027/01/01/i-m-picking-the-best-stock-in-every-sector-for-2027-here-s-my-top-technology-stock/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/article/nvidia-tesla-anthropic-and-crypto-taught-me-5-investing-lessons-for-the-new-year-130000861.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.tikr.com/blog/opinion-nvidia-and-micron-are-grossly-under-appreciated-while-carrying-half-of-2027-profit-growth-per-daniel-newman?ref=yahoofinance&tlnk=yf-270101-h9g9ggf8&.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://247wallst.com/investing/2027/01/01/nvidia-is-at-9-3-times-forward-earnings-and-wall-street-is-losing-interest/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://247wallst.com/investing/2027/01/01/a-congressman-on-the-panel-investigating-nvidia-just-sold-nvidia-stock/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.tikr.com/blog/ai-compute-demand-outpaces-supply-by-about-50-annually-thats-great-news-for-nvidia?ref=yahoofinance&tlnk=yf-270101-xphhrf7f&.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.fool.com/investing/2027/01/01/meet-unstoppable-vanguard-etf-44-8-portfolio-parked-apple-nvidia-microsoft/?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://www.tikr.com/blog/apple-reportedly-agreed-to-samsungs-30-phone-dram-hike-despite-a-record-14-5-billion-inventory-microns-phone-memory-pricing-holds?ref=yahoofinance&tlnk=yf-270101-rvrxxx7w&.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.tikr.com/blog/20-of-the-world-will-access-ai-through-an-apple-device-per-dan-ives-thats-great-news-for-apples-services?ref=yahoofinance&tlnk=yf-270101-288pp85m&.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://247wallst.com/investing/2027/01/01/snowflake-vs-microsoft-45-data-growth-vs-a-457b-capex-hangover-the-safe-giant-might-crack-first/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/cloud-ai-today-nexustek-gains-123749552.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.tikr.com/blog/the-compute-gap-is-still-hugely-under-appreciated-says-microsofts-ai-ceo-thats-great-news-for-nvidia?ref=yahoofinance&tlnk=yf-270101-3mpfp6ww&.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://247wallst.com/investing/2027/01/01/amazon-was-the-only-hyperscaler-stock-to-beat-the-nasdaq-100-in-2026/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.trefis.com/stock/voo/articles/640859/is-your-advisor-losing-you-money-or-the-market/2026-12-31?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://www.trefis.com/stock/vti/articles/638528/leaving-a-2-million-ira-in-the-vti-fund-should-your-child-withdraw-yearly-or-wait/2027-01-01?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://www.trefis.com/stock/spy/articles/638777/2-million-in-retirement-if-ai-crashes-and-prices-keep-rising-how-long-does-it-last/2027-01-01?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://247wallst.com/investing/2027/01/01/the-better-anthropic-stock-does-the-longer-it-may-wait-for-the-sp-500/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://247wallst.com/investing/2027/01/01/amazon-meta-and-google-keep-ohios-full-tax-break-into-the-2050s/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.tikr.com/blog/cathie-wood-ark-sells-amazon-stock?ref=yahoofinance&tlnk=yf-270101-2v6567v4&.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.tikr.com/blog/anthropic-is-up-74-since-its-ipo-while-amazon-has-barely-moved-is-amazons-15-of-anthropic-being-ignored?ref=yahoofinance&tlnk=yf-270101-jfw2mg24&.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/investing/2027/01/01/the-next-amazon-is-already-here-in-2027-and-it-s-trading-for-a-massive-discount/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.tikr.com/blog/ai-capex-is-now-more-dependent-on-external-financing-microns-biggest-buyers-are-leaning-on-credit-markets?ref=yahoofinance&tlnk=yf-270101-xmhw49c7&.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://247wallst.com/investing/2027/01/01/jim-cramer-warns-that-passive-investing-can-punish-great-companies-for-problems-they-dont-have/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/video/8-bold-ai-predictions-2027-120000017.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.trefis.com/stock/tsla/articles/640895/leaving-tesla-s-payroll-1-million-became-853-000-in-a-year/2026-12-31?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.tikr.com/blog/tesla-says-everything-you-see-is-autonomous-in-optimus-gen-3-at-181x-forward-earnings-it-had-better-be?ref=yahoofinance&tlnk=yf-270101-77x8f24g&.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.fool.com/investing/2027/01/01/is-a-29990-cybercab-a-better-investment-than-29990-of-tesla-stock/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://247wallst.com/investing/2027/01/01/amd-is-now-bigger-than-micron-which-earns-17-times-as-much/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://247wallst.com/investing/2027/01/01/amds-2027-bull-case-starts-at-466-with-wall-streets-top-target-sitting-much-higher/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/latest-news-ai-chips-geopolitical-113718696.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.tikr.com/blog/forget-google-broadcom-is-the-real-winner-if-googles-tpus-match-nvidias-chip-volumes-in-2027?ref=yahoofinance&tlnk=yf-270101-j6ff5wxp&.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/oracle-orcl-stock-may-41-130707472.html?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://247wallst.com/investing/2027/01/01/sugar-water-beat-ai-again-as-coca-cola-is-now-worth-more-than-oracle/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.tikr.com/blog/salesforce-is-down-42-from-its-september-high-what-will-it-take-to-get-back-to-260?ref=yahoofinance&tlnk=yf-270101-g7jffw8q&.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.trefis.com/stock/crm/articles/640684/salesforce-s-sales-sped-up-while-its-stock-sank/2026-12-31?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://247wallst.com/investing/2027/01/01/the-nasdaq-100-just-dumped-coreweave-and-smart-money-quietly-rotated-into-profitable-ai-software-instead/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.tikr.com/blog/palantir-guided-to-91-revenue-growth-but-its-stock-is-up-just-18-in-a-year-time-to-buy?ref=yahoofinance&tlnk=yf-270101-x58h38gr&.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.tikr.com/blog/palantir-crosses-a-500-billion-valuation-as-its-biggest-pentagon-contract-surges-so-whats-the-catch?ref=yahoofinance&tlnk=yf-270101-9g5r7whh&.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.tikr.com/blog/an-nvidia-inspector-was-paid-off-a-lawsuit-claims-super-micro-has-more-to-lose-from-it?ref=yahoofinance&tlnk=yf-270101-j74rjw23&.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://247wallst.com/investing/2027/01/01/cathie-woods-ark-kept-adding-taiwan-semiconductor-shares-in-late-2026-tsm-stock-jumped-13-for-the-year-then-slid-7-in-december/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.tikr.com/blog/trump-warns-the-chip-law-could-make-a-chinese-invasion-of-taiwan-inevitable-tsmc-holders-cant-shrug-that-off?ref=yahoofinance&tlnk=yf-270101-g6xf3wm6&.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/investing/2027/01/01/sandisk-or-micron-here-s-the-stock-i-think-is-better-protected-if-memory-prices-fall/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://247wallst.com/investing/2027/01/01/one-stock-surged-464-on-ai-memory-while-coreweave-bled-28-retail-bought-the-wrong-side-of-the-data-center/?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://www.fool.com/coverage/better-buy/2027/01/01/micron-vs-sandisk-which-stock-could-win-big-as-the-ai-memory-boom-faces-a-major-test-in-2027/?.tsrc=rss",
       "sentiment": "positive"
     }
   ]
