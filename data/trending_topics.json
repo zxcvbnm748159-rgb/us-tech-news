@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
   "window_days": 7,
-  "source_count": 1079,
+  "source_count": 1087,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 192,
+      "count": 194,
       "kind": "ticker"
     },
     {
@@ -18,7 +18,7 @@
       "search_terms": [
         "GOOGL"
       ],
-      "count": 130,
+      "count": 131,
       "kind": "ticker"
     },
     {
@@ -36,7 +36,7 @@
       "search_terms": [
         "TSLA"
       ],
-      "count": 71,
+      "count": 72,
       "kind": "ticker"
     },
     {
@@ -45,7 +45,7 @@
       "search_terms": [
         "AMZN"
       ],
-      "count": 69,
+      "count": 70,
       "kind": "ticker"
     },
     {
@@ -54,7 +54,7 @@
       "search_terms": [
         "AAPL"
       ],
-      "count": 62,
+      "count": 63,
       "kind": "ticker"
     },
     {
@@ -72,7 +72,7 @@
       "search_terms": [
         "AMD"
       ],
-      "count": 52,
+      "count": 54,
       "kind": "ticker"
     },
     {
@@ -115,7 +115,7 @@
       "kind": "topic"
     }
   ],
-  "updated_at": "2027-01-01T00:06:57.872256+00:00",
+  "updated_at": "2027-01-01T01:45:58.963679+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -15222,6 +15222,118 @@
       "sentiment": "neutral",
       "sentiment_source": "headline_vader",
       "fetched_at": "2027-01-01T00:06:57.844856+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "This Is the Biggest Lesson for Investors After a Month of Stock Market Volatility",
+      "link": "https://www.fool.com/investing/2026/12/31/biggest-lesson-for-investors-after-month-of-stock-market-volatility/?.tsrc=rss",
+      "published": "Fri, 01 Jan 2027 00:50:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-01T01:45:56.084325+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?",
+      "link": "https://www.fool.com/investing/2026/12/31/spacex-is-reportedly-nvidias-biggest-customer-is-that-good-news-or-bad-news-for-spacex-stock/?.tsrc=rss",
+      "published": "Fri, 01 Jan 2027 00:05:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-01T01:45:56.084415+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Apple Is Paying Up for Memory Chips. Here’s Why Its Services Business Matters More Than Ever.",
+      "link": "https://www.barchart.com/story/news/9497884/apple-is-paying-up-for-memory-chips-heres-why-its-services-business-matters-more-than-ever?.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 19:27:18 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-01T01:45:56.223736+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Musk on Google’s Gemini: “We Probably Need the 3.6T to Match Neon 2.” That’s a Win for Alphabet",
+      "link": "https://www.tikr.com/blog/musk-on-googles-gemini-we-probably-need-the-3-6t-to-match-neon-2-thats-a-win-for-alphabet?ref=yahoofinance&tlnk=yf-261231-chm4p4m8&.tsrc=rss",
+      "published": "Fri, 01 Jan 2027 00:20:24 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-01T01:45:56.509513+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Amazon.com (AMZN) Starts Delivery Robot Trials In Austin",
+      "link": "https://finance.yahoo.com/technology/ai/articles/amazon-com-amzn-starts-delivery-001018241.html?.tsrc=rss",
+      "published": "Fri, 01 Jan 2027 00:10:18 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-01T01:45:56.638270+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Lucid Has Its Challenges, But LCID Stock Looks Too Cheap to Ignore Now",
+      "link": "https://www.barchart.com/story/news/9497876/lucid-has-its-challenges-but-lcid-stock-looks-too-cheap-to-ignore-now?.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 19:25:55 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-01T01:45:56.890367+00:00"
+    },
+    {
+      "ticker": "AMD",
+      "title": "Intel Stock Is Up About 50% in 2026, and AMD's Has More Than Doubled. My Choice Between Them for 2027 Comes Down to Price.",
+      "link": "https://www.fool.com/investing/2026/12/31/intel-stock-is-up-about-50-in-2026-and-amd-s-has-more-than-doubled-my-choice-between-them-for-2027-comes-down-to-price/?.tsrc=rss",
+      "published": "Fri, 01 Jan 2027 00:56:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-01T01:45:57.022865+00:00"
+    },
+    {
+      "ticker": "AMD",
+      "title": "KHC, PINS, AMD: Checking In on November's Unusual Options Bets",
+      "link": "https://www.barchart.com/story/news/9497476/khc-pins-amd-checking-in-on-november-s-unusual-options-bets?.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 18:30:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-01T01:45:57.022899+00:00"
     }
   ]
 }
