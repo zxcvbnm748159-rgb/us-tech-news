@@ -1,7 +1,7 @@
 {
   "date": "2027-01-01",
   "window_days": 7,
-  "source_count": 1077,
+  "source_count": 1086,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 182,
+      "count": 185,
       "kind": "ticker"
     },
     {
@@ -18,7 +18,7 @@
       "search_terms": [
         "GOOGL"
       ],
-      "count": 133,
+      "count": 135,
       "kind": "ticker"
     },
     {
@@ -45,7 +45,7 @@
       "search_terms": [
         "MSFT"
       ],
-      "count": 69,
+      "count": 71,
       "kind": "ticker"
     },
     {
@@ -54,7 +54,7 @@
       "search_terms": [
         "AAPL"
       ],
-      "count": 66,
+      "count": 67,
       "kind": "ticker"
     },
     {
@@ -63,7 +63,7 @@
       "search_terms": [
         "AMD"
       ],
-      "count": 53,
+      "count": 54,
       "kind": "ticker"
     },
     {
@@ -115,7 +115,7 @@
       "kind": "topic"
     }
   ],
-  "updated_at": "2027-01-01T21:45:18.814579+00:00",
+  "updated_at": "2027-01-02T01:47:43.570994+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -15194,6 +15194,132 @@
       "sentiment": "negative",
       "sentiment_source": "headline_vader",
       "fetched_at": "2027-01-01T21:45:17.300412+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027",
+      "link": "https://www.fool.com/investing/2027/01/01/prediction-nvidia-will-cut-forward-guidance-within-the-first-few-months-of-2027/?.tsrc=rss",
+      "published": "Fri, 01 Jan 2027 22:53:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-02T01:47:41.001071+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Warning for Nvidia Investors: “Not a Single Analyst” Has Cut Its 2028 Revenue Forecast, per Cameron Dawson",
+      "link": "https://www.tikr.com/blog/warning-for-nvidia-investors-not-a-single-analyst-has-cut-its-2028-revenue-forecast-per-cameron-dawson?ref=yahoofinance&tlnk=yf-270101-5h2mh6hg&.tsrc=rss",
+      "published": "Fri, 01 Jan 2027 22:50:16 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-02T01:47:41.001171+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "What Warren Buffett's Investing Philosophy Can Teach Stock Buyers in 2027",
+      "link": "https://www.fool.com/investing/2027/01/01/what-warren-buffett-s-investing-philosophy-can-teach-stock-buyers-in-2027/?.tsrc=rss",
+      "published": "Fri, 01 Jan 2027 21:35:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-02T01:47:41.001209+00:00"
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Apple Stock Is Treading Water - But This AAPL Play Has Made Serious Money",
+      "link": "https://www.barchart.com/story/news/9506594/apple-stock-is-treading-water-but-this-aapl-play-has-made-serious-money?.tsrc=rss",
+      "published": "Fri, 01 Jan 2027 17:29:44 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-02T01:47:41.129639+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First.",
+      "link": "https://www.fool.com/investing/2027/01/01/microsoft-costco-and-micron-have-gone-decades-without-a-stock-split-here-s-the-one-i-think-goes-first/?.tsrc=rss",
+      "published": "Sat, 02 Jan 2027 01:41:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-02T01:47:41.259006+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Steve Ballmer Was 24 in 1980 When He Told His Parents He Was Leaving Stanford for a Software Company. His Father Asked What Software Was. His Microsoft Stake Is Now Worth About $150 Billion",
+      "link": "https://247wallst.com/investing/2027/01/01/steve-ballmer-was-24-in-1980-when-he-told-his-parents-he-was-leaving-stanford-for-a-software-company-his-father-asked-what-software-was-his-microsoft-stake-is-now-worth-about-150-billion/?.tsrc=rss",
+      "published": "Fri, 01 Jan 2027 22:23:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-02T01:47:41.259115+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first",
+      "link": "https://finance.yahoo.com/technology/ai/articles/hochul-gives-openai-google-musk-223700172.html?.tsrc=rss",
+      "published": "Fri, 01 Jan 2027 22:37:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-02T01:47:41.361704+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "PFF Charges 0.45% and Yields About 6.4%. Global X’s Preferred Stock ETF Charges 0.23% and Yields About 7.3%",
+      "link": "https://247wallst.com/investing/etf/2027/01/01/pff-charges-0-45-and-yields-about-6-4-global-xs-preferred-stock-etf-charges-0-23-and-yields-about-7-3/?.tsrc=rss",
+      "published": "Fri, 01 Jan 2027 22:33:29 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-02T01:47:41.361804+00:00"
+    },
+    {
+      "ticker": "AMD",
+      "title": "AMD Was an $11 Stock 10 Years Ago. Here’s What a $1,000 Investment Became",
+      "link": "https://247wallst.com/investing/2027/01/01/amd-was-an-11-stock-10-years-ago-heres-what-a-1000-investment-became/?.tsrc=rss",
+      "published": "Fri, 01 Jan 2027 23:07:49 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-02T01:47:41.828804+00:00"
     }
   ]
 }
