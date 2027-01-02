@@ -1,7 +1,7 @@
 {
   "date": "2027-01-02",
   "window_days": 7,
-  "source_count": 1012,
+  "source_count": 1014,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 163,
+      "count": 164,
       "kind": "ticker"
     },
     {
@@ -63,7 +63,7 @@
       "search_terms": [
         "AMD"
       ],
-      "count": 53,
+      "count": 54,
       "kind": "ticker"
     },
     {
@@ -115,7 +115,7 @@
       "kind": "topic"
     }
   ],
-  "updated_at": "2027-01-02T09:10:23.101049+00:00",
+  "updated_at": "2027-01-02T09:49:58.106502+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -14284,6 +14284,34 @@
       "sentiment": "neutral",
       "sentiment_source": "headline_vader",
       "fetched_at": "2027-01-02T09:10:23.079087+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "A New Inflation Report Portends Disaster for President Donald Trump's Economy and the AI-Driven Bull Market in 2027",
+      "link": "https://www.fool.com/investing/2027/01/02/new-inflation-report-portends-disaster-for-donald-trump-economy-and-ai-driven-bull-market-in-2027/?.tsrc=rss",
+      "published": "Sat, 02 Jan 2027 09:26:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-02T09:49:56.171191+00:00"
+    },
+    {
+      "ticker": "AMD",
+      "title": "3 US AI Infrastructure Stocks as Marvell, Cadence and AMD Face a Strong Dollar",
+      "link": "https://finance.yahoo.com/technology/ai/articles/3-us-ai-infrastructure-stocks-090722406.html?.tsrc=rss",
+      "published": "Sat, 02 Jan 2027 09:07:22 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-02T09:49:56.743503+00:00"
     }
   ]
 }
