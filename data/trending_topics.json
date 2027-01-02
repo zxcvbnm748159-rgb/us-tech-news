@@ -1,7 +1,7 @@
 {
   "date": "2027-01-02",
   "window_days": 7,
-  "source_count": 1049,
+  "source_count": 1066,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 169,
+      "count": 174,
       "kind": "ticker"
     },
     {
@@ -18,7 +18,7 @@
       "search_terms": [
         "GOOGL"
       ],
-      "count": 128,
+      "count": 132,
       "kind": "ticker"
     },
     {
@@ -27,7 +27,7 @@
       "search_terms": [
         "TSLA"
       ],
-      "count": 75,
+      "count": 76,
       "kind": "ticker"
     },
     {
@@ -36,7 +36,7 @@
       "search_terms": [
         "AMZN"
       ],
-      "count": 71,
+      "count": 72,
       "kind": "ticker"
     },
     {
@@ -45,7 +45,7 @@
       "search_terms": [
         "MSFT"
       ],
-      "count": 68,
+      "count": 69,
       "kind": "ticker"
     },
     {
@@ -63,7 +63,7 @@
       "search_terms": [
         "AMD"
       ],
-      "count": 55,
+      "count": 56,
       "kind": "ticker"
     },
     {
@@ -72,7 +72,7 @@
       "search_terms": [
         "AVGO"
       ],
-      "count": 51,
+      "count": 53,
       "kind": "ticker"
     },
     {
@@ -81,7 +81,7 @@
       "search_terms": [
         "SNDK"
       ],
-      "count": 47,
+      "count": 48,
       "kind": "ticker"
     },
     {
@@ -115,7 +115,7 @@
       "kind": "topic"
     }
   ],
-  "updated_at": "2027-01-02T16:12:17.825988+00:00",
+  "updated_at": "2027-01-02T17:48:16.790566+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -14802,6 +14802,244 @@
       "sentiment": "positive",
       "sentiment_source": "headline_vader",
       "fetched_at": "2027-01-02T16:12:17.800054+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Chip export bill becomes law, boxing in Nvidia and other tech companies",
+      "link": "https://finance.yahoo.com/economy/article/chip-export-bill-becomes-law-boxing-in-nvidia-and-other-tech-companies-163845493.html?.tsrc=rss",
+      "published": "Sat, 02 Jan 2027 16:38:45 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-02T17:48:13.801130+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Prediction: A $3,000 Investment in Nvidia Made Today Will Be Worth This Much by the End of 2028 in a Best-Case Scenario",
+      "link": "https://www.fool.com/investing/2027/01/02/prediction-a-usd3-000-investment-in-nvidia-made-today-will-be-worth-this-much-by-the-end-of-2028-in-a-best-case-scenario/?.tsrc=rss",
+      "published": "Sat, 02 Jan 2027 17:20:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-02T17:48:13.801226+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Prediction: Don't Worry About an AI Bubble or Market Crash. Stocks Should Perform Well in 2027.",
+      "link": "https://www.fool.com/investing/2027/01/02/prediction-don-t-worry-about-an-ai-bubble-or-market-crash-stocks-should-perform-well-in-2027/?.tsrc=rss",
+      "published": "Sat, 02 Jan 2027 17:20:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-02T17:48:13.801307+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "“Nearly $100 Billion” of Nvidia GPUs Back AI Companies’ Debt, per Dan Nathan. Nvidia Holders Carry That Risk",
+      "link": "https://www.tikr.com/blog/nearly-100-billion-of-nvidia-gpus-back-ai-companies-debt-per-dan-nathan-nvidia-holders-carry-that-risk?ref=yahoofinance&tlnk=yf-270102-4mv238pj&.tsrc=rss",
+      "published": "Sat, 02 Jan 2027 17:07:21 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-02T17:48:13.801384+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Chips Warn 2028 Could Be “a Down Year for Earnings,” per Cameron Dawson",
+      "link": "https://www.tikr.com/blog/chips-warn-2028-could-be-a-down-year-for-earnings-per-cameron-dawson?ref=yahoofinance&tlnk=yf-270102-mq88vm72&.tsrc=rss",
+      "published": "Sat, 02 Jan 2027 16:52:06 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-02T17:48:13.801418+00:00"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Opinion: Mag 7 Stocks “Could Go Up 20, 30 Percent” if 2027 Is Peak Capex, per Josh Brown",
+      "link": "https://www.tikr.com/blog/opinion-mag-7-stocks-could-go-up-20-30-percent-if-2027-is-peak-capex-per-josh-brown?ref=yahoofinance&tlnk=yf-270102-79pfwr29&.tsrc=rss",
+      "published": "Sat, 02 Jan 2027 17:21:25 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-02T17:48:14.075477+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Want $12,000 in Annual Passive Income? Invest $200,000 in Each of These 2 Utility Stocks",
+      "link": "https://247wallst.com/investing/2027/01/02/want-12000-in-annual-passive-income-invest-200000-in-each-of-these-2-utility-stocks/?.tsrc=rss",
+      "published": "Sat, 02 Jan 2027 17:17:17 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-02T17:48:14.210238+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Figma Is 58% Below Its IPO Price at 4.9 Times Sales. Buy the Dip?",
+      "link": "https://247wallst.com/investing/2027/01/02/figma-is-58-below-its-ipo-price-at-4-9-times-sales-buy-the-dip/?.tsrc=rss",
+      "published": "Sat, 02 Jan 2027 16:57:33 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-02T17:48:14.210296+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Short Sellers Piled Into Anthropic Stock Before Its $44 Billion Jan. 5 Unlock",
+      "link": "https://247wallst.com/investing/2027/01/02/short-sellers-piled-into-anthropic-stock-before-its-44-billion-jan-5-unlock/?.tsrc=rss",
+      "published": "Sat, 02 Jan 2027 16:27:04 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-02T17:48:14.210337+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Goldman Sees Amazon’s AWS AI Sales Nearly Quintupling to $137 Billion by 2028",
+      "link": "https://247wallst.com/investing/2027/01/02/goldman-sees-amazons-aws-ai-sales-nearly-quintupling-to-137-billion-by-2028/?.tsrc=rss",
+      "published": "Sat, 02 Jan 2027 15:57:37 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-02T17:48:14.210390+00:00"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "She Spends $45,000 on Amazon in Six Months Getting Ready to Apply for Medicaid at 79. Her Receipts Show Only Totals, and That Delays Her Nursing Home Coverage",
+      "link": "https://247wallst.com/personal-finance/2027/01/02/she-spends-45000-on-amazon-in-six-months-getting-ready-to-apply-for-medicaid-at-79-her-receipts-show-only-totals-and-that-delays-her-nursing-home-coverage/?.tsrc=rss",
+      "published": "Sat, 02 Jan 2027 16:01:13 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-02T17:48:14.361756+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Tesla says sold record number of vehicles worldwide in 2026",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-says-sold-record-number-165658762.html?.tsrc=rss",
+      "published": "Sat, 02 Jan 2027 16:56:58 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-02T17:48:14.622920+00:00"
+    },
+    {
+      "ticker": "AMD",
+      "title": "Broadcom Rose 12% in 2026 and AMD 118%: Which Is the Better Buy?",
+      "link": "https://www.tikr.com/blog/broadcom-rose-14-in-2026-and-amd-114-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-270102-894phmjg&.tsrc=rss",
+      "published": "Sat, 02 Jan 2027 16:37:18 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-02T17:48:14.755711+00:00"
+    },
+    {
+      "ticker": "AVGO",
+      "title": "Where Broadcom Stock Could Be by the End of 2027",
+      "link": "https://www.fool.com/investing/2027/01/02/where-broadcom-stock-could-be-by-the-end-of-2027/?.tsrc=rss",
+      "published": "Sat, 02 Jan 2027 17:08:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-02T17:48:14.892776+00:00"
+    },
+    {
+      "ticker": "AVGO",
+      "title": "Broadcom (AVGO) Stock Could Be A Bargain Following Its Huge 5 Year Run",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-stock-could-bargain-170653064.html?.tsrc=rss",
+      "published": "Sat, 02 Jan 2027 17:06:53 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-02T17:48:14.892856+00:00"
+    },
+    {
+      "ticker": "ORCL",
+      "title": "Oracle vs. Accenture: One Is Betting Big on AI While the Other Keeps Raising Its Dividend",
+      "link": "https://247wallst.com/investing/2027/01/02/oracle-vs-accenture-one-is-betting-big-on-ai-while-the-other-keeps-raising-its-dividend/?.tsrc=rss",
+      "published": "Sat, 02 Jan 2027 16:17:32 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-02T17:48:15.041335+00:00"
+    },
+    {
+      "ticker": "SNDK",
+      "title": "Tech’s Biggest Non-Mag 7 Stocks “Trounced the MAG7” in 2026, per Jordan Klein. Can Micron and Sandisk Do It Again?",
+      "link": "https://www.tikr.com/blog/techs-biggest-non-mag-7-stocks-trounced-the-mag7-in-2026-per-jordan-klein-can-micron-and-sandisk-do-it-again?ref=yahoofinance&tlnk=yf-270102-4759x969&.tsrc=rss",
+      "published": "Sat, 02 Jan 2027 16:51:22 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-02T17:48:16.763644+00:00"
     }
   ]
 }
