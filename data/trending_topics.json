@@ -1,7 +1,7 @@
 {
   "date": "2027-01-02",
   "window_days": 7,
-  "source_count": 1066,
+  "source_count": 1081,
   "topics": [
     {
       "label": "NVDA",
@@ -9,7 +9,7 @@
       "search_terms": [
         "NVDA"
       ],
-      "count": 174,
+      "count": 178,
       "kind": "ticker"
     },
     {
@@ -18,7 +18,7 @@
       "search_terms": [
         "GOOGL"
       ],
-      "count": 132,
+      "count": 135,
       "kind": "ticker"
     },
     {
@@ -27,7 +27,7 @@
       "search_terms": [
         "TSLA"
       ],
-      "count": 76,
+      "count": 80,
       "kind": "ticker"
     },
     {
@@ -72,7 +72,7 @@
       "search_terms": [
         "AVGO"
       ],
-      "count": 53,
+      "count": 54,
       "kind": "ticker"
     },
     {
@@ -99,7 +99,7 @@
       "search_terms": [
         "PLTR"
       ],
-      "count": 41,
+      "count": 42,
       "kind": "ticker"
     },
     {
@@ -111,11 +111,11 @@
         "accelerator",
         "semiconductor"
       ],
-      "count": 37,
+      "count": 38,
       "kind": "topic"
     }
   ],
-  "updated_at": "2027-01-02T17:48:16.790566+00:00",
+  "updated_at": "2027-01-02T20:43:42.801674+00:00",
   "articles": [
     {
       "ticker": "NVDA",
@@ -15040,6 +15040,216 @@
       "sentiment": "neutral",
       "sentiment_source": "headline_vader",
       "fetched_at": "2027-01-02T17:48:16.763644+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Nvidia Stock Has Been Cut in Half Before. Here's What Happened to $1,000 Invested During Its 2022 Crash.",
+      "link": "https://www.fool.com/investing/2027/01/02/nvidia-stock-has-been-cut-in-half-before-here-s-what-happened-to-usd1-000-invested-during-its-2022-crash/?.tsrc=rss",
+      "published": "Sat, 02 Jan 2027 20:23:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-02T20:43:38.948244+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "3 AI Chip Stocks Retail Investors Are Watching After New US Export Rules",
+      "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-retail-200736698.html?.tsrc=rss",
+      "published": "Sat, 02 Jan 2027 20:07:36 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-02T20:43:38.948292+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "The Stock Market Just Did Something for Only the 5th Time Since 1950, and History Says It's Clear What Comes Next in 2027",
+      "link": "https://www.fool.com/investing/2027/01/02/the-stock-market-just-did-something-for-only-the-5th-time-since-1950-and-history-says-it-s-clear-what-comes-next-in-2027/?.tsrc=rss",
+      "published": "Sat, 02 Jan 2027 19:35:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-02T20:43:38.948346+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Have $10,000 and Ready to Invest? Here's a Ready-Made Portfolio to Get You Started in 2027",
+      "link": "https://www.fool.com/investing/2027/01/02/have-usd10-000-and-ready-to-invest-here-s-a-ready-made-portfolio-to-get-you-started-in-2027/?.tsrc=rss",
+      "published": "Sat, 02 Jan 2027 18:53:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-02T20:43:38.948385+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "EXCLUSIVE: Fortnite Pro Clix on Entrepreneurship and Why We're Early to Clipping - 'A Cheat Code'",
+      "link": "https://finance.yahoo.com/small-business/articles/exclusive-fortnite-pro-clix-entrepreneurship-193005201.html?.tsrc=rss",
+      "published": "Sat, 02 Jan 2027 19:30:05 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-02T20:43:39.501755+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Anthropic's CEO says the China chip law should ease fears of AI rules — and Google could win big: Chart of the Day",
+      "link": "https://finance.yahoo.com/markets/article/anthropics-ceo-says-the-china-chip-law-should-ease-fears-of-ai-rules--and-google-could-win-big-chart-of-the-day-190357379.html?.tsrc=rss",
+      "published": "Sat, 02 Jan 2027 14:00:00 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-02T20:43:39.501843+00:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Gemini Examines Whether Cardano or Stellar Has More Room to Grow in 2027",
+      "link": "https://247wallst.com/investing/cryptocurrency/2027/01/02/gemini-examines-whether-cardano-or-stellar-has-more-room-to-grow-in-2027/?.tsrc=rss",
+      "published": "Sat, 02 Jan 2027 18:35:51 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-02T20:43:39.501871+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Tesla's Fourth-Quarter Deliveries Easily Beat Wall Street Estimates. Is the Stock a Buy?",
+      "link": "https://www.fool.com/investing/2027/01/02/tesla-s-fourth-quarter-deliveries-easily-beat-wall-street-estimates-is-the-stock-a-buy/?.tsrc=rss",
+      "published": "Sat, 02 Jan 2027 20:16:31 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-02T20:43:40.034907+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Musk on MotorTrend’s 8,000-Mile FSD Test: “It Is That Good.” That’s a Problem for Ford and GM",
+      "link": "https://www.tikr.com/blog/musk-on-motortrends-8000-mile-fsd-test-it-is-that-good-thats-a-problem-for-ford-and-gm?ref=yahoofinance&tlnk=yf-270102-v8m3f7ch&.tsrc=rss",
+      "published": "Sat, 02 Jan 2027 20:06:33 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "negative",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-02T20:43:40.035152+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Rivian Is Following Tesla's Playbook. Can It Replicate Its Success?",
+      "link": "https://www.fool.com/investing/2027/01/02/rivian-is-following-tesla-s-playbook-can-it-replicate-its-success/?.tsrc=rss",
+      "published": "Sat, 02 Jan 2027 19:04:01 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-02T20:43:40.035185+00:00"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Tesla Investors Got a Record Quarter. Will It Lift the Stock Price?",
+      "link": "https://beincrypto.com/tesla-record-quarter-stock-price/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "published": "Sat, 02 Jan 2027 18:18:11 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-02T20:43:40.035205+00:00"
+    },
+    {
+      "ticker": "AVGO",
+      "title": "Marvell Gained 74% in 2026 but Ended 53% Below Its High. Its March Report Has to Close the Gap",
+      "link": "https://www.tikr.com/blog/marvell-gained-74-in-2026-but-ended-53-below-its-high-its-march-report-has-to-close-the-gap?ref=yahoofinance&tlnk=yf-270102-299x3q98&.tsrc=rss",
+      "published": "Sat, 02 Jan 2027 19:20:40 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-02T20:43:40.346887+00:00"
+    },
+    {
+      "ticker": "QCOM",
+      "title": "Qualcomm’s Phone Chip Sales Sank 26%. Its $5 Billion Data Center Goal Has to Fill the Gap",
+      "link": "https://www.tikr.com/blog/qualcomms-phone-chip-sales-sank-26-its-5-billion-data-center-goal-has-to-fill-the-gap?ref=yahoofinance&tlnk=yf-270102-462fqqp9&.tsrc=rss",
+      "published": "Sat, 02 Jan 2027 17:50:32 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-02T20:43:41.147075+00:00"
+    },
+    {
+      "ticker": "PLTR",
+      "title": "Palantir CEO Alex Karp Warns of an AI Backlash If Ordinary Americans Don’t Profit",
+      "link": "https://247wallst.com/investing/2027/01/02/palantir-ceo-alex-karp-warns-of-an-ai-backlash-if-ordinary-americans-dont-profit/?.tsrc=rss",
+      "published": "Sat, 02 Jan 2027 17:47:55 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "positive",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-02T20:43:41.296343+00:00"
+    },
+    {
+      "ticker": "ADBE",
+      "title": "Adobe Could Afford a 7% Dividend Yield. Here's What I Expect It to Do With the Cash.",
+      "link": "https://www.fool.com/investing/2027/01/02/adobe-could-afford-a-7-dividend-yield-here-s-what-i-expect-it-to-do-with-the-cash/?.tsrc=rss",
+      "published": "Sat, 02 Jan 2027 19:58:02 +0000",
+      "summary_th": "",
+      "category": "General",
+      "ai_analysis": "",
+      "impact_level": "low",
+      "impact_direction": "neutral",
+      "sentiment": "neutral",
+      "sentiment_source": "headline_vader",
+      "fetched_at": "2027-01-02T20:43:41.776012+00:00"
     }
   ]
 }
