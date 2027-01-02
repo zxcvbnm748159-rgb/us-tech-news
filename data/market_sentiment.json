@@ -1,14 +1,14 @@
 {
   "date": "2027-01-02",
-  "score": 80,
+  "score": 74,
   "label": "Bullish",
   "counts": {
-    "positive": 4,
-    "negative": 1,
-    "neutral": 4
+    "positive": 17,
+    "negative": 6,
+    "neutral": 21
   },
-  "total": 9,
-  "updated_at": "2027-01-02T09:49:58.074775+00:00",
+  "total": 44,
+  "updated_at": "2027-01-02T16:12:17.800630+00:00",
   "articles": [
     {
       "link": "https://www.fool.com/investing/2027/01/02/will-nvidia-stock-get-back-to-240-in-2027-this-wall-street-analyst-says-think-bigger/?.tsrc=rss",
@@ -44,6 +44,146 @@
     },
     {
       "link": "https://finance.yahoo.com/technology/ai/articles/3-us-ai-infrastructure-stocks-090722406.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/article/the-stock-markets-biggest-blind-spot-could-be-geopolitics-not-ai-130000653.html?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://www.tikr.com/blog/every-dollar-of-ai-capex-brings-a-five-six-dollar-multiply-per-dan-ives-nvidia-isnt-the-only-winner?ref=yahoofinance&tlnk=yf-270102-gfvj65x8&.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.fool.com/investing/2027/01/02/amazon-and-nvidia-stock-both-came-back-from-drops-of-about-90-can-the-trade-desk-do-it-too/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/investing/2027/01/02/3-dividend-stocks-that-could-be-big-winners-from-the-ai-boom-in-2027/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.tikr.com/blog/the-cheapest-of-five-megacap-stocks-trades-at-9-8x-forward-earnings-is-it-the-best-buy?ref=yahoofinance&tlnk=yf-270102-gv2q46q8&.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://247wallst.com/investing/2027/01/02/apple-reportedly-swallowed-a-30-memory-price-hike-from-samsung/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/investing/2027/01/02/apple-is-the-world-s-largest-company-by-a-long-shot-will-it-stay-that-way-in-2027/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.tikr.com/blog/tim-cook-apple-is-putting-600-billion-to-work-over-the-next-four-years?ref=yahoofinance&tlnk=yf-270102-p7x2r478&.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/investing/2027/01/02/got-usd1-000-to-invest-1-no-brainer-quantum-computing-stock-to-buy-in-2027/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://247wallst.com/investing/2027/01/02/the-pentagons-2-84-billion-spacex-ai-deal-is-listed-as-experimental-purchases/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/article/why-anthropic-wants-ai-regulation--and-how-californias-plan-could-help-its-2-trillion-stock-chart-of-the-day-140000306.html?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://247wallst.com/investing/2027/01/02/anthropic-has-900-billion-of-bills-on-the-books/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.tikr.com/blog/netlist-is-down-9-from-its-october-high-what-will-it-take-to-get-back-to-7?ref=yahoofinance&tlnk=yf-270102-q86cqrgf&.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.tikr.com/blog/amazon-may-over-rotate-a-little-bit-on-ai-admits-its-ceo-its-free-cash-flow-already-shows-the-cost?ref=yahoofinance&tlnk=yf-270102-6j67fvrc&.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.tikr.com/blog/amazon-lets-its-first-outside-ai-shopping-agent-in-after-blocking-metas-muse-its-78-billion-ad-business-explains-why?ref=yahoofinance&tlnk=yf-270102-67f34wj5&.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://www.fool.com/investing/2027/01/02/prediction-this-is-when-amazon-stock-will-hit-usd500-a-share/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://247wallst.com/investing/2027/01/02/metas-non-cancelable-commitments-more-than-tripled-in-2026-to-454-billion/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://247wallst.com/investing/2027/01/02/tesla-has-14-billion-of-china-sales-riding-on-beijings-next-move/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-fourth-quarter-2026-production-140800611.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.tikr.com/blog/musk-cut-off-anthropic-over-tainted-data-then-tesla-signed-a-deal-spacexs-3-billion-a-month-lease-looks-safer?ref=yahoofinance&tlnk=yf-270102-xxcmx6qf&.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://uk.finance.yahoo.com/news/musk-needs-plan-tesla-spacex-110000421.html?.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://stocktwits.com/news-articles/markets/equity/gary-black-tesla-bulls-titanic-captain-robotaxi-not-enough-save-tsla-stock/cAuXvAyRaW0?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.fool.com/investing/2027/01/02/prediction-amd-will-be-a-usd1-trillion-company-in-2027/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.tikr.com/blog/oracle-is-the-large-cap-dan-ives-is-more-cautious-on-as-its-debt-climbs-time-to-sell?ref=yahoofinance&tlnk=yf-270102-7h2xwx28&.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://247wallst.com/investing/2027/01/02/oracle-stock-is-66-off-its-record-at-12-times-forward-earnings-buy-the-dip/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.tikr.com/blog/the-cheapest-of-these-5-software-stocks-trades-at-10x-forward-earnings-is-it-the-best-buy?ref=yahoofinance&tlnk=yf-270102-4m5gw49h&.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-qualcomm-vs-a-o-smith?ref=yahoofinancedividend&tlnk=yf-270102-jq4mj272&.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://247wallst.com/investing/2027/01/02/palantir-stock-at-92-times-forward-earnings-needs-more-than-the-pentagon/?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.fool.com/investing/2027/01/02/prediction-usd1-000-invested-in-palantir-will-be-worth-this-much-by-the-end-of-2027/?.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.tikr.com/blog/super-micro-computer-fell-16-in-2026-while-micron-rose-123-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-270102-v47hq5jx&.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://www.tikr.com/blog/tsmc-rose-37-in-2026-and-marvell-79-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-270102-m296rw5r&.tsrc=rss",
+      "sentiment": "positive"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/tsmc-stock-2-asian-ai-150847254.html?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.tikr.com/blog/kla-is-up-10-in-2026-but-56-off-its-high-cramer-warned-of-incredibly-outsized-expectations-time-to-buy?ref=yahoofinance&tlnk=yf-270102-pw6v3p9m&.tsrc=rss",
+      "sentiment": "negative"
+    },
+    {
+      "link": "https://stocktwits.com/news-articles/markets/equity/ondas-caps-off-2026-with-military-robotics-contract-rtx-lockheed-martin-dominate-year-end-defense-deals/cAuXCP0RaWj?.tsrc=rss",
+      "sentiment": "neutral"
+    },
+    {
+      "link": "https://www.tikr.com/blog/western-digital-and-sandisk-are-down-50-from-their-highs-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-270102-r73367w6&.tsrc=rss",
       "sentiment": "positive"
     }
   ]
